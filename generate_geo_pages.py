@@ -130,7 +130,7 @@ Dial 211 to reach the Ontario 211 service. This free telephone referral line con
 
 The Digital Confidence Centre (this website) provides free, self-paced digital literacy training that can be accessed any time from any device. Eleven modules cover the topics seniors find most useful — from making video calls to avoiding scams. The platform requires no account and no download.
 
-For those who need telephone-based help: Apple provides free phone support for iPhone and iPad users at 1-800-275-2273. Your bank's customer service line can walk you through their online banking app at no charge.
+For those who need telephone-based help: Apple provides free phone support for iPhone and iPad users at 1-800-263-3394. Your bank's customer service line can walk you through their online banking app at no charge.
 
 You do not need to figure this out alone — and you do not need to pay for help. Free support is available.""",
     },
