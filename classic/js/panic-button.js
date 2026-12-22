@@ -54,7 +54,7 @@ function injectScamModal() {
           '<div class="dc-step-body">',
             '<h3>Call Your Bank Right Now (If Money Was Involved)</h3>',
             '<p>If you shared banking information or sent money:</p>',
-            '<p class="dc-urgent-action">Call your bank\'s fraud department immediately using the phone number <strong>on the back of your bank card</strong>.</p>',
+            '<p class="dc-urgent-action">Call your bank\'s fraud department immediately using the phone number <strong>on the back of your bank card</strong>. Use a different phone if you can, or wait 10 minutes before you call, because the scammer may still be on the line.</p>',
             '<p><strong>Do NOT</strong> use any phone number the scammer gave you.</p>',
           '</div>',
         '</div>',

@@ -108,7 +108,7 @@ const scams = [
         <h2>What to do if you receive this call</h2>
         <ul class="content-list">
           <li>Hang up immediately</li>
-          <li>Wait at least 5 minutes before making another call — some scammers stay on the line and "spoof" your dial tone</li>
+          <li>Use a different phone if you can, or wait 10 minutes before making another call — some scammers stay on the line and "spoof" your dial tone</li>
           <li>Call your bank using the number on the back of your card, or on your official bank statement</li>
           <li>Tell your bank about the call — they will take action if your account is at risk</li>
           <li>Call the Canadian Anti-Fraud Centre at 1-888-495-8501</li>
