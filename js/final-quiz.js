@@ -536,11 +536,11 @@ var DC_QUIZ = (function () {
       options: [
         'Wait until Monday to call your family doctor',
         'Call 911 immediately — chest tightness can indicate a heart emergency',
-        'Call Ontario Telehealth at 1-866-797-0000 to speak with a registered nurse',
+        'Call Health811 by dialling 811 to speak with a registered nurse',
         'Google your symptoms and decide based on what you find'
       ],
       correct: 1,
-      explain: 'Chest tightness that concerns you — especially at night — should never be ignored. Call 911 immediately. This is a potential cardiac emergency and requires immediate assessment by paramedics, not a telehealth call. Ontario Telehealth is excellent for non-emergency health questions, but chest pain is always treated as urgent.'
+      explain: 'Chest tightness that concerns you — especially at night — should never be ignored. Call 911 immediately. This is a potential cardiac emergency and requires immediate assessment by paramedics, not a telehealth call. Health811 is excellent for non-emergency health questions, but chest pain is always treated as urgent.'
     },
     {
       module: 'Module 15: Telehealth',
@@ -564,7 +564,7 @@ var DC_QUIZ = (function () {
         'Call the number in the email to report the breach'
       ],
       correct: 1,
-      explain: 'Ontario\'s health system (MyHealth Ontario, hospital portals, OHIP) will never send unsolicited emails asking you to verify personal information. This is a classic phishing attack targeting health data. Delete it immediately. If you are genuinely concerned about your account security, go directly to myhealth.ontario.ca by typing it in your browser — never click a link from an email.'
+      explain: 'Ontario\'s health system (My Health Record, hospital portals, OHIP) will never send unsolicited emails asking you to verify personal information. This is a classic phishing attack targeting health data. Delete it immediately. If you are genuinely concerned about your account security, go directly to your health portal by typing its address in your browser — never click a link from an email.'
     },
 
     /* ── NEW QUESTIONS v8 ──────────────────────────────────── */
@@ -712,11 +712,11 @@ var DC_QUIZ = (function () {
       options: [
         'Call 911',
         'Go directly to the hospital emergency department',
-        'Call Ontario Telehealth at 1-866-797-0000 to speak with a registered nurse free of charge, 24 hours a day',
+        'Call Health811 by dialling 811 to speak with a registered nurse free of charge, 24 hours a day',
         'Search your symptoms on a random health website and self-diagnose'
       ],
       correct: 2,
-      explain: 'Ontario Telehealth (1-866-797-0000) is a free, 24/7 service staffed by registered nurses. They can assess your symptoms over the phone, give you advice, and tell you whether you need to visit a doctor or go to urgent care. This is the ideal first step for non-emergency symptoms like a mild cold. Emergency rooms and 911 are for urgent or potentially life-threatening situations — using them for minor illnesses creates unnecessary waits for people who truly need emergency care.'
+      explain: 'Health811 (dial 811) is a free, 24/7 service staffed by registered nurses. They can assess your symptoms over the phone, give you advice, and tell you whether you need to visit a doctor or go to urgent care. This is the ideal first step for non-emergency symptoms like a mild cold. Emergency rooms and 911 are for urgent or potentially life-threatening situations — using them for minor illnesses creates unnecessary waits for people who truly need emergency care.'
     },
 
     /* MODULE 2.5 — Common Digital Tasks (6 new questions) */

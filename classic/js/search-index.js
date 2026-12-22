@@ -19,7 +19,7 @@ window.DC_SEARCH_INDEX = [
   { type: 'Module', title: 'Module 12: Getting the Help You Deserve', url: 'module-12.html', excerpt: 'Asking for help, navigating customer service, tech support, remote access scams' },
   { type: 'Module', title: 'Module 13: Social Media Safety', url: 'module-13.html', excerpt: 'Facebook safety, privacy settings, romance scams, cloned profiles, blocking' },
   { type: 'Module', title: 'Module 14: Smart Home Safety', url: 'module-14.html', excerpt: 'Smart speakers, smart plugs, mesh Wi-Fi, voice assistants, home device security' },
-  { type: 'Module', title: 'Module 15: Telehealth', url: 'module-15.html', excerpt: 'Virtual doctor appointments, OHIP, Ontario Telehealth, MyChart, video health visits' },
+  { type: 'Module', title: 'Module 15: Telehealth', url: 'module-15.html', excerpt: 'Virtual doctor appointments, OHIP, Health811, MyChart, video health visits' },
   { type: 'Module', title: 'Module 16: Travel Safety', url: 'module-16-travel-safety.html', excerpt: 'Google Maps offline, hotel and airport WiFi safety, travel booking apps, keeping phone secure while away' },
   { type: 'Module', title: 'Module 17: AI Research Tools', url: 'module-17-ai-research.html', excerpt: 'ChatGPT, Perplexity, writing good prompts, fact-checking AI answers, when to trust AI responses' },
   { type: 'Module', title: 'Module 18: Staying Connected', url: 'module-18-staying-connected.html', excerpt: 'Staying in touch with family and friends, video calls, messaging apps, reducing isolation' },

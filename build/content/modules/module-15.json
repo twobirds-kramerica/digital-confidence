@@ -12,7 +12,7 @@
     "width": 1200,
     "height": 400
   },
-  "intro": "How to book medical appointments online, access your health records through patient portals, connect with doctors by video, request prescription refills through pharmacy apps, and use the Ontario Telehealth nurse line — all from the comfort of home.",
+  "intro": "How to book medical appointments online, access your health records through patient portals, connect with doctors by video, request prescription refills through pharmacy apps, and use the Health811 nurse line — all from the comfort of home.",
   "story": {
     "label": "Helen's Story",
     "paragraphs": [
@@ -45,7 +45,7 @@
     },
     {
       "type": "raw_html",
-      "content": "<div class=\"progress-item\">\n        <input type=\"checkbox\" class=\"progress-checkbox\" id=\"m15-5\" data-id=\"m15-5\">\n        <label class=\"progress-label\" for=\"m15-5\">Part 5: Ontario Telehealth — Free 24/7 Nurse Line</label>\n      </div>"
+      "content": "<div class=\"progress-item\">\n        <input type=\"checkbox\" class=\"progress-checkbox\" id=\"m15-5\" data-id=\"m15-5\">\n        <label class=\"progress-label\" for=\"m15-5\">Part 5: Health811 — Free 24/7 Nurse Line</label>\n      </div>"
     },
     {
       "type": "raw_html",
@@ -53,7 +53,7 @@
     },
     {
       "type": "raw_html",
-      "content": "<div class=\"progress-item\">\n        <input type=\"checkbox\" class=\"progress-checkbox\" id=\"m15-7\" data-id=\"m15-7\">\n        <label class=\"progress-label\" for=\"m15-7\">Part 7: Ontario Health App and MyHealth Ontario</label>\n      </div>"
+      "content": "<div class=\"progress-item\">\n        <input type=\"checkbox\" class=\"progress-checkbox\" id=\"m15-7\" data-id=\"m15-7\">\n        <label class=\"progress-label\" for=\"m15-7\">Part 7: My Health Record</label>\n      </div>"
     },
     {
       "type": "raw_html",
@@ -271,20 +271,20 @@
     {
       "type": "heading",
       "level": 2,
-      "heading": "📞 Part 5: Ontario Telehealth — Free 24/7 Nurse Line"
+      "heading": "📞 Part 5: Health811 — Free 24/7 Nurse Line"
     },
     {
       "type": "raw_html",
-      "content": "<div class=\"nurse-line-box\">\n        <h3>Ontario Telehealth Nurse Line</h3>\n        <span class=\"nurse-line-number\"><a href=\"tel:+18667970000\">1-866-797-0000</a></span>\n        <p>Free. Available 24 hours a day, 7 days a week, 365 days a year.</p>\n        <p>Covered by your Ontario health card. No cost to you.</p>\n      </div>"
+      "content": "<div class=\"nurse-line-box\">\n        <h3>Health811 Nurse Line</h3>\n        <span class=\"nurse-line-number\"><a href=\"tel:811\">811</a></span>\n        <p>You can also call <a href=\"tel:+18667970000\">1-866-797-0000</a>. For TTY, dial 711.</p>\n        <p>Free. Available 24 hours a day, 7 days a week, 365 days a year.</p>\n        <p>Covered by your Ontario health card. No cost to you.</p>\n      </div>"
     },
     {
       "type": "paragraph",
-      "content": "When you call this number, you will be connected to a <strong>registered nurse</strong> who can discuss your symptoms, answer health questions, and help you decide whether you need to go to the emergency room, visit a walk-in clinic, or simply rest and monitor your symptoms at home."
+      "content": "This service used to be called Telehealth Ontario. When you call, you will be connected to a <strong>registered nurse</strong> who can discuss your symptoms, answer health questions, and help you decide whether you need to go to the emergency room, visit a walk-in clinic, or simply rest and monitor your symptoms at home."
     },
     {
       "type": "heading",
       "level": 3,
-      "heading": "When to Call Ontario Telehealth"
+      "heading": "When to Call Health811"
     },
     {
       "type": "list",
@@ -308,11 +308,11 @@
     },
     {
       "type": "tip",
-      "content": "Ontario Telehealth is available in multiple languages through an interpreter service. Simply let the operator know your preferred language when you call and they will arrange interpretation."
+      "content": "Health811 is available in multiple languages through an interpreter service. Simply let the operator know your preferred language when you call and they will arrange interpretation."
     },
     {
       "type": "tip",
-      "content": "If you prefer using a website, <strong>ontario.ca/healthline</strong> offers a symptom checker and a directory of local health services across Ontario, including walk-in clinics, mental health supports, and community health centres near you."
+      "content": "If you prefer using a website, <strong>health811.ontario.ca</strong> lets you chat online with a nurse and find health services near you."
     },
     {
       "type": "heading",
@@ -357,7 +357,7 @@
     },
     {
       "type": "paragraph",
-      "content": "If you are 65 or older with a valid Ontario health card, you are eligible for the <strong>Ontario Drug Benefit</strong> programme. It covers many listed prescription drugs for a small co-payment of <strong>$6.11 per prescription</strong> (2026 rate). For questions about ODB coverage, call <strong>the Ontario Drug Benefit line at 1-888-405-0405</strong>."
+      "content": "If you are 65 or older with a valid Ontario health card, you are eligible for the <strong>Ontario Drug Benefit</strong> programme. It covers many listed prescription drugs. Most seniors pay the first $100 of their prescription costs each year (August 1 to July 31), and then up to $6.11 per prescription. Seniors with lower incomes may pay less. For questions about ODB coverage, call <strong>the Ontario Drug Benefit line at 1-888-405-0405</strong>."
     },
     {
       "type": "tip",
@@ -366,46 +366,46 @@
     {
       "type": "heading",
       "level": 2,
-      "heading": "🇨🇦 Part 7: Ontario Health App and MyHealth Ontario"
+      "heading": "🇨🇦 Part 7: My Health Record"
     },
     {
       "type": "paragraph",
-      "content": "<strong>MyHealth Ontario</strong> (myhealth.ontario.ca) is the Ontario government's official health portal. It is free, secure, and works on any device — your smartphone, tablet, or computer."
+      "content": "<strong>My Health Record</strong> is a free, secure Ontario government website that shows some of your own health information. You sign in with a <strong>My Ontario Account for Health</strong>."
     },
     {
       "type": "heading",
       "level": 3,
-      "heading": "What You Can Do on MyHealth Ontario"
+      "heading": "What to Know About My Health Record"
     },
     {
       "type": "list",
       "items": [
         {
-          "text": "<strong>Access your COVID-19 vaccination record and QR code</strong> — useful proof of vaccination if requested by travel destinations, employers, or venues"
+          "text": "<strong>See your lab results</strong> from the provincial health record"
         },
         {
-          "text": "<strong>View certain lab results</strong> — available from connected healthcare providers in Ontario"
+          "text": "<strong>See your publicly funded medications</strong> and pharmacy services"
         },
         {
-          "text": "<strong>Download your immunisation history</strong> — a permanent record of the vaccines on file with the province"
+          "text": "<strong>Use it on a phone, tablet, or computer</strong>, with no app to download"
         },
         {
-          "text": "<strong>Store your proof of vaccination in your Wallet app</strong> — tap and show instead of searching for a PDF"
+          "text": "<strong>Pay nothing.</strong> There is no fee to use it"
         }
       ]
     },
     {
       "type": "heading",
       "level": 3,
-      "heading": "Creating Your MyHealth Ontario Account"
+      "heading": "Getting Ready to Use My Health Record"
     },
     {
       "type": "raw_html",
-      "content": "<div class=\"prep-list\">\n        <div class=\"prep-item\">\n          <span class=\"prep-num\">1</span>\n          <span class=\"prep-text\">Go to <strong>myhealth.ontario.ca</strong> on your device's internet browser.</span>\n        </div>\n        <div class=\"prep-item\">\n          <span class=\"prep-num\">2</span>\n          <span class=\"prep-text\">Tap \"Sign in\" and then \"Create account.\" First-time users will need to verify their identity using their Ontario health card number and date of birth.</span>\n        </div>\n        <div class=\"prep-item\">\n          <span class=\"prep-num\">3</span>\n          <span class=\"prep-text\">Once logged in, you can view and download your vaccination records. You can also save your QR code directly to your phone's Wallet app for easy access.</span>\n        </div>\n      </div>"
+      "content": "<div class=\"prep-list\">\n        <div class=\"prep-item\">\n          <span class=\"prep-num\">1</span>\n          <span class=\"prep-text\">Have your <strong>Ontario photo health card</strong> ready. It must not be expired.</span>\n        </div>\n        <div class=\"prep-item\">\n          <span class=\"prep-num\">2</span>\n          <span class=\"prep-text\">Have a <strong>smartphone with a working camera</strong> nearby. It is used to confirm who you are.</span>\n        </div>\n        <div class=\"prep-item\">\n          <span class=\"prep-num\">3</span>\n          <span class=\"prep-text\">Start from <strong>ontariohealth.ca</strong>, and type the address yourself. Search that site for My Health Record. If you would like help, ask at your doctor's office. Never start from a link in an email or text.</span>\n        </div>\n      </div>"
     },
     {
       "type": "tip",
-      "content": "Not every Ontario lab or clinic uploads results to MyHealth Ontario. Ask your family doctor which labs in your area are connected to the portal if you are not seeing your expected results."
+      "content": "My Health Record may not show everything. If you do not see a result you expected, ask your doctor's office."
     },
     {
       "type": "heading",
@@ -489,7 +489,7 @@
     },
     {
       "type": "raw_html",
-      "content": "<div class=\"prep-list\">\n        <div class=\"prep-item\">\n          <span class=\"prep-num\">🔑</span>\n          <span class=\"prep-text\"><strong>Use a strong, unique password</strong> for each health portal — never use the same password as your email or banking app. See Module 3 (Passwords) for help creating strong passwords and using a password manager.</span>\n        </div>\n        <div class=\"prep-item\">\n          <span class=\"prep-num\">📲</span>\n          <span class=\"prep-text\"><strong>Enable two-factor authentication</strong> wherever it is offered. On MyChart, Maple, or MyHealth Ontario, this means a code is sent to your phone each time you log in — an extra layer of protection even if someone learns your password.</span>\n        </div>\n        <div class=\"prep-item\">\n          <span class=\"prep-num\">💬</span>\n          <span class=\"prep-text\"><strong>Use the portal's secure messaging system</strong> for health questions — not regular email. Patient portal messages are encrypted and private. Standard email (Gmail, Yahoo, Hotmail) is <em>not</em> a secure way to share health information.</span>\n        </div>\n        <div class=\"prep-item\">\n          <span class=\"prep-num\">🚫</span>\n          <span class=\"prep-text\"><strong>Be alert to suspicious emails.</strong> Ontario hospitals and provincial health systems will <strong>never</strong> ask for your health card number or personal details by sending you an unsolicited email. If you receive such a message, do not reply and do not click any links.</span>\n        </div>\n      </div>"
+      "content": "<div class=\"prep-list\">\n        <div class=\"prep-item\">\n          <span class=\"prep-num\">🔑</span>\n          <span class=\"prep-text\"><strong>Use a strong, unique password</strong> for each health portal — never use the same password as your email or banking app. See Module 3 (Passwords) for help creating strong passwords and using a password manager.</span>\n        </div>\n        <div class=\"prep-item\">\n          <span class=\"prep-num\">📲</span>\n          <span class=\"prep-text\"><strong>Enable two-factor authentication</strong> wherever it is offered. This usually means a code is sent to your phone each time you log in — an extra layer of protection even if someone learns your password.</span>\n        </div>\n        <div class=\"prep-item\">\n          <span class=\"prep-num\">💬</span>\n          <span class=\"prep-text\"><strong>Use the portal's secure messaging system</strong> for health questions — not regular email. Patient portal messages are encrypted and private. Standard email (Gmail, Yahoo, Hotmail) is <em>not</em> a secure way to share health information.</span>\n        </div>\n        <div class=\"prep-item\">\n          <span class=\"prep-num\">🚫</span>\n          <span class=\"prep-text\"><strong>Be alert to suspicious emails.</strong> Ontario hospitals and provincial health systems will <strong>never</strong> ask for your health card number or personal details by sending you an unsolicited email. If you receive such a message, do not reply and do not click any links.</span>\n        </div>\n      </div>"
     },
     {
       "type": "warning",
@@ -506,7 +506,7 @@
     },
     {
       "type": "raw_html",
-      "content": "<div class=\"scenario-card\">\n        <strong>Exercise 1: Create a MyHealth Ontario Account</strong>\n        <p>Go to <strong>myhealth.ontario.ca</strong> on your device. Create a free account using your health card number and date of birth. Once logged in, find your COVID-19 vaccination record and try downloading or saving the QR code to your phone's Wallet app.</p>\n      </div>"
+      "content": "<div class=\"scenario-card\">\n        <strong>Exercise 1: Get Ready for My Health Record</strong>\n        <p>Look at the expiry date on your Ontario photo health card, and make sure your smartphone camera works. You need both to set up your account.</p>\n      </div>"
     },
     {
       "type": "raw_html",
@@ -518,7 +518,7 @@
     },
     {
       "type": "raw_html",
-      "content": "<div class=\"scenario-card\">\n        <strong>Exercise 4: Save the Ontario Telehealth Number Right Now</strong>\n        <p>Open the Contacts app on your phone. Add a new contact named <strong>\"Ontario Telehealth Nurse\"</strong> with the phone number <strong>1-866-797-0000</strong>. Having it saved means you will not need to search for it when you are feeling unwell and just want to speak with a nurse.</p>\n      </div>"
+      "content": "<div class=\"scenario-card\">\n        <strong>Exercise 4: Save the Health811 Number Right Now</strong>\n        <p>Open the Contacts app on your phone. Add a new contact named <strong>\"Health811 Nurse\"</strong> with the phone number <strong>811</strong>. Having it saved means you will not need to search for it when you are feeling unwell and just want to speak with a nurse.</p>\n      </div>"
     },
     {
       "type": "heading",
@@ -531,11 +531,11 @@
     },
     {
       "type": "raw_html",
-      "content": "<div class=\"checklist\">\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-1\" data-id=\"learned-m15-1\">\n          <label class=\"progress-label\" for=\"learned-m15-1\">I know what types of medical issues are appropriate for telehealth vs. in-person visits</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-2\" data-id=\"learned-m15-2\">\n          <label class=\"progress-label\" for=\"learned-m15-2\">I know how to register for or access my hospital's patient portal (MyChart)</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-3\" data-id=\"learned-m15-3\">\n          <label class=\"progress-label\" for=\"learned-m15-3\">I can book a LifeLabs or Dynacare appointment online</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-4\" data-id=\"learned-m15-4\">\n          <label class=\"progress-label\" for=\"learned-m15-4\">I know how video doctor visits work and how to prepare for one</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-5\" data-id=\"learned-m15-5\">\n          <label class=\"progress-label\" for=\"learned-m15-5\">I have saved the Ontario Telehealth number (1-866-797-0000) in my contacts</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-6\" data-id=\"learned-m15-6\">\n          <label class=\"progress-label\" for=\"learned-m15-6\">I know how to request a prescription refill through a pharmacy app</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-7\" data-id=\"learned-m15-7\">\n          <label class=\"progress-label\" for=\"learned-m15-7\">I can access my vaccination record through MyHealth Ontario</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-8\" data-id=\"learned-m15-8\">\n          <label class=\"progress-label\" for=\"learned-m15-8\">I understand how the Ontario Drug Benefit programme helps cover my prescriptions</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-9\" data-id=\"learned-m15-9\">\n          <label class=\"progress-label\" for=\"learned-m15-9\">I know how to protect my privacy when using health apps and portals</label>\n        </div>\n      </div>"
+      "content": "<div class=\"checklist\">\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-1\" data-id=\"learned-m15-1\">\n          <label class=\"progress-label\" for=\"learned-m15-1\">I know what types of medical issues are appropriate for telehealth vs. in-person visits</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-2\" data-id=\"learned-m15-2\">\n          <label class=\"progress-label\" for=\"learned-m15-2\">I know how to register for or access my hospital's patient portal (MyChart)</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-3\" data-id=\"learned-m15-3\">\n          <label class=\"progress-label\" for=\"learned-m15-3\">I can book a LifeLabs or Dynacare appointment online</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-4\" data-id=\"learned-m15-4\">\n          <label class=\"progress-label\" for=\"learned-m15-4\">I know how video doctor visits work and how to prepare for one</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-5\" data-id=\"learned-m15-5\">\n          <label class=\"progress-label\" for=\"learned-m15-5\">I have saved the Health811 number (811) in my contacts</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-6\" data-id=\"learned-m15-6\">\n          <label class=\"progress-label\" for=\"learned-m15-6\">I know how to request a prescription refill through a pharmacy app</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-7\" data-id=\"learned-m15-7\">\n          <label class=\"progress-label\" for=\"learned-m15-7\">I know what I need to set up My Health Record</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-8\" data-id=\"learned-m15-8\">\n          <label class=\"progress-label\" for=\"learned-m15-8\">I understand how the Ontario Drug Benefit programme helps cover my prescriptions</label>\n        </div>\n        <div class=\"progress-item\">\n          <input type=\"checkbox\" class=\"progress-checkbox\" id=\"learned-m15-9\" data-id=\"learned-m15-9\">\n          <label class=\"progress-label\" for=\"learned-m15-9\">I know how to protect my privacy when using health apps and portals</label>\n        </div>\n      </div>"
     },
     {
       "type": "raw_html",
-      "content": "<div class=\"local-help-section\">\n        <h3>Canadian Resources — Telehealth &amp; Health Portals</h3>\n\n        <div class=\"resource-link-list\">\n          <div class=\"resource-link-item\">\n            <strong>Ontario Telehealth (FREE 24/7 nurse line)</strong>\n            <a href=\"tel:+18667970000\">1-866-797-0000</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>MyHealth Ontario (vaccination records, lab results)</strong>\n            <a href=\"https://myhealth.ontario.ca\" target=\"_blank\" rel=\"noopener\">myhealth.ontario.ca</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>LifeLabs online booking</strong>\n            <a href=\"https://www.lifelabs.com/book-appointment\" target=\"_blank\" rel=\"noopener\">lifelabs.com/book-appointment</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>Dynacare online booking</strong>\n            <a href=\"https://www.dynacare.ca\" target=\"_blank\" rel=\"noopener\">dynacare.ca</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>Maple virtual care (on-demand doctors)</strong>\n            <a href=\"https://www.getmaple.ca\" target=\"_blank\" rel=\"noopener\">getmaple.ca</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>TELUS Health Virtual Care</strong>\n            <a href=\"https://www.telushealth.com\" target=\"_blank\" rel=\"noopener\">telushealth.com</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>Ontario Drug Benefit programme</strong>\n            <a href=\"tel:+18884050405\">1-888-405-0405</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>IPC Ontario (health privacy complaints)</strong>\n            <a href=\"tel:+18003870073\">1-800-387-0073</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>ServiceOntario (general inquiries)</strong>\n            <a href=\"tel:+18002678097\">1-800-267-8097</a>\n          </div>\n        </div>\n      </div>"
+      "content": "<div class=\"local-help-section\">\n        <h3>Canadian Resources — Telehealth &amp; Health Portals</h3>\n\n        <div class=\"resource-link-list\">\n          <div class=\"resource-link-item\">\n            <strong>Health811 (FREE 24/7 nurse line)</strong>\n            <a href=\"tel:811\">811</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>My Health Record (lab results, medications)</strong>\n            <a href=\"https://ontariohealth.ca/digital/programs-services/patient-access-digital-health\" target=\"_blank\" rel=\"noopener\">ontariohealth.ca</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>LifeLabs online booking</strong>\n            <a href=\"https://www.lifelabs.com/book-appointment\" target=\"_blank\" rel=\"noopener\">lifelabs.com/book-appointment</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>Dynacare online booking</strong>\n            <a href=\"https://www.dynacare.ca\" target=\"_blank\" rel=\"noopener\">dynacare.ca</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>Maple virtual care (on-demand doctors)</strong>\n            <a href=\"https://www.getmaple.ca\" target=\"_blank\" rel=\"noopener\">getmaple.ca</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>TELUS Health Virtual Care</strong>\n            <a href=\"https://www.telushealth.com\" target=\"_blank\" rel=\"noopener\">telushealth.com</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>Ontario Drug Benefit programme</strong>\n            <a href=\"tel:+18884050405\">1-888-405-0405</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>IPC Ontario (health privacy complaints)</strong>\n            <a href=\"tel:+18003870073\">1-800-387-0073</a>\n          </div>\n          <div class=\"resource-link-item\">\n            <strong>ServiceOntario (general inquiries)</strong>\n            <a href=\"tel:+18002678097\">1-800-267-8097</a>\n          </div>\n        </div>\n      </div>"
     },
     {
       "type": "raw_html",
@@ -583,7 +583,7 @@
       "explanation": "Many Ontario family doctors offer video appointments through portals like MyChart or Ocean. You can also use Maple for same-day virtual appointments (fees may apply)."
     },
     {
-      "question": "Ontario Telehealth (Health 811) provides:",
+      "question": "Health811 provides:",
       "options": [
         "Emergency ambulance dispatch",
         "Free, 24/7 telephone health advice from a registered nurse",
