@@ -666,7 +666,7 @@
       '6': {
         title: 'Module 6: Banking &amp; Transactions',
         tips: [
-          'Your bank will never phone, email, or text you to ask for your password, PIN, one-time code, or security questions. If someone contacts you asking for these, hang up and call your bank directly using the number on the back of your card.',
+          'Your bank will never phone, email, or text you to ask for your password, PIN, one-time code, or security questions. If someone contacts you asking for these, hang up and call your bank directly using the number on the back of your card. Use a different phone if you can, or wait 10 minutes before you call, because the scammer may still be on the line.',
           'When shopping online, check that the web address starts with https:// (the "s" means secure) and look for the padlock icon before entering any payment details.',
           'Always sign out fully when you finish online banking — especially on a shared computer. Simply closing the browser window is not enough.'
         ]
@@ -809,7 +809,7 @@
       { warning: '"Your iPad has a virus"', detail: 'This is always fake. iPads do not get viruses from websites. Press Home and ignore it.' },
       { warning: 'Gift Card Payment Requests', detail: 'No legitimate business or government agency will ever ask you to pay with gift cards.' },
       { warning: 'Grandparent Scam', detail: 'Callers pretend to be a grandchild in trouble. Call your grandchild directly on their known number first.' },
-      { warning: 'Bank "Fraud Department" Calls', detail: 'Hang up and call your bank\'s number on the back of your card — never call back the number they give you.' }
+      { warning: 'Bank "Fraud Department" Calls', detail: 'Hang up and call your bank\'s number on the back of your card — never call back the number they give you. Use a different phone if you can, or wait 10 minutes before you call, because the scammer may still be on the line.' }
     ];
 
     // Update selection count whenever a checkbox changes
@@ -999,9 +999,7 @@
       }
 
       html += '<div class="footer-note">Digital Confidence Centre &mdash; Free digital literacy training for Ontario seniors. Visit: twobirds-kramerica.github.io/digital-confidence/ &nbsp;|&nbsp; Free help: Connected Canadians 1-877-304-5813</div>';
-      html += '  <script src="js/offline-banner.js" defer></script>
-<script>document.getElementById('copyright-year').textContent = new Date().getFullYear();</script>
-</body></html>';
+      html += '</body></html>';
 
       var win = window.open('', '_blank');
       if (!win) {

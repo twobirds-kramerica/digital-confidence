@@ -167,7 +167,7 @@ var DC_QUIZ = (function () {
         'Ask them to call back in an hour'
       ],
       correct: 2,
-      explain: 'Your real bank will NEVER ask for your password or PIN — not by phone, not by email, not by text. This is a social engineering scam. Hang up and call your bank using only the number printed on your card to verify whether there\'s a real issue.'
+      explain: 'Your real bank will NEVER ask for your password or PIN — not by phone, not by email, not by text. This is a social engineering scam. Hang up and call your bank using only the number printed on your card to verify whether there\'s a real issue. Use a different phone if you can, or wait 10 minutes before you call, because the scammer may still be on the line.'
     },
     {
       module: 'Module 6: Banking & Transactions',
