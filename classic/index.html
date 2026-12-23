@@ -15,7 +15,7 @@
   <meta name="description" content="How do seniors learn to use the internet safely in Canada? The Digital Confidence Centre offers 30 free, self-paced modules on scam protection, online banking, video calls, and AI — written in plain language for older adults. No account needed.">
   <meta name="keywords" content="digital literacy Canada, technology help seniors, iPad training older adults, online safety seniors, digital learning free Canada, bilingual digital literacy">
   <meta property="og:title" content="Digital Confidence Centre — Free Digital Learning for All Canadians">
-  <meta property="og:description" content="Free bilingual digital literacy learning for all Canadians. 29 self-paced modules. Available coast to coast with local resources for every province.">
+  <meta property="og:description" content="Free bilingual digital literacy learning for all Canadians. 35 self-paced modules. Available coast to coast with local resources for every province.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_CA">
   <meta property="og:locale:alternate" content="fr_CA">
@@ -44,7 +44,7 @@
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://twobirds-kramerica.github.io/digital-confidence/">
   <meta property="twitter:title" content="Digital Confidence Centre — Free Digital Learning for All Canadians">
-  <meta property="twitter:description" content="Free bilingual digital literacy learning for all Canadians. 29 self-paced modules covering online safety, banking, video calls, AI, and more.">
+  <meta property="twitter:description" content="Free bilingual digital literacy learning for all Canadians. 35 self-paced modules covering online safety, banking, video calls, AI, and more.">
   <meta property="twitter:image" content="https://twobirds-kramerica.github.io/digital-confidence/images/senior-woman-ipad.jpg">
   <script type="application/ld+json">
   {
@@ -248,7 +248,7 @@
   <noscript>
     <div style="padding:20px;font-family:Georgia,serif;max-width:800px;margin:0 auto">
       <p>Digital Confidence Centre</p>
-      <p>Free digital literacy learning for all Canadians — 29 self-paced modules covering online safety, banking, video calls, AI, and more.</p>
+      <p>Free digital literacy learning for all Canadians — 35 self-paced modules covering online safety, banking, video calls, AI, and more.</p>
       <nav>
         <a href="index.html">Home</a> |
             <a href="digital-literacy-101.html">Modules</a> |
@@ -442,7 +442,7 @@
       <div class="welcome-hero welcome-hero-inner">
         <div class="welcome-hero-text">
           <h1>Feel safe and confident on your phone or iPad. Free.</h1>
-          <p class="subtitle">29 free lessons for Canadians who want to avoid scams, video call family, and use their device with ease. No account, no signup, no rush.</p>
+          <p class="subtitle">35 free lessons for Canadians who want to avoid scams, video call family, and use their device with ease. No account, no signup, no rush.</p>
           <p class="tagline">You are not behind. You are right on time.</p>
         </div>
         <div class="welcome-hero-image">
@@ -460,7 +460,7 @@
       <div id="final-quiz-banner" class="final-quiz-banner" aria-live="polite">
         <div class="fqb-icon" aria-hidden="true">🏆</div>
         <div class="fqb-text">
-          <h2>You've Completed All 29 Modules!</h2>
+          <h2>You've Completed the Modules!</h2>
           <p>Take the Final Assessment to earn your Certificate of Completion.</p>
           <a href="final-quiz.html" class="btn-success">Take Final Assessment →</a>
         </div>
@@ -1041,7 +1041,7 @@
         <div style="display:flex;align-items:center;gap:var(--space-3);flex-wrap:wrap">
           <div style="flex:1;min-width:0">
             <p style="font-size:var(--font-size-sm);font-weight:var(--font-weight-bold);text-transform:uppercase;letter-spacing:var(--letter-spacing-wide);color:var(--color-primary);margin-bottom:0.2rem">Your Progress</p>
-            <p style="font-size:var(--font-size-base);font-weight:var(--font-weight-bold);color:var(--color-text)" id="dcc-progress-text">0 of 29 modules with results</p>
+            <p style="font-size:var(--font-size-base);font-weight:var(--font-weight-bold);color:var(--color-text)" id="dcc-progress-text">No module results yet</p>
             <div style="height:8px;background:var(--color-primary-light);border-radius:var(--radius-sm);margin-top:var(--space-2);overflow:hidden">
               <div id="dcc-progress-bar" style="height:100%;background:var(--color-primary);border-radius:var(--radius-sm);transition:width 0.4s;width:0%"></div>
             </div>
@@ -1465,7 +1465,7 @@
         var detailEl = document.getElementById('dcc-progress-detail');
         if (!widget) return;
         widget.style.display = '';
-        textEl.textContent = count + ' of ' + total + ' module' + (count !== 1 ? 's' : '') + ' started';
+        textEl.textContent = count + ' module' + (count !== 1 ? 's' : '') + ' started';
         var pct = Math.round((count / total) * 100);
         barEl.style.width = pct + '%';
         var stripEl = document.getElementById('progress-strip-fill');

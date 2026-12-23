@@ -60,7 +60,7 @@ window.DC_SEARCH_INDEX = [
   { type: 'Page', title: 'Glossary', url: 'glossary.html', excerpt: 'Plain-language definitions for tech terms — AI, passwords, scams, apps and more' },
   { type: 'Page', title: 'FAQ', url: 'faq.html', excerpt: 'Answers to common questions about digital safety, AI, smart home, banking, and more' },
   { type: 'Page', title: 'Scam Simulator', url: 'scam-simulator.html', excerpt: 'Practice spotting scams — 37 interactive scenarios covering phone, email, and text scams' },
-  { type: 'Page', title: 'Final Quiz', url: 'final-quiz.html', excerpt: 'Test your knowledge across all 16 modules — earn your Digital Confidence certificate' },
+  { type: 'Page', title: 'Final Quiz', url: 'final-quiz.html', excerpt: 'Test your knowledge across the modules — earn your Digital Confidence certificate' },
   { type: 'Page', title: 'Print Centre', url: 'print-centre.html', excerpt: 'Build and print your personalised cheat sheet from any combination of modules' },
   { type: 'Page', title: 'Resources', url: 'resources.html', excerpt: 'Tools, apps, and recommended services for Canadian seniors' },
   { type: 'Page', title: 'Get Help — Support Directory', url: 'resources/support-directory.html', excerpt: 'Connected Canadians, Canadian Anti-Fraud Centre, Apple Support, local Ontario resources' },

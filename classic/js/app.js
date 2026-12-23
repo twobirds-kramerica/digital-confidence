@@ -161,9 +161,9 @@ document.addEventListener('click', function (e) {
 
   var MESSAGES = {
     4:  { icon: '🌟', text: 'Brilliant — you\'ve finished 4 modules! You\'re building real confidence.' },
-    8:  { icon: '🏅', text: 'Halfway there! 8 modules complete — you should be proud of yourself.' },
-    12: { icon: '🎖️', text: 'Amazing work — 12 modules done! You\'re nearly at the finish line.' },
-    16: { icon: '🏆', text: 'Outstanding! All 16 core modules complete. You have earned your Digital Confidence!' }
+    8:  { icon: '🏅', text: '8 modules complete — you should be proud of yourself.' },
+    12: { icon: '🎖️', text: 'Amazing work — 12 modules done!' },
+    16: { icon: '🏆', text: 'Outstanding! 16 modules complete!' }
   };
 
   function countCompletedModules() {

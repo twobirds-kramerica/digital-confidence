@@ -100,8 +100,8 @@
       isFr ? 'Vous progressez bien&nbsp;!' : "You're making progress!",
       (greeting ? '<strong>' + escHtml(greeting) + '</strong><br>' : '') +
       (isFr
-        ? 'Vous avez terminé <strong>' + count + ' module' + (count > 1 ? 's' : '') + '</strong> sur 21 (' + pct + '&nbsp;%). ' + keepGoing + '.'
-        : 'You\'ve completed <strong>' + count + ' of 21 modules</strong> (' + pct + '%). ' + keepGoing + '.') +
+        ? 'Vous avez terminé <strong>' + count + ' module' + (count > 1 ? 's' : '') + '</strong>. ' + keepGoing + '.'
+        : 'You\'ve completed <strong>' + count + ' module' + (count > 1 ? 's' : '') + '</strong>. ' + keepGoing + '.') +
       (continueModule
         ? ' <a href="' + modHref(continueModule) + '" style="color:#1565C0;font-weight:600">' +
           (isFr ? 'Continuer au module ' + continueModule + ' →' : 'Continue to Module ' + continueModule + ' →') + '</a>'
@@ -120,8 +120,8 @@
       isFr ? 'Vous êtes à mi-chemin&nbsp;!' : "You're halfway there!",
       (greeting ? '<strong>' + escHtml(greeting) + '</strong><br>' : '') +
       (isFr
-        ? '<strong>' + count + ' modules terminés</strong> sur 21 (' + pct2 + '&nbsp;%). ' + keepGoing2 + '.'
-        : '<strong>' + count + ' of 21 modules completed</strong> (' + pct2 + '%). ' + keepGoing2 + '.') +
+        ? '<strong>' + count + ' modules terminés</strong>. ' + keepGoing2 + '.'
+        : '<strong>' + count + ' modules completed</strong>. ' + keepGoing2 + '.') +
       (continueModule
         ? ' <a href="' + modHref(continueModule) + '" style="color:#6a1b9a;font-weight:600">' +
           (isFr ? 'Continuer au module ' + continueModule + ' →' : 'Continue to Module ' + continueModule + ' →') + '</a>'
@@ -140,8 +140,8 @@
       isFr ? 'Presque là&nbsp;!' : "Almost there!",
       (greeting ? '<strong>' + escHtml(greeting) + '</strong><br>' : '') +
       (isFr
-        ? '<strong>' + count + ' modules terminés</strong> sur 21 (' + pct3 + '&nbsp;%). ' + almostThere + '.'
-        : '<strong>' + count + ' of 21 modules completed</strong> (' + pct3 + '%). ' + almostThere + '.') +
+        ? '<strong>' + count + ' modules terminés</strong>. ' + almostThere + '.'
+        : '<strong>' + count + ' modules completed</strong>. ' + almostThere + '.') +
       (continueModule
         ? ' <a href="' + modHref(continueModule) + '" style="color:#e65100;font-weight:600">' +
           (isFr ? 'Continuer au module ' + continueModule + ' →' : 'Continue to Module ' + continueModule + ' →') + '</a>'
@@ -156,8 +156,8 @@
       isFr ? 'Félicitations&nbsp;! Tous les modules terminés.' : 'Congratulations! All modules complete.',
       (greeting ? '<strong>' + escHtml(greeting) + '</strong><br>' : '') +
       (isFr
-        ? 'Vous avez terminé tous les 21 modules du Centre de confiance numérique. Vous êtes prêt·e à naviguer le monde numérique en toute confiance&nbsp;!'
-        : 'You\'ve completed all 21 Digital Confidence Centre modules. You\'re ready to navigate the digital world with confidence!'),
+        ? 'Vous avez terminé les modules du Centre de confiance numérique. Vous êtes prêt·e à naviguer le monde numérique en toute confiance&nbsp;!'
+        : 'You\'ve completed the Digital Confidence Centre modules. You\'re ready to navigate the digital world with confidence!'),
       isFr ? 'Voir votre certificat →' : 'View Your Certificate →',
       'final-quiz.html',
       '#e8f5e9',
