@@ -5,49 +5,70 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script>
     (function () {
-      var t = null;
-      try { t = localStorage.getItem("dccv2-theme"); } catch (e) {}
+      var t = null, s = null;
+      try { t = localStorage.getItem("dccv2-theme"); s = localStorage.getItem("dccv2-text-size"); } catch (e) {}
       if (!t) t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
       document.documentElement.setAttribute("data-theme", t);
+      if (s) document.documentElement.classList.add("text-size-" + s);
     })();
   </script>
   <title>The Pressure You Can Name - Social pressure - DCC Youth</title>
   <link rel="canonical" href="https://twobirds-kramerica.github.io/digital-confidence/youth/module-pressure.html">
-  <meta name="description" content="Guilt trips, group pile-ons, streak mechanics, and 'if you were really my friend' - four real scenarios for teens. When you can name the tactic, you can choose your own response.">
+  <meta name="description" content="Four scenarios on online peer pressure, guilt lines in chats and clear ways to set boundaries. Free, Canadian, no account.">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="../manifest.json">
   <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="../css/tokens.css">
-  <link rel="stylesheet" href="youth.css">
+  <link rel="stylesheet" href="../css/dcc-shared.css">
+<noscript><style>.yt-scenario,.yt-debrief{display:block!important;}</style></noscript>
 </head>
 <body class="yt-body">
 
 <a class="yt-skip" href="#main">Skip to main content</a>
 
-<header class="yt-header">
-  <a class="yt-brand" href="index.html">Digital Confidence <span class="yt-brand-tag">Youth</span></a>
-  <button class="yt-theme-btn" type="button" id="theme-btn" aria-pressed="false">Dark mode</button>
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand yt-brand" href="../youth/index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Digital Confidence Centre · Youth</span></a>
+  <nav class="dcc-nav" aria-label="Main">
+   <a href="../youth/index.html">Home</a><a href="../youth/index.html#lessons">Lessons</a><a href="../youth/index.html#youth-help-h">Get help now</a>
+   <a class="lang-link" href="../fr/index.html" lang="fr-CA">Français (accueil)</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Listen</button>
+  <div class="text-size-group" role="group" aria-label="Text size">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Standard text">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Larger text">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Largest text">A++</button>
+  </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Dark mode</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Display</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Reading font</button>
+   <div class="rate-group" role="group" aria-label="Reading speed">
+    <button class="ts-btn" type="button" data-read-rate="slow">Slower</button><button class="ts-btn" type="button" data-read-rate="normal">Normal</button><button class="ts-btn" type="button" data-read-rate="fast">Faster</button>
+   </div>
+  </div>
+ </div>
 </header>
 
-<section class="yt-hero" aria-label="Module introduction">
+<section class="yt-hero" aria-label="Lesson introduction">
   <div class="yt-container">
-    <span class="yt-eyebrow">Friends &amp; pressure &middot; About 15 minutes</span>
+    <div class="dcc-lesson-meta">
+      <a class="lesson-back" href="index.html">← All youth lessons</a>
+      <span class="ttc">About 15 min</span>
+    </div>
     <h1>The Pressure You Can Name</h1>
-    <p>Guilt trips, group pile-ons, streak mechanics, and &ldquo;if you were really my friend&rdquo; &mdash; four real scenarios. When you can name the tactic, you can choose your own response.</p>
+    <p class="lead">Recognise pressure lines in chats and group threads, and practise choosing how you want to answer.</p>
   </div>
 </section>
 
-<main id="main" class="yt-container">
+<main id="main" tabindex="-1" class="yt-container">
 
-  <ul class="yt-straight" aria-label="How this works">
-    <li>Four situations</li>
-    <li>You choose, then we debrief</li>
-    <li>No grade, nothing to break</li>
-  </ul>
 
-  <div class="yt-takeaway">
+<div class="yt-takeaway">
     <h2>Straight with you</h2>
-    <p>Social pressure is designed to work fast. The moment you feel &ldquo;everyone&rsquo;s doing it&rdquo; or &ldquo;if you really cared,&rdquo; that urgency is the tactic itself. Naming it &mdash; even just to yourself &mdash; buys the second you need to decide on your own terms. That is the whole skill.</p>
+    <p>Social pressure is designed to work fast. The moment you feel &ldquo;everyone&rsquo;s doing it&rdquo; or &ldquo;if you really cared,&rdquo; that urgency is the tactic itself. Naming it, even just to yourself, buys the second you need to decide on your own terms. That is the whole skill.</p>
   </div>
 
   <div class="yt-progress" aria-hidden="true">
@@ -67,18 +88,18 @@
     <div class="yt-scenario-body">
       <h2 class="yt-scenario-title">&ldquo;If you were really my friend&hellip;&rdquo;</h2>
       <div class="yt-story">
-        <p>A 16-year-old has been close online friends with someone for about six months. One evening, the other person says: &ldquo;If you really trusted me, you would share your live location with me.&rdquo; When she hesitates, they follow up: &ldquo;Fine &mdash; I guess you never actually cared.&rdquo; She feels guilty. She also feels confused, because she does care.</p>
+        <p>A 16-year-old has been close online friends with someone for about six months. One evening, the other person says: &ldquo;If you really trusted me, you would share your live location with me.&rdquo; When she hesitates, they follow up: &ldquo;Fine: I guess you never actually cared.&rdquo; She feels guilty. She also feels confused, because she does care.</p>
       </div>
       <p class="yt-question">When someone says &ldquo;if you really cared about me, you would [do X],&rdquo; what is most likely happening?</p>
       <div class="yt-answers" data-sc="0">
-        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> They are probably right &mdash; showing you care sometimes means doing what they ask</button>
-        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">B</span> This is a conditional threat &mdash; the relationship is being used as leverage to pressure a specific action</button>
+        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> They are probably right: showing you care sometimes means doing what they ask</button>
+        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">B</span> This is a conditional threat: the relationship is being used as leverage to pressure a specific action</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">C</span> It depends on how long you have known the person and how close you are</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">D</span> The friendship has become unhealthy and should end immediately</button>
       </div>
       <div class="yt-debrief" id="db-0">
         <p class="yt-debrief-label">Naming the conditional threat</p>
-        <p>Real care and real limits coexist. The phrase &ldquo;if you really cared, you would&rdquo; is a conditional threat &mdash; it ties the proof of your feelings to a specific action, making any limit you set look like a lack of care. This tactic works because it reframes &ldquo;no&rdquo; as evidence you don&rsquo;t care, rather than evidence that you have your own judgement. Noticing the structure &mdash; &ldquo;comply or your care is questioned&rdquo; &mdash; is the skill. A friendship that requires you to overrule your own judgement to prove itself is asking for something real relationships do not ask for.</p>
+        <p>Real care and real limits coexist. The phrase &ldquo;if you really cared, you would&rdquo; is a conditional threat: it ties the proof of your feelings to a specific action, making any limit you set look like a lack of care. This tactic works because it reframes &ldquo;no&rdquo; as evidence you don&rsquo;t care, rather than evidence that you have your own judgement. Noticing the structure, &ldquo;comply or your care is questioned&rdquo;, is the skill. A friendship that requires you to overrule your own judgement to prove itself is asking for something real relationships do not ask for.</p>
       </div>
       <button class="yt-next" id="next-0">Next scenario &rarr;</button>
     </div>
@@ -93,18 +114,18 @@
     <div class="yt-scenario-body">
       <h2 class="yt-scenario-title">The group pile-on</h2>
       <div class="yt-story">
-        <p>A 14-year-old is in a group chat where classmates are sharing screenshots from someone&rsquo;s private social account and laughing. Someone tags him: &ldquo;Don&rsquo;t be the one who doesn&rsquo;t get it.&rdquo; Another person says &ldquo;everyone&rsquo;s sharing it &mdash; it&rsquo;s just a joke.&rdquo; He is uncomfortable. He also does not want to be the person who says nothing or the person who says something wrong.</p>
+        <p>A 14-year-old is in a group chat where classmates are sharing screenshots from someone&rsquo;s private social account and laughing. Someone tags him: &ldquo;Don&rsquo;t be the one who doesn&rsquo;t get it.&rdquo; Another person says &ldquo;everyone&rsquo;s sharing it: it&rsquo;s just a joke.&rdquo; He is uncomfortable. He also does not want to be the person who says nothing or the person who says something wrong.</p>
       </div>
       <p class="yt-question">What is the most accurate description of what is happening in this group chat?</p>
       <div class="yt-answers" data-sc="1">
-        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> Normal humour &mdash; if most people are laughing, it is probably not serious</button>
+        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> Normal humour: if most people are laughing, it is probably not serious</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">B</span> He should forward it and then report the original content separately</button>
-        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">C</span> Peer pressure &mdash; social belonging is being used as leverage; &ldquo;everyone else is doing it&rdquo; is not a reason</button>
+        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">C</span> Peer pressure: social belonging is being used as leverage; &ldquo;everyone else is doing it&rdquo; is not a reason</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">D</span> It only becomes a problem if the person whose content it is finds out</button>
       </div>
       <div class="yt-debrief" id="db-1">
         <p class="yt-debrief-label">Peer pressure is not a reason</p>
-        <p>&ldquo;Everyone else is doing it&rdquo; describes what the group is doing. It does not tell you whether the thing is worth doing. Peer pressure works by making belonging conditional on participation &mdash; the implicit message is &ldquo;comply or lose your place in the group.&rdquo; In Canadian schools, sharing someone&rsquo;s private content without consent can constitute cyberbullying under provincial codes of conduct and, depending on the content and age of the people involved, may cross into criminal territory under the Criminal Code of Canada. The clearest first move is to not forward the content. The group&rsquo;s judgement and your own judgement are two separate things &mdash; you can tell them apart when you slow down enough to notice the difference.</p>
+        <p>&ldquo;Everyone else is doing it&rdquo; describes what the group is doing. It does not tell you whether the thing is worth doing. Peer pressure works by making belonging conditional on participation: the implicit message is &ldquo;comply or lose your place in the group.&rdquo; In Canadian schools, sharing someone&rsquo;s private content without consent can constitute cyberbullying under provincial codes of conduct and, depending on the content and age of the people involved, may cross into criminal territory under the Criminal Code of Canada. The clearest first move is to not forward the content. The group&rsquo;s judgement and your own judgement are two separate things: you can tell them apart when you slow down enough to notice the difference.</p>
       </div>
       <button class="yt-next" id="next-1">Next scenario &rarr;</button>
     </div>
@@ -123,14 +144,14 @@
       </div>
       <p class="yt-question">What is most accurately happening here?</p>
       <div class="yt-answers" data-sc="2">
-        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">A</span> App streaks are designed to keep you active &mdash; they measure platform engagement, not the quality of a friendship</button>
-        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">B</span> Her friend is right &mdash; a long streak shows real commitment</button>
+        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">A</span> App streaks are designed to keep you active: they measure platform engagement, not the quality of a friendship</button>
+        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">B</span> Her friend is right: a long streak shows real commitment</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">C</span> She should ask Snapchat to restore the streak so the tension goes away</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">D</span> This means the friendship matters more to one person than the other</button>
       </div>
       <div class="yt-debrief" id="db-2">
         <p class="yt-debrief-label">Streak mechanics are app design, not friendship</p>
-        <p>Snapchat introduced streak mechanics specifically to drive daily active users &mdash; a metric that matters to the company&rsquo;s advertising business. The fire emoji and count are engagement tools. When those tools get attached to real friendship as proof of care, the app&rsquo;s commercial interest and your social life become tangled. Being sick for two days and missing a streak number is not evidence that a friendship matters less. Recognising the streak for what it is &mdash; an app feature, not a relationship barometer &mdash; does not make the friendship less real; it just separates the two things.</p>
+        <p>Snapchat introduced streak mechanics specifically to drive daily active users: a metric that matters to the company&rsquo;s advertising business. The fire emoji and count are engagement tools. When those tools get attached to real friendship as proof of care, the app&rsquo;s commercial interest and your social life become tangled. Being sick for two days and missing a streak number is not evidence that a friendship matters less. Recognising the streak for what it is, an app feature, not a relationship barometer, does not make the friendship less real; it just separates the two things.</p>
       </div>
       <button class="yt-next" id="next-2">Next scenario &rarr;</button>
     </div>
@@ -149,14 +170,14 @@
       </div>
       <p class="yt-question">What is happening in this pattern, and what is the healthy understanding of it?</p>
       <div class="yt-answers" data-sc="3">
-        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> A sign of deep trust &mdash; being the person someone relies on is part of a close friendship</button>
-        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">B</span> Loneliness &mdash; not a manipulation tactic, just someone who needs support</button>
-        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">C</span> Using pain as leverage &mdash; their vulnerability creates guilt and a sense of personal responsibility for another person&rsquo;s wellbeing</button>
-        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">D</span> Normal online friendship &mdash; people share more openly in text than in person</button>
+        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> A sign of deep trust: being the person someone relies on is part of a close friendship</button>
+        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">B</span> Loneliness: not a manipulation tactic, just someone who needs support</button>
+        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">C</span> Using pain as leverage: their vulnerability creates guilt and a sense of personal responsibility for another person&rsquo;s wellbeing</button>
+        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">D</span> Normal online friendship: people share more openly in text than in person</button>
       </div>
       <div class="yt-debrief" id="db-3">
         <p class="yt-debrief-label">Care without responsibility</p>
-        <p>Using pain as leverage is a manipulation pattern: someone uses their own struggles or vulnerability to bind another person to them through guilt. &ldquo;You are the only one&rdquo; places the entire weight of their emotional state on one person &mdash; who then feels that any limit they set causes real harm. The fact that someone is genuinely struggling does not make this pattern healthy or fair to either person. The sustainable response is: caring about someone and being responsible for their emotional state are two different things. A 15-year-old is not equipped to be another person&rsquo;s only support &mdash; and being placed in that role is a form of pressure, not a compliment. <strong>Kids Help Phone</strong> (1-800-668-6868, online at kidshelpphone.ca) exists for exactly this kind of situation &mdash; the person struggling can reach trained counsellors who are actually equipped to help.</p>
+        <p>Using pain as leverage is a manipulation pattern: someone uses their own struggles or vulnerability to bind another person to them through guilt. &ldquo;You are the only one&rdquo; places the entire weight of their emotional state on one person: who then feels that any limit they set causes real harm. The fact that someone is genuinely struggling does not make this pattern healthy or fair to either person. The sustainable response is: caring about someone and being responsible for their emotional state are two different things. A 15-year-old is not equipped to be another person&rsquo;s only support: and being placed in that role is a form of pressure, not a compliment. <strong>Kids Help Phone</strong> (1-800-668-6868, online at kidshelpphone.ca) exists for exactly this kind of situation: the person struggling can reach trained counsellors who are actually equipped to help.</p>
       </div>
       <button class="yt-next" id="next-3">See how you did &rarr;</button>
     </div>
@@ -165,28 +186,20 @@
   <!-- Results -->
   <div class="yt-results" id="results" role="region" aria-label="Your results">
     <p class="yt-score" id="score-line"></p>
-    <p class="yt-score-sub">First-try answers. The point was never the score &mdash; it&rsquo;s that you can now name the tactic the next time you feel it.</p>
+    <p class="yt-score-sub">First-try answers. The point was never the score: it&rsquo;s that you can now name the tactic the next time you feel it.</p>
   </div>
 
   <div class="yt-takeaway">
     <h2>The four things worth keeping</h2>
     <ul>
       <li>&ldquo;If you really cared, you would&hellip;&rdquo; is a conditional threat. A limit you set is not evidence you don&rsquo;t care.</li>
-      <li>&ldquo;Everyone&rsquo;s doing it&rdquo; describes the group &mdash; it doesn&rsquo;t tell you whether the thing is worth doing.</li>
+      <li>&ldquo;Everyone&rsquo;s doing it&rdquo; describes the group: it doesn&rsquo;t tell you whether the thing is worth doing.</li>
       <li>A streak measures app engagement, not friendship. Missing one is not a relationship test you failed.</li>
       <li>Caring about someone and being responsible for their emotional state are two different things. You&rsquo;re allowed both care and limits.</li>
     </ul>
   </div>
 
-  <div class="yt-help">
-    <h2>If any of this hit close to home</h2>
-    <ul>
-      <li><strong>Kids Help Phone</strong> &mdash; call <a href="tel:1-800-668-6868">1-800-668-6868</a> or text <strong>CONNECT</strong> to <strong>686868</strong>. Free, 24/7, confidential, anywhere in Canada. A real person.</li>
-      <li>Feeling pressured by someone &mdash; even a friend &mdash; is worth talking about. Naming it to one trusted person takes most of its power away.</li>
-    </ul>
-  </div>
-
-  <div class="yt-related yt-related-cards">
+<div class="yt-related yt-related-cards">
     <h2>Keep going</h2>
     <ul class="yt-grid">
       <li class="yt-card">
@@ -197,7 +210,7 @@
       <li class="yt-card">
         <span class="yt-card-tag">Games &amp; spending</span>
         <h3><a href="module-gems.html">Gems Are Real Money</a></h3>
-        <p>Loot boxes, grind walls, and item-shop timers &mdash; the design tricks that turn play into spending.</p>
+        <p>Loot boxes, grind walls, and item-shop timers: the design tricks that turn play into spending.</p>
       </li>
     </ul>
   </div>
@@ -205,6 +218,18 @@
   <nav class="yt-footnav" aria-label="Module navigation">
     <a href="index.html">&larr; All youth modules</a>
   </nav>
+
+
+  <section aria-labelledby="youth-help-h" class="youth-help dcc-help-box">
+<h2 id="youth-help-h" tabindex="-1">Get help now</h2>
+<p>You do not have to handle threats, pressure or heavy feelings alone.</p>
+<ul>
+<li>Kids Help Phone, 24/7 and confidential: call <a href="tel:18006686868">1-800-668-6868</a> or text CONNECT to <a href="sms:686868">686868</a>.</li>
+<li>Someone threatening to share an image: <a href="https://needhelpnow.ca/" rel="noopener">NeedHelpNow.ca</a>.</li>
+<li>Report online exploitation or image threats: <a href="https://cybertip.ca" rel="noopener noreferrer">Cybertip.ca</a>.</li>
+<li>In danger right now? <a href="tel:911">Call 911</a>.</li>
+</ul>
+</section>
 
 </main>
 
@@ -215,26 +240,14 @@
       <a href="../index.html">Main site</a>
       <a href="../privacy.html">Privacy</a>
     </nav>
-    <p>Digital Confidence Centre &middot; Free for everyone, always &middot; Canada</p>
+    <p>Digital Confidence Centre · Two Birds Innovation · Canada</p>
   </div>
 </footer>
 
 <script>
   (function () {
-    // theme toggle
-    var btn = document.getElementById("theme-btn");
-    function syncTheme() {
-      var dark = document.documentElement.getAttribute("data-theme") === "dark";
-      btn.textContent = dark ? "Light mode" : "Dark mode";
-      btn.setAttribute("aria-pressed", dark ? "true" : "false");
-    }
-    btn.addEventListener("click", function () {
-      var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      document.documentElement.setAttribute("data-theme", next);
-      try { localStorage.setItem("dccv2-theme", next); } catch (e) {}
-      syncTheme();
-    });
-    syncTheme();
+
+
 
     // scenario engine
     var TOTAL = 4;
@@ -293,5 +306,6 @@
   })();
 </script>
 
+<script src="../js/dcc.js"></script>
 </body>
 </html>

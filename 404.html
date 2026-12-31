@@ -20,6 +20,13 @@
     main { max-width: 34rem; }
     h1 { font-size: 1.75rem; color: #1D4E89; }
     a { color: #1D4E89; font-weight: 600; }
+    a:focus-visible { outline: 3px solid #8A5A00; outline-offset: 2px; border-radius: 4px; }
+    .skip-link {
+      position: absolute; left: -9999px; top: 0; z-index: 10;
+      background: #1D4E89; color: #FFFFFF; padding: 0.65rem 1rem;
+      border-radius: 4px; text-decoration: none; font-weight: 600;
+    }
+    .skip-link:focus { left: 0.75rem; top: 0.75rem; }
     .note {
       margin-top: 2rem; padding: 1rem 1.25rem;
       border: 1px solid #C7D3E3; border-radius: 8px;
@@ -28,12 +35,14 @@
     @media (prefers-color-scheme: dark) {
       body { background: #101820; color: #E6ECF3; }
       h1, a { color: #8FB6E8; }
+      a:focus-visible { outline-color: #E0A63A; }
       .note { background: #18232F; border-color: #2C3E52; }
     }
   </style>
 </head>
 <body>
-  <main>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <main id="main" tabindex="-1">
     <h1>We couldn't find that page</h1>
     <p>The page you were looking for isn't here. Nothing is wrong with your
        device — the address just doesn't match a page on this site.</p>

@@ -1,0 +1,741 @@
+/* ============================================================================
+   DCC Restyled Interface Layer (Working Preview — 2026-12-25)
+   ----------------------------------------------------------------------------
+   Design language: warm-approachable-senior (design-languages.md #8) +
+   warm-editorial-humanist (§1) layered surface discipline & chapter breathing
+   room. Deliberately distinct from SimpleMesa (no autumn harvest palette, no
+   rust/brown surfaces, no potluck card badges).
+
+   Loaded AFTER tokens.css and core.css on preview pages (index.html,
+   modules/module-1.html, modules/module-2.html). Uses tokens.css variables
+   throughout so light mode, dark mode, A-/A/A+/A++, OpenDyslexic, and
+   prefers-reduced-motion work uniformly.
+
+   No em-dashes in CSS comments shown to users. Canadian English.
+   ========================================================================== */
+
+body.dcc-refresh {
+  background: var(--color-bg);
+}
+
+.dcc-refresh .skip-link {
+  top: -200px;
+}
+
+.dcc-refresh .skip-link:focus {
+  top: var(--space-3);
+}
+
+/* --- 1. Header & Slim Mobile-First Navigation ----------------------------- */
+.dcc-refresh .site-header {
+  border-top: 4px solid var(--color-primary);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: none;
+}
+
+.dcc-refresh .site-header .container {
+  gap: var(--space-3);
+  padding-top: var(--space-3);
+  padding-bottom: var(--space-3);
+}
+
+.dcc-refresh .brand {
+  font-size: 21px;
+  letter-spacing: -0.01em;
+}
+
+.dcc-refresh .secure-badge {
+  background: var(--color-surface-alt);
+  border-color: var(--color-border);
+  font-size: var(--font-size-sm);
+  padding: 6px 12px;
+}
+
+.dcc-refresh .settings-toggle {
+  border-radius: var(--radius-pill);
+  padding: 0 var(--space-4);
+  font-size: var(--font-size-sm);
+  background: var(--color-surface-alt);
+  border-color: var(--color-border);
+}
+
+.dcc-refresh .primary-nav {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.dcc-refresh .primary-nav .container {
+  gap: var(--space-2);
+  padding-top: var(--space-2);
+  padding-bottom: var(--space-2);
+}
+
+.dcc-refresh .primary-nav a {
+  border-radius: var(--radius-pill);
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--font-size-sm);
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.dcc-refresh .primary-nav a[aria-current="page"] {
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+  border-color: var(--color-primary);
+}
+
+@media (max-width: 720px) {
+  .dcc-refresh .primary-nav .container {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    gap: var(--space-2);
+    padding-top: var(--space-2);
+    padding-bottom: var(--space-2);
+  }
+  .dcc-refresh .primary-nav a {
+    width: auto;
+    flex: 0 0 auto;
+    background: var(--color-surface-alt);
+    border-color: var(--color-border);
+  }
+  .dcc-refresh .primary-nav a[aria-current="page"] {
+    background: var(--color-primary);
+    color: var(--color-primary-contrast);
+    border-color: var(--color-primary);
+  }
+}
+
+@media (max-width: 560px) {
+  .dcc-refresh .brand {
+    font-size: 19px;
+  }
+  .dcc-refresh .secure-badge {
+    padding: 4px 10px;
+  }
+  .dcc-refresh .ca-badge {
+    margin-left: var(--space-2);
+    padding-left: var(--space-2);
+  }
+}
+
+/* --- 2. Home Hero - App-Like Calm Learning Hub ----------------------------- */
+.dcc-refresh .hero {
+  background: linear-gradient(180deg, var(--color-surface-primary) 0%, var(--color-bg) 100%);
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-8) 0 var(--space-12);
+}
+
+.dcc-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+  gap: var(--space-8);
+  align-items: center;
+}
+
+@media (max-width: 860px) {
+  .dcc-hero-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}
+
+.dcc-refresh .hero h1 {
+  font-size: clamp(28px, 2.8vw + 16px, 40px);
+  line-height: 1.18;
+  margin-bottom: var(--space-4);
+  letter-spacing: -0.015em;
+}
+
+.dcc-refresh .hero .lead {
+  font-size: clamp(18px, 1vw + 15px, 21px);
+  line-height: 1.65;
+  color: var(--color-text);
+  max-width: 56ch;
+}
+
+.dcc-refresh .reassurance {
+  background: var(--color-success-light);
+  color: var(--color-success-deep);
+  border: 1px solid var(--color-success-border, var(--color-success-deep));
+  border-radius: var(--radius-md);
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--font-size-sm);
+  line-height: 1.45;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  max-width: 100%;
+}
+
+.dcc-compass-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--color-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.dcc-compass-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.dcc-compass-kicker {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-primary);
+  margin: 0;
+}
+
+.dcc-compass-progress {
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+}
+
+.dcc-compass-progress-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-2);
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  margin-bottom: var(--space-2);
+}
+
+.dcc-compass-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+}
+
+.dcc-compass-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.dcc-compass-check {
+  color: var(--color-success);
+  font-weight: var(--font-weight-bold);
+  flex: 0 0 auto;
+}
+
+.dcc-compass-help-link {
+  margin-top: var(--space-1);
+  width: 100%;
+}
+
+/* --- 3. Home Controls: Filter Tabs + Instant Keyword Search ---------------- */
+.dcc-catalog-controls {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  margin: var(--space-6) 0;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.dcc-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+.dcc-filter-btn {
+  min-height: var(--tap-target-min);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--color-border-strong);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+}
+
+.dcc-filter-btn:hover {
+  background: var(--color-surface-alt);
+  border-color: var(--color-primary);
+}
+
+.dcc-filter-btn[aria-pressed="true"] {
+  background: var(--color-btn-primary-bg);
+  color: var(--color-btn-primary-text);
+  border-color: var(--color-btn-primary-bg);
+}
+
+.dcc-search-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: center;
+}
+
+.dcc-search-bar label {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+}
+
+.dcc-search-input {
+  flex: 1 1 min(260px, 100%);
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  min-height: var(--tap-target-min);
+  padding: var(--space-2) var(--space-4);
+  border: 2px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+}
+
+.dcc-search-status {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+  margin: 0;
+}
+
+/* --- 4. Topic Cards - Crisp Hierarchy & Static Flow Tags ------------------ */
+.dcc-refresh .card-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+}
+
+.dcc-refresh .topic-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-6);
+  gap: var(--space-3);
+  min-width: 0;
+  max-width: 100%;
+}
+
+.dcc-refresh .topic-card.card-flagship {
+  border: 2px solid var(--color-primary);
+  background: var(--color-surface);
+}
+
+/* Static flow pill: prevents overlap at 200% zoom (design-ui-gates WRAP-SAFETY) */
+.dcc-refresh .flagship-tag {
+  position: static;
+  align-self: flex-start;
+  max-width: 100%;
+  margin-bottom: var(--space-1);
+}
+
+@media (min-width: 768px) {
+  .dcc-refresh .card-grid--feature .topic-card {
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+      "tag tag"
+      "icon title"
+      "icon body"
+      "icon meta";
+  }
+  .dcc-refresh .card-grid--feature .flagship-tag {
+    grid-area: tag;
+    justify-self: start;
+  }
+}
+
+.dcc-refresh .topic-card .card-icon {
+  width: 52px;
+  height: 52px;
+  font-size: 28px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-primary);
+  border: 1px solid var(--color-border-subtle, var(--color-border));
+}
+
+.dcc-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.dcc-card-status {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-success-light);
+  color: var(--color-success-deep);
+  border: 1px solid var(--color-success-border, var(--color-success-deep));
+}
+
+.dcc-card-footer {
+  margin-top: auto;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-divider);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.dcc-card-footer .ttc {
+  margin-top: 0;
+}
+
+.dcc-card-go {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  color: var(--color-primary);
+}
+
+/* --- 5. Guided Static Self-Help Panel (In-Flow, Zero Collection) ---------- */
+.dcc-help-guide {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--color-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-6);
+  margin: var(--space-8) 0;
+}
+
+.dcc-help-guide__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.dcc-help-guide__head h2 {
+  margin: 0;
+}
+
+.dcc-help-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  background: var(--color-surface-primary);
+  color: var(--color-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  padding: 4px 12px;
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+}
+
+.dcc-help-notice {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+  margin-bottom: var(--space-4);
+  max-width: 68ch;
+}
+
+.dcc-help-prompts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.dcc-help-prompt-btn {
+  text-align: left;
+  min-height: var(--tap-target-min);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+.dcc-help-prompt-btn:hover {
+  background: var(--color-surface-alt);
+  border-color: var(--color-primary);
+}
+
+.dcc-help-prompt-btn[aria-pressed="true"] {
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+  border-color: var(--color-primary);
+}
+
+.dcc-help-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: center;
+  margin-bottom: var(--space-4);
+}
+
+.dcc-help-form input[type="search"] {
+  flex: 1 1 min(260px, 100%);
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  min-height: var(--tap-target-min);
+  padding: var(--space-2) var(--space-4);
+  border: 2px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+}
+
+.dcc-help-answer {
+  background: var(--color-surface-primary);
+  border: 1px solid var(--color-border);
+  border-left: 5px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+}
+
+.dcc-help-answer[hidden] {
+  display: none;
+}
+
+.dcc-help-answer h3 {
+  color: var(--color-primary);
+  margin: 0 0 var(--space-2);
+}
+
+.dcc-help-steps {
+  margin: var(--space-3) 0;
+  padding-left: var(--space-6);
+}
+
+.dcc-help-steps li {
+  margin-bottom: var(--space-2);
+}
+
+.dcc-help-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+/* --- 6. Restyled Module Pages - Guided Workbook Shell --------------------- */
+.dcc-refresh .dcc-listen {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  margin: 0 0 var(--space-5);
+  box-shadow: var(--shadow-sm);
+}
+
+.dcc-lesson-hero {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--color-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-6);
+  margin: 0 0 var(--space-6);
+}
+
+.dcc-lesson-meta-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.dcc-refresh .lesson-back {
+  margin: 0;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  font-size: var(--font-size-sm);
+}
+
+.dcc-refresh .lesson-category {
+  margin: 0;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-primary);
+  color: var(--color-primary);
+  font-size: var(--font-size-sm);
+}
+
+.dcc-lesson-hero h1 {
+  margin: 0 0 var(--space-3);
+  font-size: clamp(28px, 2.5vw + 16px, 38px);
+}
+
+.dcc-lesson-hero .lead {
+  font-size: clamp(18px, 1vw + 15px, 21px);
+  line-height: 1.65;
+  margin: 0 0 var(--space-4);
+  max-width: 64ch;
+}
+
+.dcc-lesson-assure-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.dcc-refresh .lesson-time {
+  margin: 0;
+}
+
+.dcc-refresh .dcc-lesson-assure-row .reassurance {
+  margin: 0;
+}
+
+.dcc-toc {
+  margin-top: var(--space-5);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-divider);
+}
+
+.dcc-toc-label {
+  display: block;
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+  margin-bottom: var(--space-2);
+}
+
+.dcc-toc-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.dcc-toc-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-target-min);
+  padding: 0 var(--space-3);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  text-decoration: none;
+}
+
+.dcc-toc-links a:hover {
+  background: var(--color-surface-alt);
+  border-color: var(--color-primary);
+}
+
+.dcc-lesson-paper {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: clamp(20px, 3.5vw, 44px);
+  margin: 0 0 var(--space-6);
+}
+
+.dcc-lesson-paper > h2:first-child {
+  margin-top: 0;
+}
+
+.dcc-lesson-paper h2 {
+  margin-top: var(--space-8);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-divider);
+}
+
+.dcc-lesson-paper > h2:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.dcc-lesson-paper .walkthrough {
+  background: var(--color-bg);
+}
+
+.dcc-lesson-paper .quiz-q {
+  background: var(--color-bg);
+}
+
+.dcc-lesson-paper .three-second-rule {
+  background: var(--color-surface-primary);
+}
+
+.dcc-lesson-paper .tsr-step {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+}
+
+@media (max-width: 560px) {
+  .dcc-lesson-hero {
+    padding: var(--space-5);
+  }
+  .dcc-lesson-paper {
+    padding: var(--space-5) var(--space-4);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dcc-refresh * {
+    transition: none !important;
+  }
+}
+
+/* Keep navigation readable without a sideways-only row at narrow widths. */
+.dcc-refresh .primary-nav .container { flex-wrap: wrap; overflow-x: visible; }
+.dcc-refresh .primary-nav a { white-space: normal; max-width: 100%; }
+.dcc-refresh .primary-nav a[aria-current="page"]:hover { color: var(--color-primary-contrast); }
+.dcc-filter-btn { max-width: 100%; white-space: normal; }
+.dcc-refresh .btn, .dcc-refresh .theme-btn { white-space: normal; max-width: 100%; }
+.dcc-search-input::placeholder { color: var(--color-text-light); opacity: 1; }
+
+.dcc-refresh .site-footer p { text-align: left; }
+.dcc-hero-grid > * { min-width: 0; }
+.dcc-compass-progress-row { flex-wrap: wrap; }

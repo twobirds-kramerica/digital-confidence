@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // Theme + text size before first paint (no flash). Local only, no tracking.
+    (function () {
+      var t = null, s = null;
+      try { t = localStorage.getItem("dccv2-theme"); s = localStorage.getItem("dccv2-text-size"); } catch (e) {}
+      if (!t) t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+      if (s) document.documentElement.classList.add("text-size-" + s);
+    })();
+  </script>
+  <title>Vérifiez une réponse d’IA - Centre de confiance numérique</title>
+  <link rel="canonical" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-9-fr.html">
+  <link rel="alternate" hreflang="en-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-9.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-9-fr.html">
+  <link rel="alternate" hreflang="x-default" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-9.html">
+  <meta name="description" content="Découvrez ce que font les outils d’IA, pourquoi leurs réponses peuvent sembler convaincantes tout en étant fausses et quels renseignements personnels garder privés. Guide canadien gratuit.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/print.css" media="print">
+<link rel="stylesheet" href="../css/dcc-shared.css">
+</head>
+<body class="dcc-page">
+
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<!-- SHARED SHELL: header (generated from module-v2.html.tpl; identical on every page). -->
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand " href="../fr/index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Centre de confiance numérique</span></a>
+  <nav class="dcc-nav" aria-label="Navigation principale">
+   <a href="../fr/index.html">Accueil</a><a href="../fr/index.html#lessons">Leçons</a><a href="../support-directory.html">Aide (en anglais)</a>
+   <a class="lang-link" href="module-9.html" lang="en-CA">English</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Écouter</button>
+  <div class="text-size-group" role="group" aria-label="Taille du texte">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Texte standard">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Texte agrandi">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Très grand texte">A++</button>
+  </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Mode sombre</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Affichage</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Police de lecture</button>
+   <div class="rate-group" role="group" aria-label="Vitesse de lecture">
+    <button class="ts-btn" type="button" data-read-rate="slow">Plus lent</button><button class="ts-btn" type="button" data-read-rate="normal">Normale</button><button class="ts-btn" type="button" data-read-rate="fast">Plus rapide</button>
+   </div>
+  </div>
+ </div>
+</header>
+
+
+
+<nav class="breadcrumbs" aria-label="Fil d’Ariane">
+  <div class="container">
+    <ol>
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../fr/index.html#everyday-confidence">Au quotidien</a></li>
+      <li><span aria-current="page">Vérifiez une réponse d’IA</span></li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <header class="dcc-lesson-hero">
+      <div class="dcc-lesson-meta">
+        <a class="lesson-back" href="../fr/index.html">← Retour à l’accueil</a>
+        <span class="ttc">Environ 20 min</span>
+      </div>
+      <h1>Vérifiez une réponse d’IA</h1>
+      <p class="lead">Utilisez les outils d’IA pour vos idées au quotidien tout en protégeant votre vie privée et en vérifiant les faits importants. Vous pouvez avancer à votre rythme.</p>
+      <div class="dcc-limit-note">
+        <p><strong>Limite importante :</strong> Les outils d’IA prédisent des mots plausibles et peuvent inventer des faits, des numéros de téléphone ou des renseignements médicaux sur un ton assuré. Vérifiez toujours les réponses importantes auprès d’une source officielle.</p>
+      </div>
+    </header>
+
+    <div class="dcc-lesson-paper">
+      <h2 id="start-steps">Trois habitudes pour utiliser l’IA en toute sécurité</h2>
+      <div class="walkthrough">
+        <h3>Avant de faire confiance à un outil d’IA ou d’y écrire</h3>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <span class="step-text"><p><strong>Ne saisissez aucun numéro confidentiel :</strong> N’entrez jamais vos renseignements bancaires, vos mots de passe, votre numéro de carte d’assurance maladie ou votre numéro d’assurance sociale (NAS).</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <span class="step-text"><p><strong>Utilisez-la pour des brouillons et des idées :</strong> L’IA fonctionne bien pour des recettes, des résumés, des idées de voyage ou pour reformuler une lettre.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <span class="step-text"><p><strong>Vérifiez les faits de façon indépendante :</strong> Pour des questions de santé, de droit, d’impôts ou de banque, vérifiez sur un site Web officiel canadien ou demandez à un professionnel.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">4</span>
+          <span class="step-text"><p><strong>Méfiez-vous des fausses voix et des fausses photos créées par l’IA :</strong> Une voix convaincante lors d’un appel d’urgence inattendu ne suffit plus comme preuve à elle seule.</p></span>
+        </div>
+      </div>
+
+      
+
+      <h2 id="quick-check">Petite vérification</h2>
+      <p>Touchez la réponse qui vous semble la bonne. Aucun pointage n’est conservé et aucun compte n’est requis.</p>
+    <div class="lesson-quiz">
+      <div class="quiz-q" data-correct="b">
+        <h3>1. Que signifie le sigle « IA »?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Internet automatisé</button>
+          <button class="quiz-opt" type="button" data-answer="b">Intelligence artificielle</button>
+          <button class="quiz-opt" type="button" data-answer="c">Intégration avancée</button>
+          <button class="quiz-opt" type="button" data-answer="d">Interface automatique</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exact. IA signifie Intelligence artificielle : des outils informatiques qui prédisent des réponses utiles à partir de modèles qu’ils ont appris."
+          data-wrong="IA signifie Intelligence artificielle. C’est un outil qui prédit des réponses utiles à partir de modèles appris grâce à des millions d’exemples."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>2. Un assistant vocal d’IA comme Siri ou l’Assistant Google vous comprend en :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Lisant dans vos pensées</button>
+          <button class="quiz-opt" type="button" data-answer="b">Reconnaissant des modèles dans votre voix et en les associant à des commandes connues</button>
+          <button class="quiz-opt" type="button" data-answer="c">Se connectant à une vraie personne qui écoute</button>
+          <button class="quiz-opt" type="button" data-answer="d">Devinant selon votre emplacement</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. Les assistants vocaux reconnaissent des modèles dans votre voix et les associent à des commandes connues. Aucune personne n’écoute à l’autre bout."
+          data-wrong="Les assistants vocaux fonctionnent en reconnaissant des modèles dans votre voix et en les associant à des commandes connues. Il s’agit de reconnaissance de modèles, et non de lecture de pensées ni d’une personne cachée."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>3. Un hypertrucage (deepfake) est :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Un mensonge très convaincant dit en personne</button>
+          <button class="quiz-opt" type="button" data-answer="b">Une image ou une vidéo créée par l’IA qui donne l’impression qu’une personne dit ou fait quelque chose qu’elle n’a jamais dit ni fait</button>
+          <button class="quiz-opt" type="button" data-answer="c">Un type de fraude en ligne utilisant de faux sites Web</button>
+          <button class="quiz-opt" type="button" data-answer="d">Une version piratée d’une vraie vidéo</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exact. Un hypertrucage utilise l’IA pour faire croire qu’une personne dit ou fait quelque chose qu’elle n’a jamais fait. Surveillez un clignement des yeux étrange, des lèvres mal synchronisées et des contours flous autour du visage."
+          data-wrong="Un hypertrucage (deepfake) est une image ou une vidéo créée par l’IA qui fait croire qu’une personne dit ou fait quelque chose qu’elle n’a jamais fait. Si une vidéo semble impossible, vérifiez-la auprès d’un média d’information reconnu."></div>
+      </div>
+      <div class="quiz-q" data-correct="c">
+        <h3>4. Vous recevez un appel où la voix ressemble exactement à celle de votre petit-enfant, qui dit être dans le pétrin et avoir besoin d’argent. La réaction la plus sûre est de :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Envoyer l’argent tout de suite</button>
+          <button class="quiz-opt" type="button" data-answer="b">Poser des questions de sécurité à l’appelant</button>
+          <button class="quiz-opt" type="button" data-answer="c">Raccrocher et appeler votre petit-enfant à son vrai numéro pour vérifier</button>
+          <button class="quiz-opt" type="button" data-answer="d">Appeler la police d’abord</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Parfait. L’IA peut cloner des voix; raccrochez donc toujours et rappelez à un numéro connu. Votre mot de code familial aide aussi."
+          data-wrong="Le clonage vocal permet à un appel de ressembler exactement à la voix d’un proche tout en étant faux. Raccrochez et appelez directement votre petit-enfant à son vrai numéro, et utilisez votre mot de code familial."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>5. Pour laquelle de ces tâches les outils d’IA PEUVENT-ILS vraiment vous aider?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Prendre des décisions qui demandent vos valeurs personnelles et votre jugement</button>
+          <button class="quiz-opt" type="button" data-answer="b">Traduire un texte, résumer de longs documents ou répondre à des questions de culture générale</button>
+          <button class="quiz-opt" type="button" data-answer="c">Remplacer l’avis médical de votre médecin pour des problèmes graves</button>
+          <button class="quiz-opt" type="button" data-answer="d">Garder vos renseignements personnels confidentiels à 100 %</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Oui. L’IA est vraiment utile pour traduire, résumer et répondre à des questions générales. Elle ne remplace ni votre jugement ni votre médecin."
+          data-wrong="L’IA est vraiment utile pour traduire des textes, résumer des documents et répondre à des questions générales. Elle ne peut pas remplacer votre médecin, votre jugement ni garantir votre confidentialité."></div>
+      </div>
+    </div>
+
+      <h2 id="more-detail">Explications détaillées et guides étape par étape</h2>
+      <p>Ouvrez n’importe quelle section ci-dessous pour lire l’explication complète, des exemples et des conseils supplémentaires.</p>
+      <details class="dcc-detail">
+        <summary>Exemple fictif : June essaie un outil d’IA</summary>
+        <p>June, 72 ans, faisait défiler Facebook lorsqu’elle a vu une photo de son amie Helen dans ce qui semblait être un somptueux complexe tropical. « Helen ne m’a jamais parlé de ce voyage! » s’est-elle dit. Quand June l’a appelée pour la féliciter, Helen a éclaté de rire. Elle n’avait jamais mis les pieds dans un complexe tropical de sa vie. La photo avait été créée par une application d’IA que quelqu’un avait utilisée pour faire une image fantaisiste amusante.</p>
+    <p>Mais cela a fait réfléchir June : si l’IA pouvait créer une photo aussi convaincante, que pouvait-elle faire d’autre? Quelqu’un pourrait-il faire une fausse photo d’elle? Une fausse vidéo? Comment pouvait-elle savoir ce qui était vrai?</p>
+    <p>June a décidé d’en apprendre plus sur l’IA avant d’avoir à y faire face dans une situation stressante. Au bout de ses recherches, elle n’avait plus peur. Elle était même enthousiaste. Elle avait essayé l’IA pour l’aider à planifier son jardin et l’avait trouvée étonnamment utile.</p>
+    <p>C’est l’objectif de cette leçon : vous donner la même compréhension calme et éclairée que celle trouvée par June.</p>
+
+    <div class="coach-block">
+      <div class="coach-body">
+        <span class="coach-label">Mot de votre coach</span>
+        <p>L’IA peut donner l’impression d’être arrivée du jour au lendemain et que tout le monde sauf vous est dans le secret. La vérité : la plupart des gens, y compris beaucoup de jeunes, sont encore en train d’apprivoiser cet outil. Rester curieux mais prudent est exactement le bon réflexe, et cela vous place devant quiconque touche des boutons sans poser de questions.</p>
+      </div>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Qu’est-ce que l’IA? (En langage clair)</summary>
+        <div class="tip-block">
+      <span class="block-label">La version simple</span>
+      <p>Voyez l’IA comme une <strong>saisie semi-automatique très avancée</strong>, un peu comme les suggestions du clavier de votre téléphone, mais qui a appris en lisant des millions de livres, de sites Web et de conversations. Quand vous lui posez une question, elle prédit la réponse la plus utile à partir de tout ce qu’elle a appris.</p>
+    </div>
+
+    <p>Vous utilisez déjà l’IA depuis des années sans le savoir :</p>
+
+    <ul>
+      <li><strong>Siri et l’Assistant Google :</strong> des assistants vocaux sur votre téléphone qui comprennent les questions posées à voix haute</li>
+      <li><strong>La correction automatique :</strong> propose la bonne orthographe pendant que vous tapez</li>
+      <li><strong>Le tri des photos :</strong> votre application Photos peut regrouper automatiquement les images selon les visages</li>
+      <li><strong>Les filtres antipourriel :</strong> votre messagerie déplace les messages indésirables dans le dossier Pourriel sans que vous le demandiez</li>
+      <li><strong>Les recommandations de Netflix et YouTube :</strong> suggèrent des vidéos et des émissions que vous pourriez aimer</li>
+    </ul>
+
+    <p><strong>Ce que l’IA n’est PAS :</strong> des robots de science-fiction, un être conscient qui a des sentiments ou des projets, quelque chose qui vous « connaît » personnellement, ni quelque chose de magique. C’est un outil, comme une calculatrice ou un dictionnaire très perfectionné.</p>
+
+    <div class="helper-note">
+      <span class="block-label">Petit rappel de confiance</span>
+      <p>Vous utilisez déjà l’IA avec succès depuis des années. Vous apprenez simplement le nom de quelque chose qui vous est déjà familier.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Devrais-je avoir peur de l’IA?</summary>
+        <p>Réponse courte : <strong>non</strong>. Mais rester informé et prudent est toujours une bonne idée avec n’importe quelle technologie.</p>
+
+    <div class="tip-block">
+      <span class="block-label">Bonne comparaison</span>
+      <p>L’IA est un outil, comme une voiture. Une voiture peut vous conduire en toute sécurité à l’épicerie ou, entre de mauvaises mains, causer du tort. La voiture elle-même n’est ni bonne ni mauvaise. Il en va de même pour l’IA.</p>
+    </div>
+
+    <p>Le vrai problème avec l’IA n’est pas la technologie elle-même. Ce sont <strong>les personnes qui en font un mauvais usage</strong>. Tout comme les fraudeurs utilisent le téléphone et le courriel pour tromper les gens, certains utilisent maintenant l’IA pour rendre leurs ruses plus convaincantes. La bonne nouvelle : le même gros bon sens qui vous protège des fraudes ordinaires vous protège aussi des fraudes assistées par l’IA.</p>
+      </details>
+      <details class="dcc-detail">
+        <summary>Ce qu’il faut surveiller</summary>
+        <h3>Vidéos et enregistrements hypertruqués (deepfakes)</h3>
+
+    <p>L’IA peut créer de fausses vidéos réalistes de vraies personnes qui semblent dire des choses qu’elles n’ont jamais dites. On appelle cela des <strong>hypertrucages</strong> (ou « deepfakes »).</p>
+
+    <div class="warning-block">
+      <span class="block-label">Attention</span>
+      <p>Les hypertrucages servent souvent à la désinformation politique, aux fraudes mettant en scène des célébrités censées recommander un placement et, le plus dangereux, à l’usurpation de membres de la famille pour demander de l’argent.</p>
+    </div>
+
+    <p><strong>Comment repérer une vidéo hypertruquée :</strong></p>
+
+    <ul>
+      <li>Clignement des yeux peu naturel ou rare. Les vraies personnes clignent des yeux naturellement et souvent.</li>
+      <li>Synchronisation des lèvres légèrement décalée. La bouche ne correspond pas tout à fait aux mots prononcés.</li>
+      <li>Éclairage étrange sur le visage par rapport à l’arrière-plan.</li>
+      <li>Contours légèrement flous autour du visage ou de la ligne des cheveux.</li>
+      <li>La personne semble raide ou mécanique par rapport à sa façon habituelle de bouger.</li>
+    </ul>
+
+    <div class="three-second-rule">
+      <h3>La règle des 3 secondes devant un contenu choquant</h3>
+      <ol class="tsr-steps">
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg><span class="tsr-name">Arrêtez</span> Faites une pause avant de réagir ou de partager.</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4.5h-4.5"/><path d="M12 8v4l2.5 2"/></svg><span class="tsr-name">Respirez</span> Un contenu très émotif est conçu pour court-circuiter votre jugement.</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="m8 10.5 2 2 3.5-4"/></svg><span class="tsr-name">Vérifiez</span> Consultez un média d’information reconnu avant d’y croire.</li>
+      </ol>
+    </div>
+
+    <h3>Courriels frauduleux rédigés par l’IA</h3>
+
+    <p>Les fraudeurs utilisent maintenant l’IA pour rédiger des courriels d’hameçonnage plus convaincants. La grammaire est meilleure, le ton paraît plus humain et l’orthographe est correcte. Mais les signaux d’alarme restent les mêmes : l’urgence (« Agissez immédiatement ou votre compte sera fermé »), les demandes d’argent, de cartes-cadeaux ou de renseignements personnels, une adresse d’expéditeur inconnue ou suspecte, et des liens qui ne correspondent pas à l’entreprise prétendument représentée. L’IA rend les courriels frauduleux plus soignés, mais elle ne change pas leurs tactiques de base.</p>
+
+    <h3>Fausses photos générées par l’IA</h3>
+
+    <p>L’IA peut créer des photos réalistes d’événements qui ne se sont jamais produits : des personnalités politiques qui « disent » des choses qu’elles n’ont jamais dites, de faux avis sur des produits accompagnés de clients satisfaits générés par l’IA, et des articles de presse entièrement inventés.</p>
+
+    <div class="tip-block">
+      <span class="block-label">Vérification rapide</span>
+      <p>Si une photo semble choquante ou incroyable, demandez-vous : <strong>« Est-ce que cela apparaît sur des sites d’information reconnus comme Radio-Canada (CBC), CTV ou le Toronto Star? »</strong> Si seuls des sites Web inconnus la partagent, soyez très sceptique.</p>
+    </div>
+
+    <h3>Clonage vocal : la fraude des grands-parents 2.0</h3>
+
+    <p>C’est la fraude par IA la plus importante à connaître pour les aînés. Les fraudeurs peuvent maintenant cloner la voix d’un proche à partir de quelques secondes d’enregistrement prises sur les médias sociaux.</p>
+
+    <div class="scam-example">
+      <span class="example-label">Exemple de fraude par clonage vocal (ce type d’appel n’est PAS réel)</span>
+      <p>« Grand-maman? C’est moi, Tyler. Je suis dans le pétrin. J’ai eu un accident de voiture et j’ai besoin d’argent tout de suite pour la caution. S’il te plaît, ne dis rien à maman et papa. Peux-tu m’envoyer 2 000 $ par virement Interac? »</p>
+    </div>
+
+    <p>La voix ressemble exactement à celle de votre petit-enfant. Votre cœur s’emballe. Voici comment vous protéger :</p>
+
+    <div class="tip-block">
+      <span class="block-label">Votre mot de code familial</span>
+      <p>Choisissez dès maintenant un mot de code secret avec votre famille. Si quelqu’un appelle en prétendant être un proche en difficulté, demandez le mot de code. Un vrai membre de la famille le connaîtra. Un fraudeur ne le saura pas. Aussi : <strong>raccrochez et rappelez la personne</strong> à son numéro de téléphone habituel. Si votre petit-enfant a vraiment besoin d’aide, il répondra, ou un parent pourra confirmer la situation.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Questions de vie privée avec les outils d’IA</summary>
+        <div class="warning-block">
+      <span class="block-label">Protégez votre vie privée</span>
+      <p>Lorsque vous utilisez des outils de clavardage d’IA comme ChatGPT, <strong>ne partagez jamais</strong> votre numéro d’assurance sociale, vos renseignements bancaires, vos mots de passe, votre adresse domiciliaire, vos renseignements médicaux ni aucune autre donnée personnelle. Vos conversations peuvent être enregistrées et utilisées pour améliorer le système d’IA.</p>
+    </div>
+
+    <p><strong>Ce que vous pouvez partager sans danger avec l’IA :</strong> des questions générales, des idées de recettes, des marches à suivre, de l’aide pour rédiger une carte de remerciement, des questions d’histoire ou de science. Voyez cela comme demander un renseignement à un inconnu bien informé à la bibliothèque : utile pour les questions générales, mais sans détails personnels.</p>
+
+    <p>Les services d’IA gratuits conservent souvent vos questions et réponses, et les photos que vous téléversez peuvent être stockées sur leurs serveurs. En cas de doute, cherchez un réglage « mode privé » ou « navigation privée » dans les outils d’IA, ou choisissez des services établis au Canada qui respectent la Loi sur la protection des renseignements personnels et les documents électroniques (LPRPDE).</p>
+
+    <div class="tip-block">
+      <span class="block-label">Bonne nouvelle</span>
+      <p>Les fonctions d’IA intégrées à votre appareil, comme l’amélioration de photos et Face ID, traitent tout <strong>uniquement sur votre appareil</strong>. Apple ne voit ni vos photos ni votre visage. Ces données ne quittent jamais votre appareil.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Outils d’IA faciles à essayer pour débuter</summary>
+        <p>Voici trois outils d’IA simples et sécuritaires que vous pouvez essayer aujourd’hui. Commencez par un seul. Rien ne presse.</p>
+
+    <div class="walkthrough">
+      <h3>1. Amélioration de photo (intégrée, sécuritaire)</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Sur un iPad ou un iPhone, ouvrez l’application <strong>Photos</strong> et touchez une photo. Essayez avec une vieille photo de famille ou une photo un peu sombre prise à l’intérieur. Sur Android, ouvrez plutôt l’application <strong>Google Photos</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez <strong>Modifier</strong> (l’icône de crayon sur Android, ou en haut à droite sur Apple).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Sur Apple, touchez l’<strong>icône de baguette magique</strong>, le bouton d’amélioration automatique. Sur Android, touchez <strong>Suggestions</strong> et choisissez l’amélioration qui vous plaît.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Voyez la photo s’améliorer instantanément. Sur Apple, vous pouvez toucher la baguette de nouveau pour comparer.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Touchez <strong>OK</strong> ou <strong>Enregistrer une copie</strong> pour garder la version améliorée. Votre original n’est jamais perdu.</p></span>
+      </div>
+    </div>
+
+    <div class="walkthrough">
+      <h3>2. Google Lens (identifier des objets, lire du texte)</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Sur Android, Google Lens est déjà intégré : ouvrez l’<strong>application Google</strong> ou votre application Appareil photo et cherchez l’icône Lens (un petit viseur coloré). Sur iPhone ou iPad, téléchargez l’application gratuite <strong>Google</strong> dans l’App Store et touchez cette même icône à côté de la barre de recherche. Sur un ordinateur, allez sur lens.google.com.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p><strong>Essayez sur une plante :</strong> pointez la caméra vers une plante de votre maison ou de votre jardin. Google vous dit de quelle plante il s’agit.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p><strong>Essayez sur un texte :</strong> pointez vers une étiquette, un panneau ou un menu imprimé dans une autre langue. Google le traduit instantanément.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p><strong>Essayez sur un plat :</strong> pointez vers un plat que vous ne reconnaissez pas et Google l’identifie. C’est gratuit et aucune connexion à un compte n’est requise.</p></span>
+      </div>
+    </div>
+
+    <h3>3. ChatGPT pour l’aide au quotidien (version gratuite)</h3>
+
+    <p>ChatGPT est une IA avec laquelle vous pouvez avoir une conversation. Voyez-la comme un assistant très patient et bien informé. Pour y accéder : rendez-vous sur <strong>chat.openai.com</strong>. Un compte gratuit est nécessaire (utilisez votre adresse courriel pour vous inscrire), et aucun renseignement de paiement n’est demandé pour la version gratuite.</p>
+
+    <div class="tip-block">
+      <span class="block-label">Avant de commencer</span>
+      <p>Rappel : ne partagez jamais de renseignements personnels. Utilisez-le uniquement pour des questions générales.</p>
+    </div>
+
+    <p><strong>Idées de questions à poser :</strong></p>
+
+    <ul>
+      <li>« Donne-moi une idée de recette avec du poulet, des pommes de terre et des carottes »</li>
+      <li>« Aide-moi à écrire une note de remerciement à mon voisin qui m’a apporté de la soupe »</li>
+      <li>« Explique-moi ce qu’est un CELI (compte d’épargne libre d’impôt) en langage simple »</li>
+      <li>« Quels sont cinq exercices faciles pour les aînés qui ont mal aux genoux? »</li>
+      <li>« Que devrais-je vérifier avant d’acheter un nouveau grille-pain? »</li>
+    </ul>
+
+    <div class="the-move">
+      <span class="move-label">Votre défi cette semaine</span>
+      <p>Choisissez UN seul des trois outils ci-dessus et essayez-le pendant cinq minutes pour une tâche sans enjeu : améliorer une photo de famille, identifier une plante ou demander une idée de recette. Enthousiasmant? Surprenant? Un peu déroutant? Toutes ces réactions sont tout à fait normales, et il n’y a aucune mauvaise façon d’explorer.</p>
+    </div>
+      </details>
+
+      <h2 id="lesson-progress">Votre progression</h2>
+      <p>Cochez ce que vous avez pratiqué. Enregistré dans ce navigateur seulement.</p>
+      <section class="small-wins" aria-label="Votre progression">
+        <p class="sw-label"><span>Étapes pratiquées</span> <span data-sw-count="module-9">0 sur 6</span></p>
+        <div class="sw-track"><div class="sw-fill" data-sw-fill="module-9"></div></div>
+      </section>
+      <ul class="checklist" data-checklist="module-9">
+        <li class="check-item"><input type="checkbox" id="module-9-1"><label for="module-9-1">Je comprends que l’IA est un outil, et non un robot ni de la magie</label></li>
+      <li class="check-item"><input type="checkbox" id="module-9-2"><label for="module-9-2">Je peux nommer deux signes qu’une vidéo pourrait être un hypertrucage (deepfake)</label></li>
+      <li class="check-item"><input type="checkbox" id="module-9-3"><label for="module-9-3">Je sais qu’il ne faut pas partager de renseignements personnels avec des robots conversationnels d’IA</label></li>
+      <li class="check-item"><input type="checkbox" id="module-9-4"><label for="module-9-4">J’ai convenu d’un mot de code familial avec un proche</label></li>
+      <li class="check-item"><input type="checkbox" id="module-9-5"><label for="module-9-5">J’ai essayé au moins un outil d’IA sécuritaire (amélioration de photo, Google Lens ou ChatGPT)</label></li>
+      <li class="check-item"><input type="checkbox" id="module-9-6"><label for="module-9-6">Je sais raccrocher et rappeler lorsqu’un appel semble suspect</label></li>
+      </ul>
+
+      <section class="send-lesson" aria-labelledby="send-h">
+        <h2 id="send-h">Partager cette leçon</h2>
+        <p>Envoyez ce lien à un proche. Aucun compte requis.</p>
+        <div class="send-row">
+          <button class="btn btn-secondary" type="button" data-copy-link>Copier le lien de cette leçon</button>
+          <span class="send-done" data-copy-done hidden>Copié. Collez-le dans un texto ou un courriel.</span>
+        </div>
+        <input class="visually-hidden" type="text" data-copy-field hidden readonly aria-label="Lien vers cette leçon">
+      </section>
+
+      <div class="dcc-next-bar">
+        <a class="btn btn-secondary" href="../fr/index.html">← Retour à l’accueil</a>
+        <a class="btn btn-primary" href="module-15-fr.html">Suivant : Préparez une consultation en ligne →</a>
+      </div>
+    </div>
+
+    <nav class="related-modules" aria-label="Poursuivre votre apprentissage">
+      <h2>Et maintenant, où aller?</h2>
+      <div class="related-grid">
+        <a class="related-card" href="module-2-fr.html">
+          <span class="related-num">Protégez votre argent</span>
+          <span class="related-name">Repérez un message suspect</span>
+          <span class="related-desc">Protégez-vous contre le clonage vocal par IA et les tentatives d’hameçonnage.</span>
+        </a>
+        <a class="related-card" href="module-5-fr.html">
+          <span class="related-num">Au quotidien</span>
+          <span class="related-name">Envoyez un courriel ou un texto</span>
+          <span class="related-desc">Partagez des messages en toute sécurité et reconnaissez les demandes inhabituelles.</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</main>
+
+<!-- SHARED SHELL: footer (identical on every page). -->
+<footer class="site-footer">
+  <div class="container">
+    <p>Le Centre de confiance numérique est une initiative communautaire gratuite de Two Birds Innovation, au Canada. Conseils de sécurité en langage clair, et non des conseils juridiques.</p>
+    <ul class="footer-links">
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../final-quiz.html">Évaluation finale (en anglais seulement)</a></li>
+      <li><a href="../for-families.html">Pour les familles (en anglais seulement)</a></li>
+      <li><a href="../fr/about.html">À propos de nous</a></li>
+      <li><a href="../faq.html">FAQ (en anglais seulement)</a></li>
+      <li><a href="../fr/glossaire.html">Glossaire</a></li>
+      <li><a href="../fr/privacy.html">Confidentialité</a></li>
+      <li><a href="../fr/terms.html">Conditions d’utilisation</a></li>
+      <li><a href="../disclaimer.html">Avis de non-responsabilité (en anglais seulement)</a></li>
+      <li><a href="../support-directory.html">Obtenir de l’aide (en anglais seulement)</a></li>
+      <li><a class="lang-link" href="module-9.html" lang="en-CA" hreflang="en-CA">English</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="../js/dcc.js"></script>
+<script src="../js/readaloud-discoverable.js"></script>
+<script src="../js/module.js"></script>
+<!-- Beta cohort (S-DCC-BETA-CONFIDENCE-001 / S-DCC-BETA-FEEDBACK-SURFACE-001, 2026-07-27).
+     beta.js supplies the DCCBeta identity API; confidence-quiz.js renders for the beta
+     cohort only; feedback-inflow.js must precede feedback-widget.js so the no-floating-
+     button flag is set before the widget boots (PRODUCT.md anti-reference). -->
+<script src="../js/beta.js"></script>
+<script src="../js/beta-collapsible-banner.js"></script>
+<script src="../js/confidence-quiz.js"></script>
+<script src="../js/feedback-inflow.js"></script>
+<script src="../feedback-widget.js"></script>
+</body>
+</html>

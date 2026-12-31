@@ -58,9 +58,9 @@
     label: "Accueil des testeurs beta",
     welcome: "Merci de participer comme testeur beta.",
     welcomeBack: "Bon retour sur le site bêta.",
-    introBack: "Content de vous revoir. Regardez a votre rythme. Si quelque chose vous semble confus ou ne fonctionne pas, un lien Donner mon avis se trouve au bas de chaque page.",
+    introBack: "Content de vous revoir. Regardez a votre rythme. Si quelque chose vous semble confus ou ne fonctionne pas, un lien Dites-nous ce que vous en pensez se trouve au bas de chaque page.",
     gotIt: "Fermer",
-    intro: "Vous etes parmi les premieres personnes a voir le Centre de confiance numerique. Il n'y a rien a configurer. Regardez a votre rythme, et si quelque chose vous semble confus ou ne fonctionne pas, dites-le nous avec le lien Donner mon avis au bas de chaque page, ou la boite a la fin de chaque lecon.",
+    intro: "Vous etes parmi les premieres personnes a voir le Centre de confiance numerique. Il n'y a rien a configurer. Regardez a votre rythme, et si quelque chose vous semble confus ou ne fonctionne pas, dites-le nous avec le lien Dites-nous ce que vous en pensez au bas de chaque page, ou la boite a la fin de chaque lecon.",
     emailIntro: "Si vous voulez que nous nous souvenions de votre passage pour ne pas avoir a tout reexpliquer la prochaine fois, vous pouvez laisser votre courriel ci-dessous. C'est entierement facultatif.",
     formLabel: "Seulement si vous voulez : se souvenir de moi",
     emailLabel: "Votre courriel (vous pouvez laisser vide)",
@@ -95,7 +95,7 @@
     wizIdTitle: "Un peu à propos de vous",
     wizIdBody: "Quand vous nous envoyez un commentaire, il arrive sans nom. Si vous nous donnez votre prénom, nous saurons qu'il vient de vous, et nous pourrons revenir vers vous si nous avons une question. C'est entièrement à vous de décider et vous pouvez laisser le champ vide.",
     wizIdName: "Votre prénom",
-    wizIdEmail: "Votre courriel, seulement si vous voulez que vos leçons vous suivent d'un appareil à l'autre",
+    wizIdEmail: "Votre courriel, seulement si vous voulez que nous puissions relier vos commentaires d'une visite à l'autre",
     wizIdEmailHelp: "Nous ne voyons jamais votre courriel - votre navigateur le transforme d'abord en code.",
     wizIdSave: "Enregistrer et continuer",
     wizIdSkip: "Passer et continuer",
@@ -107,9 +107,9 @@
     label: "Beta tester welcome",
     welcome: "Thank you for joining as a beta tester.",
     welcomeBack: "Welcome back to the beta site.",
-    introBack: "Good to see you again. Look around at your own pace. If anything feels confusing or does not work, there is a Give feedback link at the bottom of every page.",
+    introBack: "Good to see you again. Look around at your own pace. If anything feels confusing or does not work, there is a Tell us what you think link at the bottom of every page.",
     gotIt: "Dismiss",
-    intro: "You are one of the first people to see the Digital Confidence Centre. There is nothing to set up. Look around at your own pace, and if anything feels confusing or does not work, please tell us using the Give feedback link at the bottom of every page, or the box at the end of each lesson.",
+    intro: "You are one of the first people to see the Digital Confidence Centre. There is nothing to set up. Look around at your own pace, and if anything feels confusing or does not work, please use the Tell us what you think link at the bottom of every page, or the box at the end of each lesson.",
     emailIntro: "If you would like us to remember you were here so you do not have to explain again next time, you can leave your email below. This is entirely optional.",
     formLabel: "Only if you like: remember me next time",
     emailLabel: "Your email (you can leave this blank)",
@@ -146,7 +146,7 @@
     wizIdTitle: "A little about you",
     wizIdBody: "When you send us feedback, it arrives with no name on it. If you tell us your first name, we will know it came from you, and we can come back to you if we have a question about something you told us. This is entirely up to you and you can leave it blank.",
     wizIdName: "Your first name",
-    wizIdEmail: "Your email, only if you want lessons to carry over between your devices",
+    wizIdEmail: "Your email, only if you want us to match your comments from one visit to the next",
     wizIdEmailHelp: "We never see your email - your browser turns it into a code first.",
     wizIdSave: "Save and continue",
     wizIdSkip: "Skip and continue",
@@ -203,18 +203,6 @@
         return b.toString(16).padStart(2, "0");
       }).join("");
     });
-  }
-
-  // Save-progress: sends the email to the ALREADY-DEPLOYED, ADR-0027-authorized
-  // dcc-data Worker, which hashes it server-side (SHA-256) before writing to
-  // D1. Best-effort; never blocks the UI.
-  function saveProgressEmail(email) {
-    if (!email || !window.fetch) { return; }
-    window.fetch(WORKER + "/progress", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ email: email, data: { betaJoinedAt: new Date().toISOString() } })
-    }).catch(function () { /* best-effort; local flag already set */ });
   }
 
   window.DCCBeta = {
@@ -498,11 +486,7 @@
     var body = elt("div", "dcc-welcome-body");
     body.tabIndex = -1;
 
-    // Step 1: thanks. Welcoming line-art variant of the site's etched-illustration
-    // style (see index.html hero) -- glasses, warm smile, a raised waving hand.
-    // Aaron asked for a friendly welcoming figure here specifically; this is a
-    // one-off for the wizard, not the broader per-module illustration rollout
-    // (that's its own scoped sprint, S-DCC-ILLUSTRATION-SYSTEM-001).
+    // Step 1: thanks.
     var s1 = elt("section", null);
     s1.setAttribute("data-step", "1");
     s1.appendChild(elt("p", null, T.wizBody1));
@@ -511,20 +495,6 @@
       s1list.appendChild(elt("li", null, item));
     });
     s1.appendChild(s1list);
-    // Mirrors assets/illustrations/dcc-figures.svg#fig-greeting -- keep in
-    // sync. Inline here per the JS-injected-surface exception in the DCC
-    // Monoline Figure System guideline (sprite may not resolve before this
-    // DOM is built). 2026-07-28: rebuilt against the locked rig -- the
-    // previous version had a bridge line between the eyes (read as
-    // glasses), a mouth arc colliding with the chin, and the waving arm's
-    // endpoint sitting inside the hand circle instead of meeting its edge.
-    var artWrap = document.createElement("div");
-    // Glasses added 2026-07-29 (Aaron): this is the senior-facing site, the
-    // greeting figure should read as clearly senior/relatable, matching the
-    // homepage hero illustration's own glasses convention (index.html
-    // .illus-hero) rather than a bare face.
-    artWrap.innerHTML = "<svg class=\"dcc-welcome-art\" viewBox=\"0 0 240 220\" role=\"presentation\" aria-hidden=\"true\" focusable=\"false\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"126\" cy=\"66\" rx=\"23\" ry=\"26\"/><circle cx=\"114\" cy=\"60\" r=\"6.5\"/><circle cx=\"138\" cy=\"60\" r=\"6.5\"/><circle cx=\"114\" cy=\"60\" r=\"11\"/><circle cx=\"138\" cy=\"60\" r=\"11\"/><path d=\"M125 60 h2\"/><path d=\"M103 58 l-9 -3\"/><path d=\"M149 58 l9 -3\"/><path d=\"M112 74 Q126 80 140 74\"/><path d=\"M78 172 C78 140 100 118 126 118 C152 118 174 140 174 172\"/><path d=\"M160 124 C176 119 188 106 194 94\"/><circle cx=\"200\" cy=\"88\" r=\"8\"/><path d=\"M212 76 l8 -6 M214 92 l9 4\"/></g></svg>";
-    s1.appendChild(artWrap.firstChild);
     body.appendChild(s1);
 
     // Step 2: the video
@@ -666,7 +636,7 @@
     function saveIdentity() {
       var n = setName(nameInput.value);
       var email = (emailInput.value || "").trim();
-      if (email) { setEmail(email); saveProgressEmail(email); }
+      if (email) { setEmail(email); }
       if (n) {
         idThanks.textContent = T.wizIdThanks.replace("{name}", n);
         idThanks.hidden = false;
@@ -786,7 +756,7 @@
   }
 
   // True when beta-collapsible-banner.js is on the page. That banner is the
-  // single beta notice surface: BETA tag, one-line lead, Give feedback,
+  // single beta notice surface: BETA tag, one-line lead,
   // Watch welcome video, Tell us who you are, dismiss -- everything this
   // file's own banner carried. Rendering both stacked two beta notices and
   // two "Watch welcome video" links on top of the landing page (measured

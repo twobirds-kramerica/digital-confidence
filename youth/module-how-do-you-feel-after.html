@@ -5,47 +5,68 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script>
     (function () {
-      var t = null;
-      try { t = localStorage.getItem("dccv2-theme"); } catch (e) {}
+      var t = null, s = null;
+      try { t = localStorage.getItem("dccv2-theme"); s = localStorage.getItem("dccv2-text-size"); } catch (e) {}
       if (!t) t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
       document.documentElement.setAttribute("data-theme", t);
+      if (s) document.documentElement.classList.add("text-size-" + s);
     })();
   </script>
   <title>How Do You Feel After? - Doomscrolling - DCC Youth</title>
   <link rel="canonical" href="https://twobirds-kramerica.github.io/digital-confidence/youth/module-how-do-you-feel-after.html">
-  <meta name="description" content="Doomscrolling isn't about willpower or counting minutes. Four real situations for teens on why the feed keeps you there, why it serves the upsetting stuff, and the one honest signal: how you feel after.">
+  <meta name="description" content="Four scenarios on doomscrolling, Canadian Paediatric Society guidance and judging screen time by how you feel after. Free, Canadian, no account.">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="../manifest.json">
   <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="../css/tokens.css">
-  <link rel="stylesheet" href="youth.css">
+  <link rel="stylesheet" href="../css/dcc-shared.css">
+<noscript><style>.yt-scenario,.yt-debrief{display:block!important;}</style></noscript>
 </head>
 <body class="yt-body">
 
 <a class="yt-skip" href="#main">Skip to main content</a>
 
-<header class="yt-header">
-  <a class="yt-brand" href="index.html">Digital Confidence <span class="yt-brand-tag">Youth</span></a>
-  <button class="yt-theme-btn" type="button" id="theme-btn" aria-pressed="false">Dark mode</button>
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand yt-brand" href="../youth/index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Digital Confidence Centre · Youth</span></a>
+  <nav class="dcc-nav" aria-label="Main">
+   <a href="../youth/index.html">Home</a><a href="../youth/index.html#lessons">Lessons</a><a href="../youth/index.html#youth-help-h">Get help now</a>
+   <a class="lang-link" href="../fr/index.html" lang="fr-CA">Français (accueil)</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Listen</button>
+  <div class="text-size-group" role="group" aria-label="Text size">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Standard text">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Larger text">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Largest text">A++</button>
+  </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Dark mode</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Display</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Reading font</button>
+   <div class="rate-group" role="group" aria-label="Reading speed">
+    <button class="ts-btn" type="button" data-read-rate="slow">Slower</button><button class="ts-btn" type="button" data-read-rate="normal">Normal</button><button class="ts-btn" type="button" data-read-rate="fast">Faster</button>
+   </div>
+  </div>
+ </div>
 </header>
 
-<section class="yt-hero" aria-label="Module introduction">
+<section class="yt-hero" aria-label="Lesson introduction">
   <div class="yt-container">
-    <span class="yt-eyebrow">Doomscrolling &middot; About 12 minutes</span>
+    <div class="dcc-lesson-meta">
+      <a class="lesson-back" href="index.html">← All youth lessons</a>
+      <span class="ttc">About 12 min</span>
+    </div>
     <h1>How Do You Feel After?</h1>
-    <p>You meant to check one thing. Forty-five minutes later you&rsquo;re still scrolling and you feel worse, and you&rsquo;re not sure why. That&rsquo;s not a willpower problem &mdash; the app is built to do exactly that. This is about seeing the machine, and one honest question that beats counting minutes.</p>
+    <p class="lead">Notice how a scroll leaves you feeling afterward and practise choosing when to keep going or close the app.</p>
   </div>
 </section>
 
-<main id="main" class="yt-container">
+<main id="main" tabindex="-1" class="yt-container">
 
-  <ul class="yt-straight" aria-label="How this works">
-    <li>Four situations</li>
-    <li>You choose, then we debrief</li>
-    <li>Nobody&rsquo;s telling you to quit anything</li>
-  </ul>
 
-  <div class="yt-progress" aria-hidden="true">
+<div class="yt-progress" aria-hidden="true">
     <span class="yt-pip active" id="pip-0"></span>
     <span class="yt-pip" id="pip-1"></span>
     <span class="yt-pip" id="pip-2"></span>
@@ -67,13 +88,13 @@
       <p class="yt-question">What&rsquo;s the most useful thing to notice here?</p>
       <div class="yt-answers" data-sc="0">
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> Exactly how many minutes you spent, so you can feel bad about the number</button>
-        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">B</span> That you feel worse than when you started &mdash; the feeling is the real signal, not the clock</button>
+        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">B</span> That you feel worse than when you started: the feeling is the real signal, not the clock</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">C</span> That you have no self-control and should just delete the app</button>
-        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">D</span> Nothing &mdash; 45 minutes on your phone is always fine</button>
+        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">D</span> Nothing: 45 minutes on your phone is always fine</button>
       </div>
       <div class="yt-debrief" id="db-0">
         <p class="yt-debrief-label">What&rsquo;s actually going on</p>
-        <p>The feed never ends on purpose &mdash; there&rsquo;s no &ldquo;last page,&rdquo; so there&rsquo;s no natural stop. Counting your minutes afterward mostly just adds guilt, and guilt doesn&rsquo;t change anything. The far more useful read is how the scroll <em>left</em> you: lighter or heavier, calmer or more wound up. Forty minutes that leave you laughing with friends is time well spent. Five minutes that leave you tense is the feed taking more than it gave.</p>
+        <p>The feed never ends on purpose: there&rsquo;s no &ldquo;last page,&rdquo; so there&rsquo;s no natural stop. Counting your minutes afterward mostly just adds guilt, and guilt doesn&rsquo;t change anything. The far more useful read is how the scroll <em>left</em> you: lighter or heavier, calmer or more wound up. Forty minutes that leave you laughing with friends is time well spent. Five minutes that leave you tense is the feed taking more than it gave.</p>
         <p>This isn&rsquo;t a lecture about being on your phone too much. It&rsquo;s one swap: stop asking &ldquo;how long was I on&rdquo; and start asking &ldquo;how do I feel now.&rdquo;</p>
       </div>
       <button class="yt-next" id="next-0">Next scenario &rarr;</button>
@@ -94,13 +115,13 @@
       <p class="yt-question">Why does the upsetting stuff keep rising to the top?</p>
       <div class="yt-answers" data-sc="1">
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> The world genuinely is only bad news right now</button>
-        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">B</span> Posts that spark anger or fear get more reactions, so the algorithm serves more of them &mdash; the &ldquo;outrage loop&rdquo;</button>
+        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">B</span> Posts that spark anger or fear get more reactions, so the algorithm serves more of them: the &ldquo;outrage loop&rdquo;</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">C</span> You accidentally followed a bunch of bad accounts</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">D</span> The app is broken and showing the wrong feed</button>
       </div>
       <div class="yt-debrief" id="db-1">
         <p class="yt-debrief-label">What&rsquo;s actually going on</p>
-        <p>Anger and fear travel faster than calm. A post that makes people furious gets comments, quote-tweets, stitches, shares &mdash; and the algorithm reads all that activity as &ldquo;engaging&rdquo; and pushes it to more people. Calm, ordinary posts quietly sink. So the feed drifts toward whatever winds you up, because winding you up keeps you scrolling. It&rsquo;s not a picture of the world; it&rsquo;s a picture of what keeps you here.</p>
+        <p>Anger and fear travel faster than calm. A post that makes people furious gets comments, quote-tweets, stitches, shares: and the algorithm reads all that activity as &ldquo;engaging&rdquo; and pushes it to more people. Calm, ordinary posts quietly sink. So the feed drifts toward whatever winds you up, because winding you up keeps you scrolling. It&rsquo;s not a picture of the world; it&rsquo;s a picture of what keeps you here.</p>
         <p>Two moves that actually work: hit &ldquo;not interested&rdquo; / mute / unfollow on the rage-bait (the account isn&rsquo;t told), and deliberately linger on stuff you like so the algorithm feeds you more of that instead.</p>
       </div>
       <button class="yt-next" id="next-1">Next scenario &rarr;</button>
@@ -120,15 +141,15 @@
       </div>
       <p class="yt-question">What&rsquo;s the honest answer?</p>
       <div class="yt-answers" data-sc="2">
-        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> Yes &mdash; two hours is a hard legal cap for everyone under 18</button>
-        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">B</span> No &mdash; there&rsquo;s no hard hour cap for ages 5&ndash;17 in Canada; the &ldquo;2 hours&rdquo; is a recreational guideline, and the better guide is quality and how you feel</button>
+        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> Yes: two hours is a hard legal cap for everyone under 18</button>
+        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">B</span> No: there&rsquo;s no hard hour cap for ages 5&ndash;17 in Canada; the &ldquo;2 hours&rdquo; is a recreational guideline, and the better guide is quality and how you feel</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">C</span> There are no guidelines at all, so time doesn&rsquo;t matter</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">D</span> The rule is three hours, not two</button>
       </div>
       <div class="yt-debrief" id="db-2">
         <p class="yt-debrief-label">What&rsquo;s actually going on</p>
-        <p>The &ldquo;2 hours&rdquo; number comes from the Canadian 24-Hour Movement Guidelines, and it&rsquo;s about <em>recreational</em> screen time as one part of a balanced day &mdash; it&rsquo;s a guideline, not a hard cap, and not a law. The Canadian Paediatric Society, which advises doctors here, actually moved <strong>away</strong> from a strict stopwatch for ages 5&ndash;17 toward &ldquo;quality over quantity&rdquo;: two hours making stuff or talking to friends is completely different from two hours doomscrolling.</p>
-        <p>Translation: nobody credible is handing you a magic number. A caring adult setting a limit is fair, but the honest measure isn&rsquo;t the clock &mdash; it&rsquo;s whether the time left you better or worse.</p>
+        <p>The &ldquo;2 hours&rdquo; number comes from the Canadian 24-Hour Movement Guidelines, and it&rsquo;s about <em>recreational</em> screen time as one part of a balanced day: it&rsquo;s a guideline, not a hard cap, and not a law. The Canadian Paediatric Society, which advises doctors here, actually moved <strong>away</strong> from a strict stopwatch for ages 5&ndash;17 toward &ldquo;quality over quantity&rdquo;: two hours making stuff or talking to friends is completely different from two hours doomscrolling.</p>
+        <p>Translation: nobody credible is handing you a magic number. A caring adult setting a limit is fair, but the honest measure isn&rsquo;t the clock: it&rsquo;s whether the time left you better or worse.</p>
       </div>
       <button class="yt-next" id="next-2">Next scenario &rarr;</button>
     </div>
@@ -147,15 +168,15 @@
       </div>
       <p class="yt-question">What&rsquo;s the actual move?</p>
       <div class="yt-answers" data-sc="3">
-        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> Delete everything and go live in the woods &mdash; it&rsquo;s all-or-nothing</button>
-        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">B</span> Use the &ldquo;how do I feel after&rdquo; read to adjust &mdash; scroll the one that drains you less, tweak who you follow, keep the ones that don&rsquo;t</button>
+        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> Delete everything and go live in the woods: it&rsquo;s all-or-nothing</button>
+        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">B</span> Use the &ldquo;how do I feel after&rdquo; read to adjust: scroll the one that drains you less, tweak who you follow, keep the ones that don&rsquo;t</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">C</span> Ignore the feeling and just power through, it&rsquo;s not a big deal</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">D</span> Set a strict minute timer and feel guilty when it goes off</button>
       </div>
       <div class="yt-debrief" id="db-3">
         <p class="yt-debrief-label">What&rsquo;s actually going on</p>
-        <p>Doctors literally build this into their advice. The Canadian Paediatric Society&rsquo;s checklist for healthy screen use has four parts &mdash; Manage, Meaningful, Model, Monitor &mdash; and &ldquo;Monitor&rdquo; is spelled out as watching for <strong>negative emotions after being online</strong>. That&rsquo;s the same signal this whole module is about, straight from the guideline. You can run your own version.</p>
-        <p>It&rsquo;s not quit-or-scroll-forever. It&rsquo;s: notice how each app leaves you, then aim more time at the ones that leave you okay, mute the accounts that don&rsquo;t, and open the drainy one on purpose when you actually want it &mdash; not just because your thumb went there.</p>
+        <p>Doctors literally build this into their advice. The Canadian Paediatric Society&rsquo;s checklist for healthy screen use has four parts, Manage, Meaningful, Model, Monitor, and &ldquo;Monitor&rdquo; is spelled out as watching for <strong>negative emotions after being online</strong>. That&rsquo;s the same signal this whole module is about, straight from the guideline. You can run your own version.</p>
+        <p>It&rsquo;s not quit-or-scroll-forever. It&rsquo;s: notice how each app leaves you, then aim more time at the ones that leave you okay, mute the accounts that don&rsquo;t, and open the drainy one on purpose when you actually want it: not just because your thumb went there.</p>
       </div>
       <button class="yt-next" id="next-3">See how you did &rarr;</button>
     </div>
@@ -164,28 +185,20 @@
   <!-- Results -->
   <div class="yt-results" id="results" role="region" aria-label="Your results">
     <p class="yt-score" id="score-line"></p>
-    <p class="yt-score-sub">First-try answers. The point was never the score &mdash; it&rsquo;s that you can now read the feed instead of the feed reading you.</p>
+    <p class="yt-score-sub">First-try answers. The point was never the score: it&rsquo;s that you can now read the feed instead of the feed reading you.</p>
   </div>
 
   <div class="yt-takeaway">
     <h2>The four things worth keeping</h2>
     <ul>
       <li>The feed has no bottom on purpose. There&rsquo;s no natural stop, so you make your own.</li>
-      <li>The upsetting stuff rises because anger and fear get reactions &mdash; the outrage loop, not the real world.</li>
+      <li>The upsetting stuff rises because anger and fear get reactions: the outrage loop, not the real world.</li>
       <li>There&rsquo;s no hard two-hour law for teens in Canada. Quality beats the stopwatch.</li>
       <li>The honest signal is how you feel after. Even doctors measure it that way.</li>
     </ul>
   </div>
 
-  <div class="yt-help">
-    <h2>If the scroll is where the bad feelings live</h2>
-    <ul>
-      <li><strong>Kids Help Phone</strong> &mdash; call <a href="tel:1-800-668-6868">1-800-668-6868</a> or text <strong>CONNECT</strong> to <strong>686868</strong>. Free, 24/7, confidential, anywhere in Canada. A real person.</li>
-      <li>Feeling low or anxious every time you close an app &mdash; and going back anyway &mdash; is a normal thing to feel and a real thing to tell someone about. That&rsquo;s not weakness; that&rsquo;s the design working on you.</li>
-    </ul>
-  </div>
-
-  <div class="yt-related yt-related-cards">
+<div class="yt-related yt-related-cards">
     <h2>Keep going</h2>
     <ul class="yt-grid">
       <li class="yt-card">
@@ -205,6 +218,19 @@
     <a href="index.html">&larr; All youth modules</a>
   </nav>
 
+
+  <section aria-labelledby="youth-help-h" class="youth-help dcc-help-box">
+<h2 id="youth-help-h" tabindex="-1">Get help now</h2>
+<p>You do not have to handle threats, pressure or heavy feelings alone.</p>
+<ul>
+<li>Kids Help Phone, 24/7 and confidential: call <a href="tel:18006686868">1-800-668-6868</a> or text CONNECT to <a href="sms:686868">686868</a>.</li>
+<li>Suicide Crisis Helpline, 24/7, any age: call or text <a href="tel:988">9-8-8</a>.</li>
+<li>Someone threatening to share an image: <a href="https://needhelpnow.ca/" rel="noopener">NeedHelpNow.ca</a>.</li>
+<li>Report online exploitation or image threats: <a href="https://cybertip.ca" rel="noopener noreferrer">Cybertip.ca</a>.</li>
+<li>In danger right now? <a href="tel:911">Call 911</a>.</li>
+</ul>
+</section>
+
 </main>
 
 <footer class="yt-footer">
@@ -214,26 +240,14 @@
       <a href="../index.html">Main site</a>
       <a href="../privacy.html">Privacy</a>
     </nav>
-    <p>Digital Confidence Centre &middot; Free for everyone, always &middot; Canada</p>
+    <p>Digital Confidence Centre · Two Birds Innovation · Canada</p>
   </div>
 </footer>
 
 <script>
   (function () {
-    // theme toggle
-    var btn = document.getElementById("theme-btn");
-    function syncTheme() {
-      var dark = document.documentElement.getAttribute("data-theme") === "dark";
-      btn.textContent = dark ? "Light mode" : "Dark mode";
-      btn.setAttribute("aria-pressed", dark ? "true" : "false");
-    }
-    btn.addEventListener("click", function () {
-      var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      document.documentElement.setAttribute("data-theme", next);
-      try { localStorage.setItem("dccv2-theme", next); } catch (e) {}
-      syncTheme();
-    });
-    syncTheme();
+
+
 
     // scenario engine
     var TOTAL = 4;
@@ -292,5 +306,6 @@
   })();
 </script>
 
+<script src="../js/dcc.js"></script>
 </body>
 </html>

@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="fr-CA" data-theme="light">
+
+<html data-theme="light" lang="fr-CA">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script>
     // Thème + taille du texte avant le premier affichage (aucun clignotement). Local seulement, aucun pistage.
     (function () {
       var t = null, s = null;
@@ -13,313 +14,72 @@
       if (s) document.documentElement.classList.add("text-size-" + s);
     })();
   </script>
-  <title>Centre de confiance numérique : Apprentissage numérique gratuit pour les aînés du Canada</title>
-  <link rel="canonical" href="https://twobirds-kramerica.github.io/digital-confidence/fr/index.html">
-  <link rel="alternate" hreflang="en-CA" href="https://twobirds-kramerica.github.io/digital-confidence/">
-  <link rel="alternate" hreflang="fr-CA" href="https://twobirds-kramerica.github.io/digital-confidence/fr/index.html">
-  <link rel="alternate" hreflang="x-default" href="https://twobirds-kramerica.github.io/digital-confidence/">
-  <meta name="description" content="Des leçons gratuites, en langage clair, qui aident les aînés du Canada à utiliser la technologie en toute sécurité et avec confiance. Aucun compte requis. Une initiative communautaire de Two Birds Innovation.">
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="manifest" href="../manifest.json">
-  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="../css/tokens.css">
-  <link rel="stylesheet" href="../css/core.css">
-  <link rel="stylesheet" href="../css/print.css" media="print">
+<title>Centre de confiance numérique : Apprentissage numérique gratuit pour les adultes du Canada</title>
+<link href="https://twobirds-kramerica.github.io/digital-confidence/fr/index.html" rel="canonical"/>
+<link href="https://twobirds-kramerica.github.io/digital-confidence/" hreflang="en-CA" rel="alternate"/>
+<link href="https://twobirds-kramerica.github.io/digital-confidence/fr/index.html" hreflang="fr-CA" rel="alternate"/>
+<link href="https://twobirds-kramerica.github.io/digital-confidence/" hreflang="x-default" rel="alternate"/>
+<meta content="Des leçons gratuites, en langage clair, qui aident les adultes du Canada à utiliser la technologie en toute sécurité et avec confiance. Aucun compte requis. Une initiative communautaire de Two Birds Innovation." name="description"/>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../manifest.json" rel="manifest"/>
+<link href="../assets/icons/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../css/print.css" media="print" rel="stylesheet"/>
+<link href="../css/dcc-shared.css" rel="stylesheet"/>
 </head>
-<body>
-
+<body class="dcc-page">
 <a class="skip-link" href="#main">Aller au contenu principal</a>
-
-<header class="site-header">
-  <div class="container">
-    <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Centre de confiance numérique</a>
-    <span class="secure-badge"><span aria-hidden="true">🔒</span> Connexion sécurisée<span class="ca-badge" aria-label="Canadien"><svg class="ca-leaf" viewBox="490 350 3820 4130" aria-hidden="true" focusable="false"><path fill="currentColor" d="m2490 4430-45-863a95 95 0 0 1 111-98l859 151-116-320a65 65 0 0 1 20-73l941-762-212-99a65 65 0 0 1-34-79l186-572-542 115a65 65 0 0 1-73-38l-105-247-423 454a65 65 0 0 1-111-57l204-1052-327 189a65 65 0 0 1-91-27l-332-652-332 652a65 65 0 0 1-91 27l-327-189 204 1052a65 65 0 0 1-111 57l-423-454-105 247a65 65 0 0 1-73 38l-542-115 186 572a65 65 0 0 1-34 79l-212 99 941 762a65 65 0 0 1 20 73l-116 320 859-151a95 95 0 0 1 111 98l-45 863z"/></svg><span class="ca-badge-label" aria-hidden="true">Canadien</span></span></span>
-    <a class="lang-link" href="../index.html" lang="en-CA" hreflang="en-CA">English</a>
-    <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">
-      <span aria-hidden="true">⚙</span> Affichage
-    </button>
-    <div class="header-tools" id="display-settings" hidden>
-      <div class="text-size-group" role="group" aria-label="Taille du texte">
-        <span class="group-label" aria-hidden="true">Taille du texte</span>
-        <button class="ts-btn" type="button" data-text-size="s" aria-pressed="false" aria-label="Texte plus petit">A−</button>
-        <button class="ts-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Texte standard">A</button>
-        <button class="ts-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Texte plus grand">A+</button>
-      </div>
-      <div class="read-group" role="group" aria-label="Écouter cette page">
-        <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">🔊 Écouter cette page</button>
-        <div class="rate-group" role="group" aria-label="Vitesse de lecture">
-          <button class="ts-btn rate-btn" type="button" data-read-rate="slow" aria-pressed="false">Plus lent</button>
-          <button class="ts-btn rate-btn" type="button" data-read-rate="normal" aria-pressed="true">Normale</button>
-          <button class="ts-btn rate-btn" type="button" data-read-rate="fast" aria-pressed="false">Plus rapide</button>
-        </div>
-      </div>
-      <button class="theme-btn" type="button" data-theme-toggle aria-pressed="false">🌙 Mode sombre</button>
-      <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">👓 Police pour la dyslexie</button>
-    </div>
-  </div>
-</header>
-
-<main id="main" data-beta-banner>
-
-  <section class="hero" aria-labelledby="hero-h">
-    <div class="container hero-flex">
-      <div class="hero-copy">
-        <p class="reassurance"><span aria-hidden="true">✅</span> Vous êtes en lieu sûr. Rien sur cette page ne peut endommager votre appareil.</p>
-        <h1 id="hero-h">Prenez confiance avec votre téléphone, votre tablette ou votre ordinateur, un petit pas à la fois</h1>
-        <p class="lead">Des leçons en langage clair pour les aînés du Canada. Aucun compte requis. Allez à votre rythme, arrêtez-vous quand vous le voulez et revenez quand bon vous semble.</p>
-        <div class="hero-actions">
-          <!-- « (aucun compte requis) » déplacé dans le paragraphe d'intro
-               2026-08-16 : le libellé long passait sur deux lignes à 390 px
-               (règle BUTTON CONVENTIONS : raccourcir, ne jamais replier). -->
-          <a class="btn btn-primary" href="../modules/module-1-fr.html">Commencer une leçon de 10 minutes</a>
-          <a class="btn btn-secondary" href="#lessons">Voir toutes les leçons</a>
-        </div>
-      </div>
-      <!-- Illustration chaleureuse de style dessiné à la main, SVG intégré, hébergée sur place, adaptée au thème -->
-      <div class="illus illus-hero" aria-hidden="true">
-        <svg viewBox="0 0 240 200" width="240" height="200" role="presentation" focusable="false">
-          <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-            <!-- head with glasses -->
-            <path d="M104 46 c-2 -15 9 -26 23 -26 c14 0 25 11 23 25 c-1 11 -9 20 -20 22 c-12 2 -24 -8 -26 -21 z"/>
-            <circle cx="118" cy="46" r="6"/>
-            <circle cx="136" cy="46" r="6"/>
-            <path d="M124 46 h6"/>
-            <path d="M118 60 q7 5 14 1"/>
-            <!-- Cou. Sans lui la tete flotte: l'arc des epaules culminait a
-                 y=94 face a un menton finissant a y~68, laissant un vide de 26
-                 unites (corrige 2026-08-05, S-DCC-UX-BATCH-001). -->
-            <path d="M120 66 v13 M134 66 v13"/>
-            <!-- epaules / cardigan: sommet releve pour rejoindre le cou -->
-            <path d="M84 138 c2 -34 18 -62 43 -62 c25 0 41 28 43 62"/>
-            <!-- tablet held comfortably -->
-            <rect x="96" y="110" width="62" height="44" rx="6"/>
-            <path d="M104 124 h34 M104 134 h44"/>
-            <!-- warm mug with steam, on the side table -->
-            <path d="M42 140 h26 v18 c0 6 -5 10 -13 10 c-8 0 -13 -4 -13 -10 z"/>
-            <path d="M68 144 q10 2 0 10"/>
-            <!-- gentle plant -->
-            <path d="M196 168 c0 -14 -4 -26 -12 -34 M196 168 c0 -12 6 -24 14 -30 M196 168 c0 -8 0 -16 0 -22"/>
-            <path d="M186 168 h20 l-3 14 h-14 z"/>
-          </g>
-          <g class="illus-accent" fill="none" stroke-width="3" stroke-linecap="round">
-            <path d="M50 128 q3 -6 0 -10 M58 128 q3 -6 0 -10"/>
-          </g>
-        </svg>
-      </div>
-    </div>
-  </section>
-
-  <!-- La navigation de sections se place SOUS le héros (S-DCC-MOBILE-FIRST-
-       LOAD-JOURNEY-001, 2026-08-16) : à 390 px, les six liens remplissaient
-       tout le premier écran avant même le h1. Même correctif que la page
-       d'accueil anglaise. -->
-  <nav class="primary-nav" aria-label="Sections des leçons">
-    <div class="container">
-      <a href="index.html" aria-current="page">Toutes les leçons</a>
-      <a href="index.html#everyday-confidence">Confiance au quotidien</a>
-      <a href="index.html#protect-money">Protégez votre argent</a>
-      <a href="../for-families.html">Pour les familles (en anglais seulement)</a>
-      <a href="../support-directory.html">Obtenir de l’aide (en anglais seulement)</a>
-      <a href="../final-quiz.html">Évaluation finale</a>
-    </div>
-  </nav>
-
-  <div class="container" data-beta-banner-mount>
-
-    <!-- Qui paie : la gratuité expliquée par le financement -->
-    <aside class="who-pays" aria-label="Pourquoi c’est gratuit">
-      <p><span class="who-pays-title">Pourquoi est-ce gratuit?</span>
-      C’est une initiative communautaire de Two Birds Innovation, une entreprise ontarienne, pour aider les aînés du Canada à rester en sécurité et en contact en ligne. Aucuns frais, aucune publicité, aucun appel de vente.</p>
-    </aside>
-
-    <!-- Petites victoires : s’affiche seulement quand il y en a (progression sans compte) -->
-    <section class="small-wins" id="home-wins" hidden aria-label="Votre progression">
-      <p class="sw-label">Vos petites victoires jusqu’ici</p>
-      <p class="sw-count" id="home-wins-count"></p>
-      <p class="sw-note">Enregistré automatiquement sur cet appareil. Aucun compte requis.</p>
-    </section>
-
-    <h2 id="lessons">Choisissez un sujet</h2>
-    <p>Chaque carte vous indique le temps nécessaire. La plupart des gens commencent par l’exercice pratique ci-dessous.</p>
-
-    <ul class="card-grid">
-      <li class="topic-card card-flagship">
-        <span class="flagship-tag">Commencez ici : le plus populaire</span>
-        <span class="card-icon" aria-hidden="true">🤝</span>
-        <h3><a href="../scam-defence-helper.html">Exercice : Repérez la fraude (en anglais seulement)</a></h3>
-        <p>Imaginez que votre amie Margaret vous montre un texto qu’elle vient de recevoir. Que lui conseilleriez-vous de faire? Tout est fictif, et aider un ami est le moyen le plus rapide de bâtir sa propre confiance.</p>
-        <span class="ttc"><span aria-hidden="true">⏱</span> 5 minutes pour un premier succès</span>
-      </li>
-    </ul>
-
-    <!-- Les leçons sur la sécurité de l’argent, regroupées sous un nom en langage clair,
-         jamais des numéros de module. -->
-    <section class="lesson-group" aria-labelledby="everyday-confidence">
-      <h2 id="everyday-confidence">Confiance au quotidien</h2>
-      <p class="group-lead">Les habiletés qui rendent tout l’appareil plus calme : revenir en lieu sûr, voir sa famille et savoir ce qui est vrai.</p>
-      <ul class="card-grid">
-        <li class="topic-card">
-          <span class="card-icon" aria-hidden="true">🪂</span>
-          <h3><a href="../modules/module-1-fr.html">La sortie de secours</a></h3>
-          <p>La seule habileté qui règle la plupart des pépins techniques : comment sortir de n’importe quelle situation sur votre appareil, en toute sécurité.</p>
-          <span class="ttc"><span aria-hidden="true">⏱</span> 10 minutes pour sentir le contrôle</span>
-        </li>
-        <li class="topic-card">
-          <span class="card-icon" aria-hidden="true">👨‍👩‍👧</span>
-          <h3><a href="../modules/module-8.html">Appels vidéo avec la famille (en anglais seulement)</a></h3>
-          <p>Voyez le visage de vos petits-enfants, pas seulement leur voix. Étape par étape, sur votre appareil.</p>
-          <span class="ttc"><span aria-hidden="true">⏱</span> 8 minutes pour les appels vidéo</span>
-        </li>
-        <li class="topic-card">
-          <span class="card-icon" aria-hidden="true">🤖</span>
-          <h3><a href="../modules/module-9.html">Comprendre l’IA (en anglais seulement)</a></h3>
-          <p>Ce qu’est vraiment l’IA, à quoi elle sert, et comment savoir quand une photo ou un message a été créé par une machine.</p>
-          <span class="ttc"><span aria-hidden="true">⏱</span> 12 minutes pour voir clair</span>
-        </li>
-        <li class="topic-card">
-          <span class="card-icon" aria-hidden="true">🏥</span>
-          <h3><a href="../modules/module-15.html">Rendez-vous de télésanté (en anglais seulement)</a></h3>
-          <p>Parlez à votre médecin depuis la maison. À quoi vous attendre, comment joindre l’appel et quoi préparer.</p>
-          <span class="ttc"><span aria-hidden="true">⏱</span> 10 minutes, votre visite virtuelle</span>
-        </li>
-        <li class="topic-card">
-          <span class="card-icon" aria-hidden="true">🤖</span>
-          <h3><a href="../modules/module-ai-literacy.html">Qu’est-ce que l’IA, au juste? (en anglais seulement)</a></h3>
-          <p>Le juste milieu entre miracle et menace : ce que l’IA fait vraiment, et l’habitude qui déjoue les voix clonées et les fausses vidéos.</p>
-          <span class="ttc"><span aria-hidden="true">⏱</span> 30 minutes pour comprendre l’IA</span>
-        </li>
-        <li class="topic-card">
-          <span class="card-icon" aria-hidden="true">📷</span>
-          <h3><a href="../modules/module-visual-ai.html">Montrez-moi! La caméra comme assistante (en anglais seulement)</a></h3>
-          <p>Pointez votre caméra vers une plante, une pièce ou un message déroutant, et laissez votre appareil vous l’expliquer. Sans rien taper.</p>
-          <span class="ttc"><span aria-hidden="true">⏱</span> 20 minutes, un nouveau pouvoir</span>
-        </li>
-        <li class="topic-card">
-          <span class="card-icon" aria-hidden="true">💬</span>
-          <h3><a href="../modules/module-ai-health.html">Parler de votre santé à l’IA (en anglais seulement)</a></h3>
-          <p>Quand un robot conversationnel aide vraiment pour une inquiétude de santé, les risques honnêtes, et où trouver de la vraie aide au Canada.</p>
-          <span class="ttc"><span aria-hidden="true">⏱</span> 15 minutes, la règle qui protège</span>
-        </li>
-        <li class="topic-card">
-          <span class="card-icon" aria-hidden="true">🔍</span>
-          <h3><a href="../modules/module-fact-check.html">Est-ce vrai, ou est-ce que ça sonne vrai? (en anglais seulement)</a></h3>
-          <p>Un ton assuré n’est pas une bonne réponse. Trois questions tranquilles à se poser avant de croire ce qu’une recherche ou un outil d’IA vous dit.</p>
-          <span class="ttc"><span aria-hidden="true">⏱</span> 15 minutes, le réflexe de vérifier</span>
-        </li>
-      </ul>
-    </section>
-
-    <section class="lesson-group" aria-labelledby="protect-money">
-      <div class="lesson-group-head">
-        <div>
-          <h2 id="protect-money">Protégez votre argent</h2>
-          <p class="group-lead">Gardez ce qui vous appartient : repérez les fraudes, arrêtez les frais silencieux et gardez le contrôle de vos propres comptes.</p>
-        </div>
-        <!-- Figure monoligne (fig-guarding) retirée le 2026-08-05
-             (S-DCC-UX-BATCH-001), en même temps que la version anglaise.
-             Voir index.html pour les trois raisons. -->
-
-      </div>
-      <ul class="card-grid">
-        <li class="topic-card">
-          <span class="card-icon" aria-hidden="true">🛡️</span>
-          <h3><a href="../modules/module-2-fr.html">Repérez les fraudes avant qu’elles commencent</a></h3>
-          <p>Les huit fraudes les plus courantes visant les Canadiens, du faux appel de l’ARC aux pièges du partage d’écran, et la règle calme des 3 secondes qui les arrête toutes.</p>
-          <span class="ttc"><span aria-hidden="true">⏱</span> 25 minutes pour vous protéger</span>
-        </li>
-        <li class="topic-card">
-          <span class="card-icon" aria-hidden="true">🏦</span>
-          <h3><a href="../modules/module-6-fr.html">Les services bancaires en ligne, en toute sécurité</a></h3>
-          <p>Vérifiez votre solde et payez vos factures depuis votre table de cuisine, avec les habitudes de sécurité qui protègent votre argent.</p>
-          <span class="ttc"><span aria-hidden="true">⏱</span> 15 minutes, banque en confiance</span>
-        </li>
-        <li class="topic-card">
-          <span class="card-icon" aria-hidden="true">🔑</span>
-          <h3><a href="../modules/module-3.html">Des mots de passe faciles à gérer (en anglais seulement)</a></h3>
-          <p>Des mots de passe solides dont vous pouvez vraiment vous souvenir, et quoi faire si vous en oubliez un.</p>
-          <span class="ttc"><span aria-hidden="true">⏱</span> 12 minutes pour des comptes sûrs</span>
-        </li>
-        <li class="topic-card">
-          <span class="card-icon" aria-hidden="true">✉️</span>
-          <h3><a href="../modules/module-27-inbox-spam-fr.html">Maîtrisez votre boîte de réception</a></h3>
-          <p>Séparez le vrai courrier du courrier indésirable, et empêchez les pourriels d’enterrer les messages de votre famille.</p>
-          <span class="ttc"><span aria-hidden="true">⏱</span> 10 minutes pour un courriel calme</span>
-        </li>
-      </ul>
-    </section>
-
-    <!-- Le point d’entrée des familles : l’écran de vérification de 30 secondes. -->
-    <aside class="who-pays" aria-label="Aider un parent ou un proche aîné">
-      <p><span class="who-pays-title">Vous aidez un parent à prendre confiance en ligne?</span>
-      Tout ici est conçu pour qu’il puisse le faire lui-même, et pour que vous ne soyez plus le service de dépannage familial. <a href="../for-families.html">Consultez la page pour les familles (en anglais seulement)</a> pour vérifier que le site est sûr et lui envoyer sa première leçon.</p>
-    </aside>
-
-    <!-- Centre antifraude : son propre espace, clairement distinct de ce site -->
-    <aside class="cafc-block" aria-label="Vers qui se tourner en cas d’inquiétude sérieuse">
-      <p><strong>Si vous avez un jour une inquiétude sérieuse au sujet d’une fraude dans la vraie vie</strong>, le Centre antifraude du Canada, un service du gouvernement du Canada distinct de ce site Web, peut vous aider. Visitez <a href="https://antifraudcentre-centreantifraude.ca" target="_blank" rel="external noopener noreferrer">antifraudcentre-centreantifraude.ca <span class="ext-note">(s’ouvre dans un nouvel onglet)</span></a> ou composez le 1-888-495-8501.</p>
-    </aside>
-
-  </div>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <ul class="trust-row" aria-label="Nos engagements">
-      <li><span aria-hidden="true">✓</span> Aucun compte</li>
-      <li><span aria-hidden="true">✓</span> Aucun pistage</li>
-      <li><span aria-hidden="true">✓</span> Rien à acheter</li>
-      <li><span aria-hidden="true">✓</span> Canadien</li>
-    </ul>
-    <p><img src="../assets/logos/two-birds-logo.svg" alt="" aria-hidden="true" role="presentation" width="20" height="20" style="width:20px;height:20px;vertical-align:-4px;margin-inline-end:var(--space-2);">Le Centre de confiance numérique est offert gratuitement. C’est une initiative communautaire de Two Birds Innovation, une entreprise ontarienne, pour aider les aînés du Canada à rester en sécurité et en contact en ligne. Aucun compte, aucun pistage, aucun appel de vente.</p>
-    <p class="scope-note">Remarque : ce site offre des conseils de sécurité en langage clair, et non des conseils juridiques. Si vous soupçonnez une fraude, communiquez directement avec votre banque.</p>
-    <ul class="footer-links">
-      <li><a href="../for-families.html">Pour les familles (en anglais seulement)</a></li>
-      <li><a href="../youth/index.html">Pour les ados (en anglais seulement)</a></li>
-      <li><a href="about.html">À propos de nous</a></li>
-      <li><a href="../faq.html">FAQ (en anglais seulement)</a></li>
-      <li><a href="glossaire.html">Glossaire</a></li>
-      <li><a href="privacy.html">Confidentialité</a></li>
-      <li><a href="terms.html">Conditions d’utilisation</a></li>
-      <li><a href="../disclaimer.html">Avis de non-responsabilité (en anglais seulement)</a></li>
-      <li><a href="../support-directory.html">Obtenir de l’aide (en anglais seulement)</a></li>
-      <li><a class="lang-link" href="../index.html" lang="en-CA" hreflang="en-CA">English</a></li>
-    </ul>
-  </div>
-</footer>
-
-<!-- Consentement en couches : une ligne simple + Accepter / Refuser + Préférences -->
-<div class="consent-bar" id="consent-bar" hidden role="region" aria-label="Choix de confidentialité">
-  <div class="container">
-    <p>Nous utilisons une petite mémoire du navigateur pour faire fonctionner le site et retenir votre taille de texte. <a href="privacy.html">En savoir plus</a>.</p>
-    <div class="consent-actions">
-      <button class="btn btn-primary" type="button" id="consent-accept">Accepter</button>
-      <button class="btn btn-secondary" type="button" id="consent-reject">Refuser</button>
-      <button class="btn-quiet" type="button" id="consent-prefs-toggle" aria-expanded="false" aria-controls="consent-prefs">Préférences</button>
-    </div>
-  </div>
-  <div class="consent-prefs" id="consent-prefs" hidden>
-    <div class="container">
-      <label class="consent-option">
-        <input type="checkbox" checked disabled>
-        <span><span class="opt-name">Fonctionnel (toujours actif)</span>
-        <p>Fait fonctionner le site et retient votre taille de texte.</p></span>
-      </label>
-      <label class="consent-option">
-        <input type="checkbox" id="consent-performance">
-        <span><span class="opt-name">Performance</span>
-        <p>Nous aide à voir quelles leçons aident le plus. Cela ne vous identifie pas.</p></span>
-      </label>
-      <label class="consent-option">
-        <input type="checkbox" id="consent-marketing">
-        <span><span class="opt-name">Marketing (à vous de choisir)</span>
-        <p>Nous aide à joindre plus d’aînés. Nous ne vendons jamais vos renseignements personnels.</p></span>
-      </label>
-      <button class="btn btn-primary" type="button" id="consent-save">Enregistrer mes choix</button>
-    </div>
-  </div>
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+<div class="container dcc-header-row">
+<a class="brand" href="../fr/index.html"><svg aria-hidden="true" class="brand-mark" viewbox="0 0 32 32"><rect fill="currentColor" height="32" rx="7" width="32"></rect><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"></path><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.8"></path></svg><span>Centre de confiance numérique</span></a>
+<nav aria-label="Navigation principale" class="dcc-nav">
+<a aria-current="page" href="../fr/index.html">Accueil</a><a href="../fr/index.html#lessons">Leçons</a><a href="../support-directory.html">Aide (en anglais)</a>
+<a class="lang-link" href="../index.html" lang="en-CA">English</a>
+</nav>
 </div>
-
+<div class="container dcc-utilities">
+<button aria-pressed="false" class="theme-btn" data-read-aloud="" type="button">Écouter</button>
+<div aria-label="Taille du texte" class="text-size-group" role="group">
+<button aria-label="Texte standard" aria-pressed="true" class="ts-btn font-size-btn" data-text-size="default" type="button">A</button>
+<button aria-label="Texte agrandi" aria-pressed="false" class="ts-btn font-size-btn" data-text-size="l" type="button">A+</button>
+<button aria-label="Très grand texte" aria-pressed="false" class="ts-btn font-size-btn" data-text-size="xl" type="button">A++</button>
+</div>
+<button aria-pressed="false" class="theme-btn theme-toggle-btn" data-theme-toggle="" type="button">Mode sombre</button>
+<button aria-controls="display-settings" aria-expanded="false" class="settings-toggle" data-settings-toggle="" type="button">Affichage</button>
+<div class="header-tools" hidden="" id="display-settings">
+<button aria-pressed="false" class="theme-btn" data-dyslexic-toggle="" type="button">Police de lecture</button>
+<div aria-label="Vitesse de lecture" class="rate-group" role="group">
+<button class="ts-btn" data-read-rate="slow" type="button">Plus lent</button><button class="ts-btn" data-read-rate="normal" type="button">Normale</button><button class="ts-btn" data-read-rate="fast" type="button">Plus rapide</button>
+</div>
+</div>
+</div>
+</header>
+<main id="main" tabindex="-1"><section aria-labelledby="hero-h" class="hero"><div class="container dcc-hero-grid"><div>
+<p class="dcc-kicker">Une chose utile à la fois</p>
+<h1 id="hero-h">Apprivoisez votre appareil.</h1>
+<p class="lead">Repérez un message suspect. Faites un appel vidéo. Apprenez à votre rythme et recommencez au besoin.</p>
+<div class="dcc-hero-actions"><a class="btn btn-primary" href="../modules/module-1-fr.html">Essayez un exercice</a><a href="#lessons">Voir les leçons</a></div>
+<p class="dcc-hero-trust">Leçons gratuites pour les adultes du Canada. Aucun compte requis. Vos progrès restent sur cet appareil.</p>
+</div></div></section><section aria-labelledby="starts-h" class="container"><h2 id="starts-h">Commencez par une tâche utile</h2><ul class="dcc-starts"><li><a href="../modules/module-1-fr.html"><svg class="dcc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8"/><path d="M5.5 9.5V21h13V9.5"/><path d="M10 21v-6h4v6"/></svg><span class="dcc-start-text"><span class="dcc-start-title">Retrouver l’accueil</span><span class="dcc-start-sub">Quitter un écran sans souci</span></span></a></li><li><a href="../modules/module-2-fr.html"><svg class="dcc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2.5 8 3.5v6c0 4.7-3.4 8.3-8 9.5-4.6-1.2-8-4.8-8-9.5V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span class="dcc-start-text"><span class="dcc-start-title">Vérifier un message</span><span class="dcc-start-sub">Repérer les signes de fraude</span></span></a></li><li><a href="../modules/module-8-fr.html"><svg class="dcc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="13" height="12" rx="2.5"/><path d="m15.5 10.5 6-3.5v10l-6-3.5"/></svg><span class="dcc-start-text"><span class="dcc-start-title">Rejoindre un appel</span><span class="dcc-start-sub">Faire un appel vidéo</span></span></a></li></ul></section><div class="container"><p class="dcc-resume" hidden="" id="dcc-resume"></p><section class="small-wins" hidden="" id="home-wins"><p id="home-wins-count"></p></section><h2 id="lessons">Trouvez votre prochaine leçon</h2>
+<div class="dcc-catalog-controls" hidden=""><div class="dcc-search-bar"><label for="dcc-lesson-search">Chercher une leçon</label><input class="dcc-search-input" id="dcc-lesson-search" placeholder="Ex. : courriel ou banque" type="search"/></div>
+<div aria-label="Sujets" class="dcc-filter-row" role="group"><button aria-pressed="true" class="dcc-filter-btn" data-lesson-filter="all">Tout</button><button aria-pressed="false" class="dcc-filter-btn" data-lesson-filter="everyday">Au quotidien</button><button aria-pressed="false" class="dcc-filter-btn" data-lesson-filter="money">Argent</button></div><p aria-live="polite" class="dcc-search-status" id="dcc-lesson-status"></p></div><section class="lesson-group" data-group-key="everyday"><h2 id="everyday-confidence">Au quotidien</h2><ul class="card-grid"><li class="topic-card module-card" data-module="module-1" data-module-key="module-1"><div class="dcc-card-head"><svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8"/><path d="M5.5 9.5V21h13V9.5"/><path d="M10 21v-6h4v6"/></svg><span class="dcc-card-status" data-card-status="module-1" hidden="">Commencée</span></div><h3><a href="../modules/module-1-fr.html">Retrouvez votre écran d’accueil</a></h3><p>Repérez le bouton ou le geste pour quitter l’écran d’une application.</p><span class="ttc">Environ 10 min</span></li><li class="topic-card module-card" data-module="module-2-5" data-module-key="module-2-5"><div class="dcc-card-head"><svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span class="dcc-card-status" data-card-status="module-2-5" hidden="">Commencée</span></div><h3><a href="../modules/module-2-5-fr.html">Essayez une tâche courante</a></h3><p>Envoyez un virement, prenez rendez-vous, trouvez un itinéraire ou sauvegardez vos photos.</p><span class="ttc">Environ 40 min</span></li><li class="topic-card module-card" data-module="module-5" data-module-key="module-5"><div class="dcc-card-head"><svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 7 8.5-7"/></svg><span class="dcc-card-status" data-card-status="module-5" hidden="">Commencée</span></div><h3><a href="../modules/module-5-fr.html">Envoyez un courriel ou texto</a></h3><p>Partagez un message ou une photo. Repérez les demandes qui méritent une vérification.</p><span class="ttc">Environ 12 min</span></li><li class="topic-card module-card" data-module="module-8" data-module-key="module-8"><div class="dcc-card-head"><svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="13" height="12" rx="2.5"/><path d="m15.5 10.5 6-3.5v10l-6-3.5"/></svg><span class="dcc-card-status" data-card-status="module-8" hidden="">Commencée</span></div><h3><a href="../modules/module-8-fr.html">Faites un appel vidéo</a></h3><p>Exercez-vous à rejoindre un appel et à utiliser le microphone et la caméra.</p><span class="ttc">Environ 25 min</span></li><li class="topic-card module-card" data-module="module-13" data-module-key="module-13"><div class="dcc-card-head"><svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20v-1.5A5.5 5.5 0 0 1 8.5 13h1A5.5 5.5 0 0 1 15 18.5V20"/><circle cx="17" cy="9" r="2.3"/><path d="M17 13.5a4.5 4.5 0 0 1 4 4.5v2"/></svg><span class="dcc-card-status" data-card-status="module-13" hidden="">Commencée</span></div><h3><a href="../modules/module-13-fr.html">Choisissez ce que vous partagez</a></h3><p>Explorez les réglages des réseaux sociaux et vérifiez qui voit vos publications.</p><span class="ttc">Environ 30 min</span></li><li class="topic-card module-card" data-module="module-9" data-module-key="module-9"><div class="dcc-card-head"><svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m12 8 1.5 2.5L16 12l-2.5 1.5L12 16l-1.5-2.5L8 12l2.5-1.5z"/></svg><span class="dcc-card-status" data-card-status="module-9" hidden="">Commencée</span></div><h3><a href="../modules/module-9-fr.html">Vérifiez une réponse d’IA</a></h3><p>Découvrez pourquoi une réponse convaincante doit parfois être vérifiée auprès d’une autre source.</p><span class="ttc">Environ 20 min</span></li><li class="topic-card module-card" data-module="module-15" data-module-key="module-15"><div class="dcc-card-head"><svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2.5"/><path d="M12 7.5v6M9 10.5h6"/><path d="M8 21h8"/></svg><span class="dcc-card-status" data-card-status="module-15" hidden="">Commencée</span></div><h3><a href="../modules/module-15-fr.html">Préparez une consultation en ligne</a></h3><p>Préparez votre rendez-vous et repérez les commandes utiles pour votre appel vidéo.</p><span class="ttc">Environ 30 min</span></li><li class="topic-card module-card" data-module="module-12" data-module-key="module-12"><div class="dcc-card-head"><svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 17h.01"/></svg><span class="dcc-card-status" data-card-status="module-12" hidden="">Commencée</span></div><h3><a href="../modules/module-12-fr.html">Demandez de l’aide technique</a></h3><p>Naviguez dans les menus téléphoniques et demandez une explication à votre rythme.</p><span class="ttc">Environ 20 min</span></li></ul></section><section class="lesson-group" data-group-key="money"><h2 id="protect-money">Protégez votre argent</h2><ul class="card-grid"><li class="topic-card module-card" data-module="module-2" data-module-key="module-2"><div class="dcc-card-head"><svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2.5 8 3.5v6c0 4.7-3.4 8.3-8 9.5-4.6-1.2-8-4.8-8-9.5V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span class="dcc-card-status" data-card-status="module-2" hidden="">Commencée</span></div><h3><a href="../modules/module-2-fr.html">Repérez un message suspect</a></h3><p>Repérez la pression, les demandes inattendues et les liens à vérifier avant d’agir.</p><span class="ttc">Environ 25 min</span></li><li class="topic-card module-card" data-module="module-29-slow-down-before-you-buy" data-module-key="module-29-slow-down-before-you-buy"><div class="dcc-card-head"><svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3.5h3l2.4 11h10.6l2.5-8H7"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><span class="dcc-card-status" data-card-status="module-29-slow-down-before-you-buy" hidden="">Commencée</span></div><h3><a href="../modules/module-29-slow-down-before-you-buy-fr.html">Faites une pause avant d’acheter</a></h3><p>Comparez le prix, vérifiez le vendeur et relisez les détails avant de payer.</p><span class="ttc">Environ 30 min</span></li><li class="topic-card module-card" data-module="module-6" data-module-key="module-6"><div class="dcc-card-head"><svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5z"/><path d="M5 10v7M9.7 10v7M14.3 10v7M19 10v7M3 20.5h18"/></svg><span class="dcc-card-status" data-card-status="module-6" hidden="">Commencée</span></div><h3><a href="../modules/module-6-fr.html">Utilisez votre application bancaire</a></h3><p>Trouvez l’application officielle de votre banque et explorez les étapes pour consulter vos comptes.</p><span class="ttc">Environ 15 min</span></li><li class="topic-card module-card" data-module="module-3" data-module-key="module-3"><div class="dcc-card-head"><svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="12" r="4.5"/><path d="M12.5 12H21M17.5 12v3.5M20.5 12v2.5"/></svg><span class="dcc-card-status" data-card-status="module-3" hidden="">Commencée</span></div><h3><a href="../modules/module-3-fr.html">Gérez vos mots de passe</a></h3><p>Créez des mots de passe plus solides et retrouvez l’accès à vos comptes.</p><span class="ttc">Environ 25 min</span></li><li class="topic-card module-card" data-module="module-27-inbox-spam" data-module-key="module-27-inbox-spam"><div class="dcc-card-head"><svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13.5 5.5 5h13l2.5 8.5V19H3z"/><path d="M3 13.5h5l1.5 2.5h5l1.5-2.5h5"/></svg><span class="dcc-card-status" data-card-status="module-27-inbox-spam" hidden="">Commencée</span></div><h3><a href="../modules/module-27-inbox-spam-fr.html">Organisez votre boîte de réception</a></h3><p>Séparez les messages utiles des indésirables et retrouvez les courriels dont vous avez besoin.</p><span class="ttc">Environ 10 min</span></li><li class="topic-card module-card" data-module="module-4" data-module-key="module-4"><div class="dcc-card-head"><svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><path d="M17 13.5v7M13.5 17h7"/></svg><span class="dcc-card-status" data-card-status="module-4" hidden="">Commencée</span></div><h3><a href="../modules/module-4-fr.html">Vérifiez avant d’installer une application</a></h3><p>Utilisez la boutique de votre appareil et vérifiez les autorisations, prix et abonnements.</p><span class="ttc">Environ 15 min</span></li></ul></section><section class="dcc-help-guide" id="quick-help-guide"><h2>Besoin d’aide?</h2><p>Appelez le 2-1-1 ou Connected Canadians au 1-877-304-5813 (en anglais seulement).</p><a href="../index.html#quick-help-guide">Ouvrir le guide (en anglais seulement)</a></section><aside class="cafc-block"><p>Vous soupçonnez une fraude? <a href="https://antifraudcentre-centreantifraude.ca" rel="noopener" target="_blank">Centre antifraude du Canada</a> : 1-888-495-8501.</p></aside>
+<section class="session-exit"><h2>Sur un appareil partagé?</h2><p>Effacez votre nom et vos progrès enregistrés avant de partir.</p><button class="btn btn-secondary" data-dcc-clear-data="">Effacer mes données</button><p id="dcc-data-status" role="status"></p></section></div></main>
+<footer class="site-footer"><div class="container"><p>Une initiative communautaire gratuite de Two Birds Innovation, au Canada.</p><ul class="footer-links">
+<li><a aria-current="page" href="index.html">Toutes les leçons</a></li><li><a href="../final-quiz.html">Évaluation finale (en anglais seulement)</a></li>
+<li><a href="../for-families.html">Pour les familles (en anglais seulement)</a></li>
+<li><a href="../youth/index.html">Pour les ados (en anglais seulement)</a></li>
+<li><a href="about.html">À propos de nous</a></li>
+<li><a href="../faq.html">FAQ (en anglais seulement)</a></li>
+<li><a href="glossaire.html">Glossaire</a></li>
+<li><a href="privacy.html">Confidentialité</a></li>
+<li><a href="terms.html">Conditions d’utilisation</a></li>
+<li><a href="../disclaimer.html">Avis de non-responsabilité (en anglais seulement)</a></li>
+<li><a href="../support-directory.html">Obtenir de l’aide (en anglais seulement)</a></li>
+<li><a class="lang-link" href="../index.html" hreflang="en-CA" lang="en-CA">English</a></li>
+<li><a href="../for-libraries.html">Pour les bibliothèques (en anglais seulement)</a></li></ul></div></footer>
+<!-- Consentement en couches : une ligne simple + Accepter / Refuser + Préférences -->
 <script src="../js/dcc.js"></script>
+<script src="../js/data-manager.js"></script>
 <script src="../js/readaloud-discoverable.js"></script>
 <script>
   // Affiche la bande des petites victoires seulement quand ce navigateur en a.
@@ -332,9 +92,61 @@
     }
   })();
 </script>
-  <script src="../js/beta.js"></script>
+<script src="../js/beta.js"></script>
 <script src="../js/beta-collapsible-banner.js"></script>
-  <script src="../js/feedback-inflow.js"></script>
-  <script src="../feedback-widget.js"></script>
-</body>
+<script src="../js/feedback-inflow.js"></script>
+<script src="../feedback-widget.js"></script>
+<script>
+(function () {
+    document.querySelector(".dcc-catalog-controls").hidden = false;
+    var activeGroup = "all";
+    var searchInput = document.getElementById("dcc-lesson-search");
+    var statusEl = document.getElementById("dcc-lesson-status");
+    var filterBtns = document.querySelectorAll("[data-lesson-filter]");
+    var groups = document.querySelectorAll(".lesson-group[data-group-key]");
+
+    function applyLessonFilters() {
+      var q = searchInput ? searchInput.value.toLowerCase().trim() : "";
+      var visibleCards = 0;
+      groups.forEach(function (grp) {
+        var gk = grp.getAttribute("data-group-key");
+        var groupMatch = activeGroup === "all" || activeGroup === gk;
+        var cards = grp.querySelectorAll(".topic-card");
+        var groupVisible = 0;
+        cards.forEach(function (card) {
+          var txt = (card.textContent || "").toLowerCase();
+          var show = groupMatch && (!q || txt.indexOf(q) !== -1);
+          card.hidden = !show;
+          if (show) {
+            groupVisible += 1;
+            visibleCards += 1;
+          }
+        });
+        grp.hidden = groupVisible === 0;
+      });
+      if (statusEl) {
+        if (visibleCards === 0) {
+          statusEl.textContent = "Aucune leçon trouvée. Essayez un autre mot ou choisissez toutes les leçons.";
+        } else {
+          statusEl.textContent = visibleCards + (visibleCards === 1 ? " leçon affichée." : " leçons affichées.");
+        }
+      }
+    }
+
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        activeGroup = btn.getAttribute("data-lesson-filter") || "all";
+        filterBtns.forEach(function (b) {
+          b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+        });
+        applyLessonFilters();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener("input", applyLessonFilters);
+    }
+})();
+</script>
+<script src="../js/home-catalog.js"></script></body>
 </html>

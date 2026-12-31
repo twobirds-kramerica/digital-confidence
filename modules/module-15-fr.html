@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // Theme + text size before first paint (no flash). Local only, no tracking.
+    (function () {
+      var t = null, s = null;
+      try { t = localStorage.getItem("dccv2-theme"); s = localStorage.getItem("dccv2-text-size"); } catch (e) {}
+      if (!t) t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+      if (s) document.documentElement.classList.add("text-size-" + s);
+    })();
+  </script>
+  <title>Participez à un rendez-vous de télésanté - Centre de confiance numérique</title>
+  <link rel="canonical" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-15-fr.html">
+  <link rel="alternate" hreflang="en-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-15.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-15-fr.html">
+  <link rel="alternate" hreflang="x-default" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-15.html">
+  <meta name="description" content="Préparez votre appareil, testez le son et la vidéo et participez calmement à un rendez-vous médical en ligne. Comprend les renseignements sur Santé811 en Ontario.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/print.css" media="print">
+<link rel="stylesheet" href="../css/dcc-shared.css">
+</head>
+<body class="dcc-page">
+
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<!-- SHARED SHELL: header (generated from module-v2.html.tpl; identical on every page). -->
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand " href="../fr/index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Centre de confiance numérique</span></a>
+  <nav class="dcc-nav" aria-label="Navigation principale">
+   <a href="../fr/index.html">Accueil</a><a href="../fr/index.html#lessons">Leçons</a><a href="../support-directory.html">Aide (en anglais)</a>
+   <a class="lang-link" href="module-15.html" lang="en-CA">English</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Écouter</button>
+  <div class="text-size-group" role="group" aria-label="Taille du texte">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Texte standard">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Texte agrandi">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Très grand texte">A++</button>
+  </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Mode sombre</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Affichage</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Police de lecture</button>
+   <div class="rate-group" role="group" aria-label="Vitesse de lecture">
+    <button class="ts-btn" type="button" data-read-rate="slow">Plus lent</button><button class="ts-btn" type="button" data-read-rate="normal">Normale</button><button class="ts-btn" type="button" data-read-rate="fast">Plus rapide</button>
+   </div>
+  </div>
+ </div>
+</header>
+
+
+
+<nav class="breadcrumbs" aria-label="Fil d’Ariane">
+  <div class="container">
+    <ol>
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../fr/index.html#everyday-confidence">Au quotidien</a></li>
+      <li><span aria-current="page">Participez à un rendez-vous de télésanté</span></li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <header class="dcc-lesson-hero">
+      <div class="dcc-lesson-meta">
+        <a class="lesson-back" href="../fr/index.html">← Retour à l’accueil</a>
+        <span class="ttc">Environ 30 min</span>
+      </div>
+      <h1>Participez à un rendez-vous de télésanté</h1>
+      <p class="lead">Préparez votre téléphone, votre tablette ou votre ordinateur pour un rendez-vous en ligne avec un médecin ou une infirmière. Vous pouvez répéter ces étapes à l’avance.</p>
+      <div class="dcc-limit-note">
+        <p><strong>Note sur les urgences :</strong> La télésanté sert aux soins courants et non urgents. En cas d’urgence médicale au Canada, composez le <strong>911</strong> immédiatement.</p>
+      </div>
+    </header>
+
+    <div class="dcc-lesson-paper">
+      <h2 id="start-steps">Préparez-vous dix minutes avant votre rendez-vous</h2>
+      <div class="walkthrough">
+        <h3>Préparez votre espace et votre appareil</h3>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <span class="step-text"><p><strong>Trouvez un endroit calme et bien éclairé :</strong> Asseyez-vous face à une fenêtre ou à une lampe afin que votre médecin vous voie clairement, avec votre appareil branché.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <span class="step-text"><p><strong>Ouvrez le lien de votre clinique 10 minutes à l’avance :</strong> Autorisez l’accès à la caméra et au microphone lorsque le navigateur vous le demande.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <span class="step-text"><p><strong>Gardez les éléments essentiels près de vous :</strong> Posez votre carte Santé provinciale, votre liste de médicaments et vos questions écrites sur la table.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">4</span>
+          <span class="step-text"><p><strong>Ayez un numéro de téléphone de secours :</strong> Si la vidéo coupe, la clinique peut passer à un appel téléphonique ordinaire.</p></span>
+        </div>
+      </div>
+
+      <section class="tip-block" aria-labelledby="health811-h">
+        <h2 id="health811-h">Conseils de santé gratuits 24 heures sur 24, 7 jours sur 7 au Canada</h2>
+        <p>Composez le <strong>8-1-1</strong> (Santé811 en Ontario et le 811 dans la plupart des provinces et territoires du Canada) à tout moment pour parler à une infirmière autorisée et recevoir des conseils de santé gratuits et confidentiels. En cas d’urgence, composez toujours le <strong>911</strong>.</p>
+      </section>
+
+      <h2 id="quick-check">Petite vérification</h2>
+      <p>Touchez la réponse qui vous semble la bonne. Aucun pointage n’est conservé et aucune connexion n’est requise.</p>
+    <div class="lesson-quiz">
+      <div class="quiz-q" data-correct="b">
+        <h3>1. La télésanté vous permet de :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Renouveler des ordonnances en ligne seulement</button>
+          <button class="quiz-opt" type="button" data-answer="b">Voir ou parler à un professionnel de la santé par vidéo ou par téléphone sans vous déplacer à une clinique</button>
+          <button class="quiz-opt" type="button" data-answer="c">Communiquer seulement avec votre propre médecin de famille</button>
+          <button class="quiz-opt" type="button" data-answer="d">Prendre des rendez-vous en personne plus rapidement</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. La télésanté signifie recevoir des soins médicaux à distance, par téléphone ou par vidéo, et elle fonctionne autant avec votre propre médecin qu’avec des services sur demande."
+          data-wrong="La télésanté consiste à voir un professionnel de la santé ou à lui parler par vidéo ou par téléphone sans vous déplacer à une clinique. Elle couvre bien plus que les renouvellements, et bien plus de professionnels que votre seul médecin."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>2. Quand la ligne infirmière Santé811 est-elle ouverte?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Du lundi au vendredi, de 9 h à 17 h</button>
+          <button class="quiz-opt" type="button" data-answer="b">24 heures sur 24, 7 jours sur 7</button>
+          <button class="quiz-opt" type="button" data-answer="c">Les fins de semaine seulement</button>
+          <button class="quiz-opt" type="button" data-answer="d">Uniquement pendant la saison du rhume et de la grippe</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exact. Composez le 811 et une infirmière autorisée répond à votre appel 24 heures sur 24, 7 jours sur 7, 365 jours par année, gratuitement avec votre carte Santé de l’Ontario."
+          data-wrong="La ligne infirmière est ouverte 24 heures sur 24, 7 jours sur 7, 365 jours par année. C’est ce qui la rend si utile les soirs, les fins de semaine et les jours fériés."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>3. Avant un rendez-vous par vidéo avec votre médecin, vous devriez :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Appeler à l’avance pour confirmer que votre carte de crédit est au dossier</button>
+          <button class="quiz-opt" type="button" data-answer="b">Tester votre caméra et votre microphone, trouver un endroit calme et garder vos médicaments près de vous</button>
+          <button class="quiz-opt" type="button" data-answer="c">Télécharger une nouvelle application chaque fois pour plus de sécurité</button>
+          <button class="quiz-opt" type="button" data-answer="d">Demander à un voisin de s’asseoir avec vous</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Parfait. Un test rapide de la caméra et du microphone, un endroit calme et bien éclairé, ainsi que votre carte Santé et votre liste de médicaments à portée de main assurent le bon déroulement du rendez-vous."
+          data-wrong="La meilleure préparation consiste à tester votre caméra et votre microphone, choisir un endroit calme et bien éclairé, et garder votre carte Santé ainsi que votre liste de médicaments près de vous."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>4. Un texto provenant d’un numéro inconnu dit que votre médecin veut faire un appel de télésanté immédiatement. Que devriez-vous faire?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Rejoindre l’appel, les médecins utilisent parfois de nouveaux numéros</button>
+          <button class="quiz-opt" type="button" data-answer="b">Appeler le cabinet de votre médecin au numéro que vous connaissez pour vérifier avant de rejoindre l’appel</button>
+          <button class="quiz-opt" type="button" data-answer="c">Bloquer le numéro immédiatement</button>
+          <button class="quiz-opt" type="button" data-answer="d">Transférer le texto à votre famille pour qu’elle décide</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Oui. Vérifiez d’abord. Appelez le cabinet de votre médecin au numéro que vous connaissez déjà et rejoignez l’appel seulement lorsqu’il confirme que la demande est réelle."
+          data-wrong="Le geste sûr est d’appeler le cabinet de votre médecin au numéro que vous connaissez pour vérifier avant de rejoindre quoi que ce soit. Une vraie clinique sera heureuse que vous ayez vérifié."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>5. Qui le service Santé811 couvre-t-il?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Tout le Canada de manière égale</button>
+          <button class="quiz-opt" type="button" data-answer="b">Les résidents de l’Ontario seulement</button>
+          <button class="quiz-opt" type="button" data-answer="c">L’Ontario et le Québec</button>
+          <button class="quiz-opt" type="button" data-answer="d">L’Ontario, la Colombie-Britannique et l’Alberta</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. La ligne infirmière 811 de Santé811 est un service de l’Ontario, couvert par votre carte Santé de l’Ontario."
+          data-wrong="La ligne infirmière Santé811 dessert les résidents de l’Ontario seulement. Elle est couverte par votre carte Santé de l’Ontario."></div>
+      </div>
+    </div>
+
+      <h2 id="more-detail">Plus de détails et guides étape par étape</h2>
+      <p>Ouvrez n’importe quelle section ci-dessous pour lire l’explication complète, des exemples et d’autres conseils.</p>
+      <details class="dcc-detail">
+        <summary>Exemple fictif : l’histoire de Helen</summary>
+        <p>Helen, 78 ans, de Chatham, en Ontario. Après son arthroplastie de la hanche, se rendre au cabinet de son médecin de famille était épuisant et douloureux. Lorsque la clinique de son médecin a offert des rendez-vous par téléphone pendant la pandémie, Helen a fait une belle découverte : la plupart de ses suivis ne nécessitaient pas sa présence sur place.</p>
+    <p>Elle fait maintenant son suivi trimestriel de la tension artérielle par téléphone, réserve ses analyses de laboratoire en ligne et renouvelle ses ordonnances dans l’application Shoppers Drug Mart. Elle ne se déplace plus que pour les examens ou les problèmes qui demandent vraiment un examen physique.</p>
+    <p>Cette leçon couvre tout ce que Helen utilise, et plus encore.</p>
+
+    <div class="coach-block">
+      <div class="coach-body">
+        <span class="coach-label">Un mot de votre accompagnateur</span>
+        <p>Consulter un médecin à travers un écran peut donner l’impression que ce ne sont pas de vrais soins médicaux. Beaucoup de gens ressentent cela au début, puis découvrent que l’absence de salle d’attente, de conduite en hiver et de frais de stationnement rend certains rendez-vous franchement meilleurs. Vos questions de santé méritent des réponses, peu importe la façon dont vous les posez.</p>
+      </div>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Qu’est-ce que la télésanté?</summary>
+        <p>La <strong>télésanté</strong> signifie simplement recevoir des soins médicaux à distance, par téléphone ou par vidéo, au lieu de vous rendre à une clinique en personne. Elle ne remplace pas toutes les visites médicales, mais c’est une option très pratique pour de nombreux besoins de santé courants. Il existe trois grands types de consultations :</p>
+
+    <ul>
+      <li><strong>Consultation par téléphone.</strong> Vous et votre médecin parlez au téléphone. Aucune caméra n’est nécessaire. Cela fonctionne avec n’importe quel téléphone, y compris une ligne fixe.</li>
+      <li><strong>Consultation par vidéo.</strong> Vous et votre médecin pouvez vous voir, comme lors d’un appel vidéo avec votre famille. Il faut un téléphone intelligent, une tablette ou un ordinateur muni d’une caméra.</li>
+      <li><strong>Messagerie sécurisée.</strong> Envoyez des questions non urgentes à votre équipe de soins par un portail patient. Elle vous répond par écrit, habituellement dans un délai d’un à deux jours ouvrables.</li>
+    </ul>
+
+    <p><strong>Est-ce couvert par l’Assurance-santé de l’Ontario (OHIP)?</strong> La plupart des consultations de télésanté avec votre propre médecin de famille inscrit en Ontario sont couvertes sans frais par l’Assurance-santé de l’Ontario (OHIP), tout comme un rendez-vous en personne. Les services de soins virtuels d’urgence mineure (comme Maple ou Dialogue) peuvent facturer des frais, à moins que vous ayez des avantages sociaux d’employeur ou une assurance qui les couvre.</p>
+
+    <h3>Quand la télésanté fonctionne bien</h3>
+
+    <ul>
+      <li>Les rendez-vous de suivi après une intervention ou un traitement</li>
+      <li>La révision des médicaments et les renouvellements d’ordonnances</li>
+      <li>Les rencontres de suivi en santé mentale avec un thérapeute ou un psychiatre</li>
+      <li>La discussion de résultats de laboratoire ou de rapports d’examens</li>
+      <li>Les questions non urgentes, comme une éruption cutanée en voie de guérison, un léger rhume ou des troubles du sommeil</li>
+    </ul>
+
+    <h3>Quand une visite en personne est préférable</h3>
+
+    <ul>
+      <li>De nouveaux symptômes qui exigent un examen physique</li>
+      <li>Les situations urgentes ou les urgences médicales. Composez toujours le 911 en cas d’urgence.</li>
+      <li>Les interventions, les injections ou les examens physiques</li>
+      <li>Les examens de l’ouïe ou de la vue qui nécessitent de l’équipement</li>
+    </ul>
+
+    <div class="tip-block">
+      <span class="block-label">Protection de la vie privée</span>
+      <p>Les médecins qui offrent la télésanté en Ontario doivent utiliser des plateformes conformes à la <strong>LPRPS</strong>, la Loi sur la protection des renseignements personnels sur la santé (PHIPA en anglais). C’est la loi ontarienne qui protège vos renseignements personnels sur la santé. Si vous n’êtes pas certain que la plateforme de télésanté de votre médecin respecte cette loi, il est tout à fait raisonnable de le lui demander directement.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Consulter votre dossier médical en ligne</summary>
+        <p>De nombreux hôpitaux de l’Ontario offrent maintenant un <strong>portail patient</strong>, un site Web sécurisé où vous pouvez consulter vos propres renseignements de santé sans avoir à téléphoner à l’hôpital. Le portail le plus utilisé en Ontario s’appelle <strong>MyChart</strong>. Il est utilisé par des hôpitaux comme le London Health Sciences Centre, Unity Health Toronto, Humber River Hospital et bien d’autres. Une fois inscrit, vous pouvez vous connecter depuis n’importe quel appareil et consulter :</p>
+
+    <ul>
+      <li><strong>Vos résultats de laboratoire</strong>, comme les prises de sang et les analyses d’urine, souvent accessibles avant que votre médecin vous appelle</li>
+      <li><strong>Vos rapports d’imagerie</strong>, y compris les résultats de radiographies, d’échographies et de tomodensitométries</li>
+      <li><strong>Votre liste de médicaments</strong>, indiquant ce qui a été prescrit et par qui</li>
+      <li><strong>Votre dossier de vaccination</strong> conservé par cet hôpital</li>
+      <li><strong>Vos rendez-vous à venir</strong> avec des spécialistes ou votre équipe de soins</li>
+    </ul>
+
+    <div class="walkthrough">
+      <h3>S’inscrire à MyChart</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Visitez le site Web de votre hôpital et cherchez un lien <strong>MyChart</strong> ou <strong>Portail patient</strong> (« Patient Portal »), généralement situé dans la section « Patients et visiteurs » (« Patients &amp; Visitors »).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Vous pouvez aussi le demander en personne au comptoir des admissions de l’hôpital. Le personnel vous remettra un code d’activation pour créer votre compte.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Vous aurez besoin d’une adresse courriel valide et de votre numéro de carte Santé de l’Ontario pour terminer l’inscription.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Une fois inscrit, ajoutez la page de connexion aux favoris de votre appareil pour la retrouver facilement la prochaine fois.</p></span>
+      </div>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Remarque importante sur les résultats de laboratoire</span>
+      <p>Les résultats de laboratoire dans MyChart apparaissent souvent avant que votre médecin ait eu le temps de les examiner. Voir la mention « hors norme » (« out of range ») ou « élevé » (« high ») sur un résultat peut être inquiétant, mais ces repères sont imprimés pour tous les âges et toutes les situations, pas seulement pour vous. Votre médecin connaît vos valeurs habituelles et vos antécédents médicaux. Si un résultat semble anormal, attendez l’appel de votre médecin ou envoyez un message dans le portail avant de vous inquiéter.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Prendre rendez-vous en ligne</summary>
+        <p>Vous n’avez plus besoin de téléphoner et d’attendre en ligne pour prendre de nombreux rendez-vous médicaux.</p>
+
+    <ul>
+      <li><strong>Rendez-vous avec votre médecin de famille.</strong> Beaucoup de cliniques de l’Ontario offrent maintenant la prise de rendez-vous en ligne sur des plateformes comme OceanMD, Jane App ou leur propre site Web. Cherchez un bouton « Prendre rendez-vous en ligne » (« Book Online ») ou « Demander un rendez-vous » (« Request an Appointment ») sur le site de votre médecin. Si vous ne savez pas si votre clinique l’offre, téléphonez pour le demander.</li>
+      <li><strong>LifeLabs.</strong> Le plus grand réseau de laboratoires au Canada. Prenez rendez-vous à <strong>lifelabs.com/book-appointment</strong> : choisissez le centre le plus proche, le service, la date et l’heure.</li>
+      <li><strong>Dynacare.</strong> Visitez <strong>dynacare.ca</strong> et sélectionnez « Prendre rendez-vous » (« Book Now »). De nombreux centres en Ontario acceptent aussi les visites sans rendez-vous.</li>
+      <li><strong>Vaccination.</strong> Pour le vaccin contre la grippe, les doses de rappel contre la COVID-19 et d’autres vaccins financés par le secteur public, visitez <strong>ontario.ca/bookvaccine</strong> et choisissez la pharmacie, le bureau de santé publique ou la clinique communautaire la plus proche.</li>
+    </ul>
+
+    <div class="tip-block">
+      <span class="block-label">Rendez-vous avec un spécialiste</span>
+      <p>Les rendez-vous avec un spécialiste (comme un cardiologue ou un chirurgien orthopédiste) sont habituellement organisés par votre médecin de famille, et non pris directement par vous. Une fois la demande de consultation envoyée par votre médecin, le cabinet du spécialiste vous téléphonera ou vous écrira pour vous donner les détails de votre rendez-vous. Vous n’avez pas à le réserver vous-même.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Consultations médicales par vidéo</summary>
+        <p>Si votre propre médecin de famille offre des rendez-vous par vidéo, son équipe vous expliquera comment vous connecter. Il peut s’agir d’un simple lien envoyé par courriel ou par texto. Vous pouvez aussi consulter des médecins par vidéo sur demande grâce à des services offerts 24 heures sur 24 :</p>
+
+    <ul>
+      <li><strong>Maple (getmaple.ca).</strong> Offert 24 heures sur 24, sept jours sur sept. Consultez un médecin en quelques minutes pour un problème non urgent. Des frais s’appliquent, sauf si votre régime d’avantages sociaux ou votre assurance couvre le service. Application offerte sur iPhone et Android.</li>
+      <li><strong>Soins virtuels TELUS Santé.</strong> Semblable à Maple. Certains régimes d’avantages sociaux d’employeurs incluent Soins virtuels TELUS Santé sans frais supplémentaires. Vérifiez auprès de votre assureur ou de l’administrateur de vos avantages sociaux.</li>
+    </ul>
+
+    <div class="walkthrough">
+      <h3>Se préparer à un rendez-vous par vidéo</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p><strong>Testez votre caméra et votre microphone à l’avance.</strong> Sur un iPhone ou un iPad : ouvrez Réglages, puis Confidentialité et sécurité, puis Appareil photo et Micro. Assurez-vous que l’application que vous utilisez a la permission d’y accéder.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p><strong>Choisissez un endroit privé et bien éclairé.</strong> Asseyez-vous près d’une fenêtre ou d’une lampe pour que le médecin voie clairement votre visage. Une pièce calme réduit les distractions pour vous deux.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p><strong>Gardez votre carte Santé, votre liste de médicaments et vos notes sur vos symptômes à portée de main.</strong> Écrivez ce dont vous voulez parler afin de ne rien oublier sur le moment.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p><strong>Fermez les autres applications</strong> sur votre appareil avant l’appel. Cela favorise une image vidéo fluide et évite les interruptions causées par les notifications.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p><strong>Pendant l’appel, parlez clairement et montrez les symptômes visibles</strong> (comme une rougeur ou une enflure) en approchant votre appareil de la zone touchée. Le médecin vous guidera.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Ordonnances après une consultation par vidéo</span>
+      <p>Maple et Soins virtuels TELUS Santé peuvent tous deux envoyer les ordonnances par voie électronique, directement à la pharmacie ontarienne de votre choix, y compris aux pharmacies par correspondance qui livrent à votre porte. Vous n’avez pas besoin d’une ordonnance papier.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Santé811 : la ligne infirmière gratuite 24 heures sur 24, 7 jours sur 7</summary>
+        <div class="helper-note">
+      <span class="block-label">Enregistrez ce numéro</span>
+      <p>Santé811 : composez le <strong>811</strong>, ou appelez le <strong>1-866-797-0000</strong>. Pour le service ATS, composez le 711. Gratuit. Accessible 24 heures sur 24, 7 jours sur 7, 365 jours par année. Couvert par votre carte Santé de l’Ontario, sans frais pour vous.</p>
+    </div>
+
+    <p>Ce service s’appelait auparavant Télésanté Ontario. Lorsque vous appelez, vous parlez à une <strong>infirmière autorisée</strong> qui peut discuter de vos symptômes, répondre à vos questions de santé et vous aider à décider si vous devez aller à l’urgence, visiter une clinique sans rendez-vous ou simplement vous reposer et surveiller vos symptômes à la maison. Appelez lorsque :</p>
+
+    <ul>
+      <li>Vous avez une question de santé et ne parvenez pas à joindre votre médecin de famille</li>
+      <li>Vous n’êtes pas certain que vos symptômes demandent des soins d’urgence</li>
+      <li>C’est le soir, la fin de semaine ou un jour férié et votre clinique est fermée</li>
+      <li>Vous voulez l’avis d’une infirmière avant de décider quoi faire ensuite</li>
+      <li>Vous voulez en savoir plus sur un médicament ou un effet secondaire possible</li>
+    </ul>
+
+    <div class="tip-block">
+      <span class="block-label">Soutien linguistique</span>
+      <p>Santé811 est offert dans plusieurs langues grâce à un service d’interprétation. Indiquez simplement votre langue préférée au téléphoniste lorsque vous appelez, et il organisera l’interprétation.</p>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Santé811 en ligne</span>
+      <p>Si vous préférez utiliser un site Web, <strong>health811.ontario.ca</strong> vous permet de clavarder en ligne avec une infirmière et de trouver des services de santé près de chez vous.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Ordonnances électroniques et demandes de renouvellement</summary>
+        <p>Lorsque votre médecin rédige une ordonnance électronique, il l’envoie par voie numérique directement à la pharmacie de votre choix. Il n’y a aucun papier à récupérer, à transporter ou à risquer de perdre. Vous recevez habituellement un texto ou un courriel confirmant que votre ordonnance est prête.</p>
+
+    <ul>
+      <li><strong>Shoppers Drug Mart / Pharmacie Loblaws.</strong> Téléchargez l’application <strong>PC Santé</strong> (PC Health), ou appelez le 1-800-SHOPPERS pour renouveler. Plusieurs succursales offrent le renouvellement automatique : le pharmacien communique avec vous lorsqu’il est temps de renouveler votre ordonnance.</li>
+      <li><strong>Rexall.</strong> Téléchargez l’application <strong>Rexall</strong> (iPhone ou Android) et touchez « Renouveler une ordonnance » (« Refill Prescription »). Entrez le numéro d’ordonnance (Rx) imprimé sur l’étiquette de votre médicament, ou appelez directement votre pharmacie Rexall locale.</li>
+      <li><strong>Renouvellements automatiques.</strong> Demandez à votre pharmacien de mettre en place des renouvellements automatiques pour vos médicaments réguliers. Il les préparera selon le calendrier prévu et vous téléphonera ou vous enverra un texto lorsqu’ils seront prêts à être ramassés.</li>
+    </ul>
+
+    <p>Si vous prenez plusieurs médicaments à différents moments de la journée, renseignez-vous auprès de votre pharmacien au sujet d’une <strong>plaquette alvéolée</strong>, parfois appelée dosette. Vos médicaments sont classés dans des compartiments individuels par jour et par heure, ce qui rend beaucoup plus facile le suivi de ce que vous avez pris. Il existe aussi des distributeurs automatiques de pilules (comme MedMinder) qui peuvent envoyer des rappels sur votre téléphone.</p>
+
+    <p><strong>Programme de médicaments de l’Ontario (PMO).</strong> Si vous avez 65 ans ou plus et une carte Santé de l’Ontario valide, vous êtes admissible au Programme de médicaments de l’Ontario. Il couvre de nombreux médicaments sur ordonnance inscrits sur sa liste. La plupart des personnes âgées paient les premiers 100 $ de leurs frais d’ordonnance chaque année (du 1er août au 31 juillet), puis jusqu’à 6,11 $ par ordonnance. Les aînés à faible revenu peuvent payer moins. Pour toute question sur la couverture du PMO, appelez la ligne du Programme de médicaments de l’Ontario au <strong>1-888-405-0405</strong>.</p>
+
+    <div class="tip-block">
+      <span class="block-label">Apportez vos médicaments à chaque rendez-vous</span>
+      <p>Que votre rendez-vous ait lieu en personne ou par vidéo, gardez une liste écrite à jour de tous vos médicaments actuels, y compris les doses et le médecin qui a prescrit chacun d’eux. Cela aide à éviter les ordonnances en double par accident et tient tous vos professionnels de la santé informés.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Mon dossier de santé</summary>
+        <p><strong>Mon dossier de santé</strong> (My Health Record) est un site Web gratuit et sécurisé du gouvernement de l’Ontario qui affiche une partie de vos propres renseignements de santé. Vous vous y connectez avec un <strong>Compte Mon Ontario pour la santé</strong>. Voici ce qu’il faut savoir :</p>
+
+    <ul>
+      <li><strong>Consultez vos résultats de laboratoire</strong> provenant du dossier de santé provincial</li>
+      <li><strong>Consultez vos médicaments financés par le secteur public</strong> et vos services de pharmacie</li>
+      <li><strong>Utilisez-le sur un téléphone, une tablette ou un ordinateur</strong>, sans application à télécharger</li>
+      <li><strong>Ne payez rien.</strong> Son utilisation est tout à fait gratuite</li>
+    </ul>
+
+    <div class="walkthrough">
+      <h3>Se préparer à utiliser Mon dossier de santé</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ayez votre <strong>carte Santé de l’Ontario avec photo</strong> à portée de main. Elle ne doit pas être expirée.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Ayez près de vous un <strong>téléphone intelligent muni d’une caméra qui fonctionne</strong>. Il sert à confirmer votre identité.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Commencez à partir de <strong>ontariohealth.ca</strong> en tapant vous-même l’adresse. Cherchez « Mon dossier de santé » (« My Health Record ») sur ce site. Si vous voulez de l’aide, demandez au cabinet de votre médecin. Ne partez jamais d’un lien reçu dans un courriel ou un texto.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Si un résultat manque</span>
+      <p>Mon dossier de santé peut ne pas tout afficher. Si vous ne voyez pas un résultat que vous attendiez, demandez au cabinet de votre médecin.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Pharmacie virtuelle TELUS Santé</summary>
+        <p>TELUS Santé offre un <strong>service de pharmacie par correspondance</strong> qui livre les médicaments directement à votre porte partout en Ontario. Cela peut être particulièrement pratique si vous avez des difficultés de mobilité, si vous vivez en région rurale ou si vous préférez simplement la facilité de la livraison à domicile. Le service comprend :</p>
+
+    <ul>
+      <li>La livraison de vos ordonnances à domicile, sans frais de livraison</li>
+      <li>Des conseils sur les médicaments par téléphone avec un pharmacien autorisé</li>
+      <li>Des renouvellements automatiques avec avis préalable avant chaque préparation</li>
+      <li>Une gestion simple de plusieurs médicaments au même endroit</li>
+    </ul>
+
+    <p>Pour vous inscrire, visitez <strong>telus.com/virtual-care</strong> et créez un compte à l’aide de votre carte Santé et de vos ordonnances actuelles. Votre pharmacie actuelle peut transférer vos ordonnances par voie électronique. La plupart des régimes d’assurance privés de l’Ontario acceptent TELUS Santé, et le Programme de médicaments de l’Ontario y est aussi accepté.</p>
+
+    <div class="helper-note">
+      <span class="block-label">Un mot sur votre confort</span>
+      <p>Si vous appréciez votre relation avec votre pharmacien de quartier, ce visage familier qui connaît votre nom et vos médicaments, rien ne vous oblige à passer à un service par correspondance. La pharmacie virtuelle est une option, pas une obligation. Certaines personnes y trouvent un soulagement; d’autres préfèrent le contact en personne. Les deux choix sont parfaitement valables.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Confidentialité et sécurité des portails de santé</summary>
+        <p>Vos renseignements sur la santé font partie des renseignements personnels les plus délicats que vous possédez. La <strong>LPRPS</strong>, la Loi sur la protection des renseignements personnels sur la santé de l’Ontario (PHIPA en anglais), vous accorde des droits précis à leur sujet. Vous avez le droit de :</p>
+
+    <ul>
+      <li>Consulter vos propres dossiers de santé détenus par tout fournisseur en Ontario</li>
+      <li>Demander la correction de toute erreur dans vos dossiers</li>
+      <li>Savoir qui a consulté vos renseignements de santé</li>
+      <li>Retirer votre consentement au partage non essentiel de vos renseignements</li>
+    </ul>
+
+    <div class="walkthrough">
+      <h3>Étapes pratiques pour votre sécurité</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p><strong>Utilisez un mot de passe solide et unique</strong> pour chaque portail de santé. Ne réutilisez jamais le même mot de passe que celui de votre courriel ou de votre application bancaire.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p><strong>Activez l’authentification à deux facteurs</strong> partout où elle est offerte. Cela signifie habituellement qu’un code est envoyé sur votre téléphone chaque fois que vous vous connectez, ajoutant une couche de protection même si quelqu’un découvre votre mot de passe.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p><strong>Utilisez la messagerie sécurisée du portail</strong> pour vos questions de santé, et non le courriel ordinaire. Les messages d’un portail patient sont chiffrés et privés. Le courriel ordinaire (Gmail, Yahoo, Hotmail) n’est pas un moyen sûr de transmettre des renseignements médicaux.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p><strong>Restez vigilant face aux courriels suspects.</strong> Les hôpitaux de l’Ontario et les systèmes de santé provinciaux ne vous demanderont jamais votre numéro de carte Santé ni vos renseignements personnels dans un courriel non sollicité. Si vous recevez un tel message, n’y répondez pas et ne cliquez sur aucun lien.</p></span>
+      </div>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Si vous croyez que la confidentialité de vos renseignements de santé a été compromise</span>
+      <p>Communiquez avec le <strong>Commissaire à l’information et à la protection de la vie privée de l’Ontario (CIPVP)</strong> : site Web <strong>ipc.on.ca</strong>, téléphone <strong>1-800-387-0073</strong>. Le CIPVP est un organisme indépendant qui veille au respect des droits à la vie privée en Ontario. Déposer une plainte est gratuit et vous n’avez pas besoin d’avocat.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Essayez-le vous-même</summary>
+        <p>La meilleure façon de vous sentir à l’aise avec ces outils est de les essayer. Voici quatre exercices simples pour commencer :</p>
+
+    <ul>
+      <li><strong>Vérifiez que vous êtes prêt pour Mon dossier de santé.</strong> Regardez la date d’expiration sur votre carte Santé de l’Ontario avec photo et assurez-vous que la caméra de votre téléphone intelligent fonctionne. Vous avez besoin des deux pour créer votre compte.</li>
+      <li><strong>Trouvez la page de prise de rendez-vous en ligne de votre médecin.</strong> Cherchez le nom de la clinique de votre médecin de famille en ligne et vérifiez si son site Web propose une option « Prendre rendez-vous en ligne » (« Book Online ») ou « Demander un rendez-vous » (« Request an Appointment »). Même si vous ne réservez rien, vous saurez qu’elle existe pour la prochaine fois.</li>
+      <li><strong>Téléchargez l’application de votre pharmacie.</strong> Si vous allez chez Shoppers Drug Mart, cherchez « PC Santé » (ou « PC Health ») dans l’App Store ou Google Play. Si vous allez chez Rexall, cherchez « Rexall ». Créez un compte et repérez l’option « Renouveler une ordonnance » (« Refill Prescription »), simplement pour savoir où elle se trouve.</li>
+      <li><strong>Enregistrez le numéro de Santé811 dès maintenant.</strong> Ouvrez l’application Contacts sur votre téléphone et ajoutez un nouveau contact nommé « Infirmière Santé811 » avec le numéro 811. L’avoir enregistré vous évitera de devoir le chercher lorsque vous ne vous sentez pas bien.</li>
+    </ul>
+      </details>
+
+      <h2 id="lesson-progress">Votre progression</h2>
+      <p>Cochez ce que vous avez pratiqué. Enregistré dans ce navigateur seulement.</p>
+      <section class="small-wins" aria-label="Votre progression">
+        <p class="sw-label"><span>Étapes pratiquées</span> <span data-sw-count="module-15">0 sur 9</span></p>
+        <div class="sw-track"><div class="sw-fill" data-sw-fill="module-15"></div></div>
+      </section>
+      <ul class="checklist" data-checklist="module-15">
+        <li class="check-item"><input type="checkbox" id="module-15-1"><label for="module-15-1">Je sais quels problèmes de santé conviennent à la télésanté et lesquels demandent une visite en personne</label></li>
+      <li class="check-item"><input type="checkbox" id="module-15-2"><label for="module-15-2">Je sais comment m’inscrire au portail patient de mon hôpital (MyChart) ou y accéder</label></li>
+      <li class="check-item"><input type="checkbox" id="module-15-3"><label for="module-15-3">Je peux prendre un rendez-vous en ligne chez LifeLabs ou Dynacare</label></li>
+      <li class="check-item"><input type="checkbox" id="module-15-4"><label for="module-15-4">Je sais comment fonctionnent les consultations médicales par vidéo et comment m’y préparer</label></li>
+      <li class="check-item"><input type="checkbox" id="module-15-5"><label for="module-15-5">J’ai enregistré le numéro de Santé811 (811) dans mes contacts</label></li>
+      <li class="check-item"><input type="checkbox" id="module-15-6"><label for="module-15-6">Je sais comment demander un renouvellement d’ordonnance dans l’application d’une pharmacie</label></li>
+      <li class="check-item"><input type="checkbox" id="module-15-7"><label for="module-15-7">Je sais ce dont j’ai besoin pour configurer Mon dossier de santé</label></li>
+      <li class="check-item"><input type="checkbox" id="module-15-8"><label for="module-15-8">Je comprends comment le Programme de médicaments de l’Ontario m’aide à couvrir mes ordonnances</label></li>
+      <li class="check-item"><input type="checkbox" id="module-15-9"><label for="module-15-9">Je sais comment protéger ma vie privée lorsque j’utilise des applications et des portails de santé</label></li>
+      </ul>
+
+      <section class="send-lesson" aria-labelledby="send-h">
+        <h2 id="send-h">Partager cette leçon</h2>
+        <p>Envoyez ce lien à un proche. Aucun compte requis.</p>
+        <div class="send-row">
+          <button class="btn btn-secondary" type="button" data-copy-link>Copier le lien de cette leçon</button>
+          <span class="send-done" data-copy-done hidden>Copié. Collez-le dans un texto ou un courriel.</span>
+        </div>
+        <input class="visually-hidden" type="text" data-copy-field hidden readonly aria-label="Lien vers cette leçon">
+      </section>
+
+      <div class="dcc-next-bar">
+        <a class="btn btn-secondary" href="../fr/index.html">← Retour à l’accueil</a>
+        <a class="btn btn-primary" href="module-12-fr.html">Suivant : Demandez de l’aide technique →</a>
+      </div>
+    </div>
+
+    <nav class="related-modules" aria-label="Poursuivre votre apprentissage">
+      <h2>Et maintenant, où aller?</h2>
+      <div class="related-grid">
+        <a class="related-card" href="module-8-fr.html">
+          <span class="related-num">Au quotidien</span>
+          <span class="related-name">Faites un appel vidéo</span>
+          <span class="related-desc">Exercez-vous à l’avance avec le microphone, la caméra et le volume.</span>
+        </a>
+        <a class="related-card" href="module-3-fr.html">
+          <span class="related-num">Protégez votre argent</span>
+          <span class="related-name">Gérez vos mots de passe</span>
+          <span class="related-desc">Gardez vos identifiants de portails médicaux en sécurité et faciles à récupérer.</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</main>
+
+<!-- SHARED SHELL: footer (identical on every page). -->
+<footer class="site-footer">
+  <div class="container">
+    <p>Le Centre de confiance numérique est une initiative communautaire gratuite de Two Birds Innovation, au Canada. Conseils de sécurité en langage clair, et non des conseils juridiques.</p>
+    <ul class="footer-links">
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../final-quiz.html">Évaluation finale (en anglais seulement)</a></li>
+      <li><a href="../for-families.html">Pour les familles (en anglais seulement)</a></li>
+      <li><a href="../fr/about.html">À propos de nous</a></li>
+      <li><a href="../faq.html">FAQ (en anglais seulement)</a></li>
+      <li><a href="../fr/glossaire.html">Glossaire</a></li>
+      <li><a href="../fr/privacy.html">Confidentialité</a></li>
+      <li><a href="../fr/terms.html">Conditions d’utilisation</a></li>
+      <li><a href="../disclaimer.html">Avis de non-responsabilité (en anglais seulement)</a></li>
+      <li><a href="../support-directory.html">Obtenir de l’aide (en anglais seulement)</a></li>
+      <li><a class="lang-link" href="module-15.html" lang="en-CA" hreflang="en-CA">English</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="../js/dcc.js"></script>
+<script src="../js/readaloud-discoverable.js"></script>
+<script src="../js/module.js"></script>
+<!-- Beta cohort (S-DCC-BETA-CONFIDENCE-001 / S-DCC-BETA-FEEDBACK-SURFACE-001, 2026-07-27).
+     beta.js supplies the DCCBeta identity API; confidence-quiz.js renders for the beta
+     cohort only; feedback-inflow.js must precede feedback-widget.js so the no-floating-
+     button flag is set before the widget boots (PRODUCT.md anti-reference). -->
+<script src="../js/beta.js"></script>
+<script src="../js/beta-collapsible-banner.js"></script>
+<script src="../js/confidence-quiz.js"></script>
+<script src="../js/feedback-inflow.js"></script>
+<script src="../feedback-widget.js"></script>
+</body>
+</html>

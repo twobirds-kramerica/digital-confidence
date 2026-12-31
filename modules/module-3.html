@@ -13,102 +13,157 @@
       if (s) document.documentElement.classList.add("text-size-" + s);
     })();
   </script>
-  <title>Passwords and Biometrics - Digital Confidence Centre</title>
+  <title>Manage your passwords - Digital Confidence Centre</title>
   <link rel="canonical" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-3.html">
-  <meta name="description" content="Create strong passwords, set up Face ID or fingerprint unlock, and use two-factor authentication. Free, plain-language lesson for Canadian seniors. No account needed.">
+  <link rel="alternate" hreflang="en-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-3.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-3-fr.html">
+  <link rel="alternate" hreflang="x-default" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-3.html">
+  <meta name="description" content="Create stronger passphrases you can remember, turn on two-step verification and recover locked accounts safely. Free Canadian guide.">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="../manifest.json">
   <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="../css/tokens.css">
-  <link rel="stylesheet" href="../css/core.css">
   <link rel="stylesheet" href="../css/print.css" media="print">
+<link rel="stylesheet" href="../css/dcc-shared.css">
 </head>
 <body>
 
 <a class="skip-link" href="#main">Skip to main content</a>
 
 <!-- SHARED SHELL: header (generated from module-v2.html.tpl; identical on every page). -->
-<header class="site-header">
-  <div class="container">
-    <a class="brand" href="../index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Digital Confidence Centre</a>
-    <span class="secure-badge"><span aria-hidden="true">🔒</span> Secure connection<span class="ca-badge" aria-label="Canadian"><svg class="ca-leaf" viewBox="490 350 3820 4130" aria-hidden="true" focusable="false"><path fill="currentColor" d="m2490 4430-45-863a95 95 0 0 1 111-98l859 151-116-320a65 65 0 0 1 20-73l941-762-212-99a65 65 0 0 1-34-79l186-572-542 115a65 65 0 0 1-73-38l-105-247-423 454a65 65 0 0 1-111-57l204-1052-327 189a65 65 0 0 1-91-27l-332-652-332 652a65 65 0 0 1-91 27l-327-189 204 1052a65 65 0 0 1-111 57l-423-454-105 247a65 65 0 0 1-73 38l-542-115 186 572a65 65 0 0 1-34 79l-212 99 941 762a65 65 0 0 1 20 73l-116 320 859-151a95 95 0 0 1 111 98l-45 863z"/></svg><span class="ca-badge-label" aria-hidden="true">Canadian</span></span></span>
-    <a class="lang-link" href="../fr/index.html" lang="fr-CA" hreflang="fr-CA">Français</a>
-    <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">
-      <span aria-hidden="true">⚙</span> Display settings
-    </button>
-    <div class="header-tools" id="display-settings" hidden>
-      <div class="text-size-group" role="group" aria-label="Text size">
-        <span class="group-label" aria-hidden="true">Text size</span>
-        <button class="ts-btn" type="button" data-text-size="s" aria-pressed="false" aria-label="Smaller text">A−</button>
-        <button class="ts-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Standard text">A</button>
-        <button class="ts-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Larger text">A+</button>
-      </div>
-      <div class="read-group" role="group" aria-label="Read this page aloud">
-        <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">🔊 Listen to this page</button>
-        <div class="rate-group" role="group" aria-label="Reading speed">
-          <button class="ts-btn rate-btn" type="button" data-read-rate="slow" aria-pressed="false">Slower</button>
-          <button class="ts-btn rate-btn" type="button" data-read-rate="normal" aria-pressed="true">Normal</button>
-          <button class="ts-btn rate-btn" type="button" data-read-rate="fast" aria-pressed="false">Faster</button>
-        </div>
-      </div>
-      <button class="theme-btn" type="button" data-theme-toggle aria-pressed="false">🌙 Dark mode</button>
-      <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">👓 Dyslexia-friendly font</button>
-    </div>
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand " href="../index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Digital Confidence Centre</span></a>
+  <nav class="dcc-nav" aria-label="Main">
+   <a href="../index.html">Home</a><a href="../index.html#lessons">Lessons</a><a href="../support-directory.html">Get help</a>
+   <a class="lang-link" href="module-3-fr.html" lang="fr-CA">Français</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Listen</button>
+  <div class="text-size-group" role="group" aria-label="Text size">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Standard text">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Larger text">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Largest text">A++</button>
   </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Dark mode</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Display</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Reading font</button>
+   <div class="rate-group" role="group" aria-label="Reading speed">
+    <button class="ts-btn" type="button" data-read-rate="slow">Slower</button><button class="ts-btn" type="button" data-read-rate="normal">Normal</button><button class="ts-btn" type="button" data-read-rate="fast">Faster</button>
+   </div>
+  </div>
+ </div>
 </header>
 
-<nav class="primary-nav" aria-label="Lesson sections">
-  <div class="container">
-    <a href="../index.html">All lessons</a>
-    <a href="../index.html#everyday-confidence">Everyday confidence</a>
-    <a href="../index.html#protect-money" aria-current="page">Protect your money</a>
-    <a href="../for-families.html">For families</a>
-    <a href="../support-directory.html">Get help</a>
-    <a href="../final-quiz.html">Final assessment</a>
-  </div>
-</nav>
+
 
 <nav class="breadcrumbs" aria-label="Breadcrumb">
   <div class="container">
     <ol>
-      <li><a href="../index.html">All lessons</a></li>
+      <li><a href="../index.html">Home</a></li>
       <li><a href="../index.html#protect-money">Protect your money</a></li>
-      <li><span aria-current="page">Passwords and Biometrics</span></li>
+      <li><span aria-current="page">Manage your passwords</span></li>
     </ol>
   </div>
 </nav>
 
-<main id="main">
+<main id="main" tabindex="-1">
   <div class="container">
+    <header class="dcc-lesson-hero">
+      <div class="dcc-lesson-meta">
+        <a class="lesson-back" href="../index.html">← Back to Home</a>
+        <span class="ttc">About 25 min</span>
+      </div>
+      <h1>Manage your passwords</h1>
+      <p class="lead">Build strong, memorable passphrases, turn on Face ID or fingerprint sign-in and know how to reset a forgotten password.</p>
+      <div class="dcc-limit-note">
+        <p><strong>Start with two accounts:</strong> You do not need to change every password today. Start with your primary email and your bank account.</p>
+      </div>
+    </header>
 
-    <a class="lesson-back" href="../index.html">← Back to all lessons</a>
+    <div class="dcc-lesson-paper">
+      <h2 id="start-steps">Build a memorable passphrase</h2>
+      <div class="walkthrough">
+        <h3>Four steps to safer, simpler logins</h3>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <span class="step-text"><p><strong>Pick three unrelated words plus a number:</strong> A passphrase like <code>Maple-Kettle-River-48!</code> is easy to type and hard to guess.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <span class="step-text"><p><strong>Give email and banking unique passwords:</strong> Never reuse your email or bank password on shopping or news websites.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <span class="step-text"><p><strong>Use Face ID, Touch ID or a password notebook at home:</strong> Keep written passwords in a private drawer at home, never taped to your screen.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">4</span>
+          <span class="step-text"><p><strong>Turn on two-factor authentication (2FA):</strong> Adding a one-time code adds a second lock even if a password leaks.</p></span>
+        </div>
+      </div>
 
-    <p class="lesson-category"><span aria-hidden="true">🔑</span> Passwords and security</p>
-    <h1>Passwords and Biometrics</h1>
-    <p class="lesson-time"><span aria-hidden="true">⏱</span> About 25 minutes, at your own pace</p>
+      
 
-    <!-- Brenda: the first thing a nervous reader sees removes a fear. -->
-    <p class="reassurance"><span aria-hidden="true">✅</span> You are in a safe place. Nothing on this page can harm your device.</p>
+      <h2 id="quick-check">Quick check</h2>
+      <p>Tap the answer you think is correct. There is no score kept and nothing to sign in to.</p>
+    <div class="lesson-quiz">
+      <div class="quiz-q" data-correct="b">
+        <h3>1. Which is the strongest password?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">MyName1954!</button>
+          <button class="quiz-opt" type="button" data-answer="b">Purple-Teacup-Bridge-44</button>
+          <button class="quiz-opt" type="button" data-answer="c">password123</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Well done. A passphrase with random words is much harder to guess than a name with a year or a common word."
+          data-wrong="The strongest option is Purple-Teacup-Bridge-44. A passphrase of random words is hard for computers to crack but easy for you to remember."></div>
+      </div>
+      <div class="quiz-q" data-correct="a">
+        <h3>2. What does a password manager do?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Securely stores all your passwords so you only need to remember one</button>
+          <button class="quiz-opt" type="button" data-answer="b">Sends your passwords to Apple for safekeeping</button>
+          <button class="quiz-opt" type="button" data-answer="c">Makes all your accounts use the same password</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactly. A password manager is your secure digital vault. You remember one password, it remembers the rest."
+          data-wrong="A password manager securely stores all your passwords on your device so you only need to remember one master password (or use Face ID)."></div>
+      </div>
+      <div class="quiz-q" data-correct="c">
+        <h3>3. You receive a text message with a verification code that you did not request. What should you do?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Ignore it, codes expire and it is nothing to worry about</button>
+          <button class="quiz-opt" type="button" data-answer="b">Reply to the text with "STOP"</button>
+          <button class="quiz-opt" type="button" data-answer="c">Do not share the code with anyone, and consider changing your password for that account</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Correct. An unexpected code could mean someone is trying to access your account. Never share it, and change your password to be safe."
+          data-wrong="An unexpected verification code could mean someone has your password and is trying to log in. Never share the code, and change your password for that account."></div>
+      </div>
+    </div>
 
-    <p class="lead">How to keep your accounts secure without memorizing dozens of passwords. We will cover Face ID, password managers, and what those security terms actually mean in plain language.</p>
-
-    <h2>Helen's story</h2>
-    <p>Helen, 69, had one password for everything: her late husband's name followed by their anniversary year. She used it for her email, her bank, her iPad, Amazon, Facebook, everything. "It's easy to remember," she told her daughter.</p>
+      <h2 id="more-detail">More detail and step-by-step guides</h2>
+      <p>Open any section below for the full explanation, examples and extra tips.</p>
+      <details class="dcc-detail">
+        <summary>Fictional example: Helen's story</summary>
+        <p>Helen, 69, had one password for everything: her late husband's name followed by their anniversary year. She used it for her email, her bank, her iPad, Amazon, Facebook, everything. "It's easy to remember," she told her daughter.</p>
     <p>Then one day, Helen noticed strange purchases on her Amazon account, three expensive Bluetooth speakers she had never ordered. Someone had figured out her password (it turns out her husband's name and their anniversary were both on her Facebook profile) and used it to get into her Amazon account. Because Helen used the same password everywhere, the thief also tried it on her email, and got in.</p>
     <p>Helen spent two stressful weeks changing passwords, calling her bank, and locking down her accounts. But the experience taught her something she now shares with every friend: "One password for everything is like one key for your house, your car, and your safety deposit box. If someone copies that key, they get into everything."</p>
     <p>Today, Helen uses Face ID and a password manager. She says managing her passwords is now easier than it was before, and far, far safer.</p>
 
     <div class="coach-block">
-      <img class="coach-mark" src="../assets/characters/margaret-welcome.png" alt="" aria-hidden="true">
       <div class="coach-body">
         <span class="coach-label">From your coach</span>
         <p>If reading a page of security terms makes your head spin a little, that is perfectly normal. Passwords and security terms were invented by engineers for other engineers. They were never designed to be easy for regular people to understand or remember. The confusion you feel is a flaw in the system, not in you. We are about to make the whole thing much simpler.</p>
       </div>
     </div>
-
-    <h2>Security terms in plain language</h2>
-
-    <p>Before we go further, let us define some words you might hear. Think of this as your personal dictionary:</p>
+      </details>
+      <details class="dcc-detail">
+        <summary>Security terms in plain language</summary>
+        <p>Before we go further, let us define some words you might hear. Think of this as your personal dictionary:</p>
 
     <ul>
       <li><strong>Password:</strong> A secret word or phrase that proves you are who you say you are. Like a key to a lock.</li>
@@ -126,15 +181,15 @@
       <span class="block-label">Confidence check</span>
       <p>Those terms are not so scary when they are explained properly, are they? You are building your tech vocabulary, and most people never learn what these words actually mean. You are already ahead.</p>
     </div>
-
-    <h2>Biometrics: your face or fingerprint is your password</h2>
-
-    <p>Modern devices can recognise you by your face or fingerprint. This is one of the most convenient and secure ways to protect your device.</p>
+      </details>
+      <details class="dcc-detail">
+        <summary>Biometrics: your face or fingerprint is your password</summary>
+        <p>Modern devices can recognise you by your face or fingerprint. This is one of the most convenient and secure ways to protect your device.</p>
 
     <p><strong>How Face ID works:</strong> When you set up Face ID on a newer iPad or iPhone, your device takes a detailed map of your face using special sensors. It does not take a regular photograph. It creates a mathematical model of the shape of your face, stored only on your device (it is never sent to Apple or anyone else). When you pick up your device and look at the screen, it checks: "Is this the same face?" If yes, it unlocks.</p>
 
     <div class="walkthrough">
-      <h4>Setting up Face ID on iPad or iPhone</h4>
+      <h3>Setting up Face ID on iPad or iPhone</h3>
       <div class="wt-step">
         <span class="step-num" aria-hidden="true">1</span>
         <span class="step-text"><p>Find the <strong>Settings</strong> app on your Home screen. It looks like grey mechanical gears. Tap it to open it.</p></span>
@@ -173,7 +228,7 @@
     <p>Most Android phones and tablets come with a fingerprint reader, and many newer models also offer face unlock. The fingerprint reader is usually found on the back of the device, on the side (built into the power button), or under the screen itself.</p>
 
     <div class="walkthrough">
-      <h4>Setting up fingerprint unlock on Android</h4>
+      <h3>Setting up fingerprint unlock on Android</h3>
       <div class="wt-step">
         <span class="step-num" aria-hidden="true">1</span>
         <span class="step-text"><p>Open the <strong>Settings</strong> app (the gear icon on your Home screen or in the App Drawer).</p></span>
@@ -212,7 +267,7 @@
     <p>Windows computers have a built-in sign-in system called <strong>Windows Hello</strong>. It lets you sign in with a PIN, your face (on computers with the right camera), or a fingerprint (on computers with a fingerprint reader). A Windows Hello PIN is especially useful. It is different from your Microsoft account password, and it only works on that specific computer.</p>
 
     <div class="walkthrough">
-      <h4>Setting up a Windows Hello PIN</h4>
+      <h3>Setting up a Windows Hello PIN</h3>
       <div class="wt-step">
         <span class="step-num" aria-hidden="true">1</span>
         <span class="step-text"><p>Click the <strong>Start button</strong> (Windows logo, bottom left) and then click the <strong>Settings gear icon</strong>.</p></span>
@@ -243,10 +298,10 @@
       <span class="block-label">Good to know</span>
       <p>Your Windows Hello PIN is tied to your specific computer. It cannot be used anywhere else. This means even if someone finds your PIN written down, they cannot use it to access your account from another device. It is safe to write your PIN on paper and store it securely.</p>
     </div>
-
-    <h2>Creating strong passwords</h2>
-
-    <p>For accounts where you still need a typed password, here is how to make a good one.</p>
+      </details>
+      <details class="dcc-detail">
+        <summary>Creating strong passwords</summary>
+        <p>For accounts where you still need a typed password, here is how to make a good one.</p>
 
     <div class="warning-block">
       <span class="block-label">Weak passwords, do not use these</span>
@@ -280,10 +335,10 @@
       <span class="block-label">Tip</span>
       <p>Write your master password on paper and keep it in a locked drawer or a safe, never on a sticky note attached to your device. A paper backup in a secure location is perfectly fine.</p>
     </div>
-
-    <h2>Password managers: your digital vault</h2>
-
-    <p>"But how am I supposed to remember a different password for every account?" Great question. The answer is: you are not. A password manager does it for you. Your device already comes with one built in: <strong>iCloud Keychain</strong> on iPad and iPhone, <strong>Google Password Manager</strong> on Android, and a password manager inside <strong>Microsoft Edge</strong> on Windows. Here is what they do:</p>
+      </details>
+      <details class="dcc-detail">
+        <summary>Password managers: your digital vault</summary>
+        <p>"But how am I supposed to remember a different password for every account?" Great question. The answer is: you are not. A password manager does it for you. Your device already comes with one built in: <strong>iCloud Keychain</strong> on iPad and iPhone, <strong>Google Password Manager</strong> on Android, and a password manager inside <strong>Microsoft Edge</strong> on Windows. Here is what they do:</p>
 
     <ul>
       <li>When you create a new account on a website, your device offers to <strong>save the password</strong> for you.</li>
@@ -294,7 +349,7 @@
     </ul>
 
     <div class="walkthrough">
-      <h4>Making sure iCloud Keychain is turned on (iPad or iPhone)</h4>
+      <h3>Making sure iCloud Keychain is turned on (iPad or iPhone)</h3>
       <div class="wt-step">
         <span class="step-num" aria-hidden="true">1</span>
         <span class="step-text"><p>Open <strong>Settings</strong> (the grey gears icon).</p></span>
@@ -322,7 +377,7 @@
     </div>
 
     <div class="walkthrough">
-      <h4>Making sure Google Password Manager is turned on (Android)</h4>
+      <h3>Making sure Google Password Manager is turned on (Android)</h3>
       <div class="wt-step">
         <span class="step-num" aria-hidden="true">1</span>
         <span class="step-text"><p>Open the <strong>Chrome</strong> app (the colourful circle icon).</p></span>
@@ -355,7 +410,7 @@
     </div>
 
     <div class="walkthrough">
-      <h4>Turning on password saving in Microsoft Edge (Windows)</h4>
+      <h3>Turning on password saving in Microsoft Edge (Windows)</h3>
       <div class="wt-step">
         <span class="step-num" aria-hidden="true">1</span>
         <span class="step-text"><p>Open <strong>Microsoft Edge</strong> (the blue wave icon on your taskbar or Start menu).</p></span>
@@ -399,11 +454,11 @@
 
     <div class="tip-block">
       <span class="block-label">Our recommendation</span>
-      <p><strong>For most seniors: use your built-in password manager. It is free, already there, and works beautifully.</strong> If a family member suggests a third-party app and offers to help you set it up, Bitwarden (free) or 1Password (paid, easiest) are excellent choices. You do not need to rush into this. Start with what is already on your device.</p>
+      <p><strong>For most older adults: use your built-in password manager. It is free, already there, and works beautifully.</strong> If a family member suggests a third-party app and offers to help you set it up, Bitwarden (free) or 1Password (paid, easiest) are excellent choices. You do not need to rush into this. Start with what is already on your device.</p>
     </div>
 
     <div class="walkthrough">
-      <h4>Setting up 1Password, the easiest third-party option</h4>
+      <h3>Setting up 1Password, the easiest third-party option</h3>
       <div class="wt-step">
         <span class="step-num" aria-hidden="true">1</span>
         <span class="step-text"><p><strong>Download the app.</strong> Open the App Store (iPhone or iPad) or the Google Play Store (Android) and search for "1Password". It is free to install, with a 14-day free trial.</p></span>
@@ -438,10 +493,10 @@
       <span class="block-label">Protect your master password</span>
       <p>Your Master Password is the key that unlocks every other password. Never save it digitally: not in a text file, not in an email draft, not in Notes on your phone. Write it on paper, store it at home, and do not share it with anyone except a trusted family member kept for emergencies. If you forget your Master Password, 1Password cannot recover it. That is what makes it secure. The paper backup is your lifeline. Keep it safe.</p>
     </div>
-
-    <h2>Two-factor authentication: the double lock</h2>
-
-    <p>Imagine your front door had two locks: a regular lock and a deadbolt. Even if someone copied your key, they still could not get in without also having the deadbolt key. That is what two-factor authentication does for your online accounts. When you turn on two-factor authentication (let us call it "the double lock"), logging in works like this:</p>
+      </details>
+      <details class="dcc-detail">
+        <summary>Two-factor authentication: the double lock</summary>
+        <p>Imagine your front door had two locks: a regular lock and a deadbolt. Even if someone copied your key, they still could not get in without also having the deadbolt key. That is what two-factor authentication does for your online accounts. When you turn on two-factor authentication (let us call it "the double lock"), logging in works like this:</p>
 
     <ul>
       <li>You type your password as usual (the first lock).</li>
@@ -455,9 +510,9 @@
     <div class="three-second-rule">
       <h3>The 3-second rule for codes</h3>
       <ol class="tsr-steps">
-        <li class="tsr-step"><span class="tsr-icon" aria-hidden="true">✋</span><span class="tsr-name">Stop</span> Did you request this code?</li>
-        <li class="tsr-step"><span class="tsr-icon" aria-hidden="true">🫁</span><span class="tsr-name">Breathe</span> If you did not try to log in, someone else might be trying.</li>
-        <li class="tsr-step"><span class="tsr-icon" aria-hidden="true">🔍</span><span class="tsr-name">Verify</span> Never share a verification code with anyone who calls or texts you. Change your password if you did not request it.</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg><span class="tsr-name">Stop</span> Did you request this code?</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4.5h-4.5"/><path d="M12 8v4l2.5 2"/></svg><span class="tsr-name">Breathe</span> If you did not try to log in, someone else might be trying.</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="m8 10.5 2 2 3.5-4"/></svg><span class="tsr-name">Verify</span> Never share a verification code with anyone who calls or texts you. Change your password if you did not request it.</li>
       </ol>
     </div>
 
@@ -478,7 +533,7 @@
     </div>
 
     <div class="walkthrough">
-      <h4>Turn on the double lock for your Gmail account</h4>
+      <h3>Turn on the double lock for your Gmail account</h3>
       <div class="wt-step">
         <span class="step-num" aria-hidden="true">1</span>
         <span class="step-text"><p>Open the <strong>Gmail app</strong> (red and white envelope icon) and make sure you are signed in. On a computer, go to <strong>myaccount.google.com</strong> in your browser instead.</p></span>
@@ -525,7 +580,7 @@
     </ul>
 
     <div class="walkthrough">
-      <h4>A real example: logging in to your bank with the double lock</h4>
+      <h3>A real example: logging in to your bank with the double lock</h3>
       <div class="wt-step">
         <span class="step-num" aria-hidden="true">1</span>
         <span class="step-text"><p>Visit your bank's website (type the address yourself, <em>never</em> click a link in an email).</p></span>
@@ -565,10 +620,10 @@
       <span class="block-label">Tip</span>
       <p>If you receive a verification code you did not request, do not panic, but do change the password for that account as soon as possible. It means someone is trying to log in as you.</p>
     </div>
-
-    <h2>Scams every Canadian should know</h2>
-
-    <div class="warning-block">
+      </details>
+      <details class="dcc-detail">
+        <summary>Scams every Canadian should know</summary>
+        <div class="warning-block">
       <span class="block-label">Card pickup scam (courier fraud)</span>
       <p>A scammer calls pretending to be your bank and says your card has been compromised. They offer to send a courier to pick it up. <strong>Your bank will NEVER send someone to collect your card.</strong> If this happens, hang up. Then call the number printed on the back of your card, from a different phone if you can. If you only have one phone, wait 10 minutes before you call, because the scammer may still be on the line.</p>
     </div>
@@ -594,107 +649,64 @@
     </div>
 
     <p>Source: Canadian Anti-Scam Coalition, <a href="https://standagainstscams.ca" target="_blank" rel="noopener noreferrer">standagainstscams.ca</a>.</p>
+      </details>
 
-    <h2>Quick check: test your knowledge</h2>
-    <p>Tap the answer you think is correct. There is no score kept and nothing to sign in to.</p>
-    <div class="lesson-quiz">
-      <div class="quiz-q" data-correct="b">
-        <h3>1. Which is the strongest password?</h3>
-        <div class="quiz-opts">
-          <button class="quiz-opt" type="button" data-answer="a">MyName1954!</button>
-          <button class="quiz-opt" type="button" data-answer="b">Purple-Teacup-Bridge-44</button>
-          <button class="quiz-opt" type="button" data-answer="c">password123</button>
-        </div>
-        <div class="quiz-fb" role="status" aria-live="polite"
-          data-right="Well done. A passphrase with random words is much harder to guess than a name with a year or a common word."
-          data-wrong="The strongest option is Purple-Teacup-Bridge-44. A passphrase of random words is hard for computers to crack but easy for you to remember."></div>
-      </div>
-      <div class="quiz-q" data-correct="a">
-        <h3>2. What does a password manager do?</h3>
-        <div class="quiz-opts">
-          <button class="quiz-opt" type="button" data-answer="a">Securely stores all your passwords so you only need to remember one</button>
-          <button class="quiz-opt" type="button" data-answer="b">Sends your passwords to Apple for safekeeping</button>
-          <button class="quiz-opt" type="button" data-answer="c">Makes all your accounts use the same password</button>
-        </div>
-        <div class="quiz-fb" role="status" aria-live="polite"
-          data-right="Exactly. A password manager is your secure digital vault. You remember one password, it remembers the rest."
-          data-wrong="A password manager securely stores all your passwords on your device so you only need to remember one master password (or use Face ID)."></div>
-      </div>
-      <div class="quiz-q" data-correct="c">
-        <h3>3. You receive a text message with a verification code that you did not request. What should you do?</h3>
-        <div class="quiz-opts">
-          <button class="quiz-opt" type="button" data-answer="a">Ignore it, codes expire and it is nothing to worry about</button>
-          <button class="quiz-opt" type="button" data-answer="b">Reply to the text with "STOP"</button>
-          <button class="quiz-opt" type="button" data-answer="c">Do not share the code with anyone, and consider changing your password for that account</button>
-        </div>
-        <div class="quiz-fb" role="status" aria-live="polite"
-          data-right="Correct. An unexpected code could mean someone is trying to access your account. Never share it, and change your password to be safe."
-          data-wrong="An unexpected verification code could mean someone has your password and is trying to log in. Never share the code, and change your password for that account."></div>
-      </div>
-    </div>
-
-    <h2>Your progress</h2>
-    <p>Tick each item as you feel confident with it. This is saved on this device only, with no account needed.</p>
-    <ul class="checklist" data-checklist="module-3">
-      <li class="check-item"><input type="checkbox" id="module-3-1"><label for="module-3-1">I understand what Face ID, passwords, and two-factor authentication mean</label></li>
+      <h2 id="lesson-progress">Your progress</h2>
+      <p>Tick what you have practised. Saved in this browser only.</p>
+      <section class="small-wins" aria-label="Your progress">
+        <p class="sw-label"><span>Steps practised</span> <span data-sw-count="module-3">0 of 6</span></p>
+        <div class="sw-track"><div class="sw-fill" data-sw-fill="module-3"></div></div>
+      </section>
+      <ul class="checklist" data-checklist="module-3">
+        <li class="check-item"><input type="checkbox" id="module-3-1"><label for="module-3-1">I understand what Face ID, passwords, and two-factor authentication mean</label></li>
       <li class="check-item"><input type="checkbox" id="module-3-2"><label for="module-3-2">Face ID is set up on my device</label></li>
       <li class="check-item"><input type="checkbox" id="module-3-3"><label for="module-3-3">I know how to create a strong passphrase</label></li>
       <li class="check-item"><input type="checkbox" id="module-3-4"><label for="module-3-4">I know where my saved passwords are stored</label></li>
       <li class="check-item"><input type="checkbox" id="module-3-5"><label for="module-3-5">I have changed at least one weak password</label></li>
       <li class="check-item"><input type="checkbox" id="module-3-6"><label for="module-3-6">I understand why I should never share verification codes</label></li>
-    </ul>
+      </ul>
 
-    <!-- Denise: forward the lesson in isolation. Copy-link only, no share API. -->
-    <section class="send-lesson" aria-labelledby="send-h">
-      <h2 id="send-h">Send this lesson to someone</h2>
-      <p>Helping a parent or friend? This page works on its own, with no account and nothing to install. Copy the link and text it to them.</p>
-      <div class="send-row">
-        <button class="btn btn-primary" type="button" data-copy-link>Copy the link to this lesson</button>
-        <span class="send-done" data-copy-done hidden>Copied. Paste it into a text or email.</span>
+      <section class="send-lesson" aria-labelledby="send-h">
+        <h2 id="send-h">Share this lesson</h2>
+        <p>Send a direct link to a friend or family member. No account needed.</p>
+        <div class="send-row">
+          <button class="btn btn-secondary" type="button" data-copy-link>Copy lesson link</button>
+          <span class="send-done" data-copy-done hidden>Copied. Paste it into a text or email.</span>
+        </div>
+        <input class="visually-hidden" type="text" data-copy-field hidden readonly aria-label="Link to this lesson">
+      </section>
+
+      <div class="dcc-next-bar">
+        <a class="btn btn-secondary" href="../index.html">← Back to Home</a>
+        <a class="btn btn-primary" href="module-27-inbox-spam.html">Next: Sort out your inbox →</a>
       </div>
-      <input class="visually-hidden" type="text" data-copy-field hidden readonly aria-label="Link to this lesson">
-    </section>
-
-    <div class="success-state">
-      <p><strong>Well done.</strong> Your accounts are now protected by strong, unique passwords, a password manager, and biometrics. That is a fortress of security, and you built it yourself.</p>
     </div>
 
     <nav class="related-modules" aria-label="Continue learning">
       <h2>Where to next</h2>
       <div class="related-grid">
-        <a class="related-card" href="module-2.html">
-          <span class="related-num">Module 2</span>
-          <span class="related-name">The Security Shield</span>
-          <span class="related-desc">Passwords work best alongside the broader security habits that keep scammers away from your devices.</span>
-        </a>
-        <a class="related-card" href="module-5.html">
-          <span class="related-num">Module 5</span>
-          <span class="related-name">Email and Messages</span>
-          <span class="related-desc">Criminals often try to steal passwords through fake emails. Learn to spot them before it is too late.</span>
-        </a>
         <a class="related-card" href="module-6.html">
-          <span class="related-num">Module 6</span>
-          <span class="related-name">Banking and Transactions</span>
-          <span class="related-desc">Strong passwords are your first line of defence for protecting your bank account online.</span>
+          <span class="related-num">Protect your money</span>
+          <span class="related-name">Use your banking app</span>
+          <span class="related-desc">Apply your password habits to online banking.</span>
+        </a>
+        <a class="related-card" href="module-2.html">
+          <span class="related-num">Protect your money</span>
+          <span class="related-name">Spot a suspicious message</span>
+          <span class="related-desc">Never share one-time login codes with callers or texts.</span>
         </a>
       </div>
     </nav>
-
   </div>
 </main>
 
 <!-- SHARED SHELL: footer (identical on every page). -->
 <footer class="site-footer">
   <div class="container">
-    <ul class="trust-row" aria-label="Our promises">
-      <li><span aria-hidden="true">✓</span> No account</li>
-      <li><span aria-hidden="true">✓</span> No tracking</li>
-      <li><span aria-hidden="true">✓</span> Nothing to buy</li>
-      <li><span aria-hidden="true">✓</span> Canadian</li>
-    </ul>
-    <p>Digital Confidence Centre is free to use, a community initiative by Two Birds Innovation, a Canadian company, to help Canadian adults stay safe and connected online. No account, no tracking, no sales calls.</p>
-    <p class="scope-note">Note: this site offers plain-language safety tips, not legal advice. If you suspect a scam, contact your bank directly.</p>
+    <p>Digital Confidence Centre is a free community initiative by Two Birds Innovation, Canada. Plain-language safety guidance, not legal advice.</p>
     <ul class="footer-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../final-quiz.html">Final assessment</a></li>
       <li><a href="../for-families.html">For families</a></li>
       <li><a href="../about.html">About us</a></li>
       <li><a href="../faq.html">FAQ</a></li>
@@ -703,42 +715,10 @@
       <li><a href="../terms.html">Terms</a></li>
       <li><a href="../disclaimer.html">Disclaimer</a></li>
       <li><a href="../support-directory.html">Get help</a></li>
-      <li><a class="lang-link" href="../fr/index.html" lang="fr-CA" hreflang="fr-CA">Français</a></li>
+      <li><a class="lang-link" href="module-3-fr.html" lang="fr-CA" hreflang="fr-CA">Français</a></li>
     </ul>
   </div>
 </footer>
-
-<!-- SHARED SHELL: layered consent bar (identical on every page). -->
-<div class="consent-bar" id="consent-bar" hidden role="region" aria-label="Privacy choices">
-  <div class="container">
-    <p>We use a small browser memory to keep the site working and remember your text size. <a href="../privacy.html">Read more</a>.</p>
-    <div class="consent-actions">
-      <button class="btn btn-primary" type="button" id="consent-accept">Accept</button>
-      <button class="btn btn-secondary" type="button" id="consent-reject">Reject</button>
-      <button class="btn-quiet" type="button" id="consent-prefs-toggle" aria-expanded="false" aria-controls="consent-prefs">Preferences</button>
-    </div>
-  </div>
-  <div class="consent-prefs" id="consent-prefs" hidden>
-    <div class="container">
-      <label class="consent-option">
-        <input type="checkbox" checked disabled>
-        <span><span class="opt-name">Functional (always on)</span>
-        <p>Keeps the site working and remembers your text size.</p></span>
-      </label>
-      <label class="consent-option">
-        <input type="checkbox" id="consent-performance">
-        <span><span class="opt-name">Performance</span>
-        <p>Helps us see which lessons help most. It doesn't identify you.</p></span>
-      </label>
-      <label class="consent-option">
-        <input type="checkbox" id="consent-marketing">
-        <span><span class="opt-name">Marketing (your choice)</span>
-        <p>Helps us reach more seniors. We never sell your personal information.</p></span>
-      </label>
-      <button class="btn btn-primary" type="button" id="consent-save">Save my choices</button>
-    </div>
-  </div>
-</div>
 
 <script src="../js/dcc.js"></script>
 <script src="../js/readaloud-discoverable.js"></script>

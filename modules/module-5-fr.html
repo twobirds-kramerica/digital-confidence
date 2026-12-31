@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // Theme + text size before first paint (no flash). Local only, no tracking.
+    (function () {
+      var t = null, s = null;
+      try { t = localStorage.getItem("dccv2-theme"); s = localStorage.getItem("dccv2-text-size"); } catch (e) {}
+      if (!t) t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+      if (s) document.documentElement.classList.add("text-size-" + s);
+    })();
+  </script>
+  <title>Envoyez un courriel ou un texto - Centre de confiance numérique</title>
+  <link rel="canonical" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-5-fr.html">
+  <link rel="alternate" hreflang="en-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-5.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-5-fr.html">
+  <link rel="alternate" hreflang="x-default" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-5.html">
+  <meta name="description" content="Envoyez un message ou une photo clairement, bloquez les expéditeurs indésirables et repérez les demandes suspectes. Guide canadien gratuit.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/print.css" media="print">
+<link rel="stylesheet" href="../css/dcc-shared.css">
+</head>
+<body class="dcc-page">
+
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<!-- SHARED SHELL: header (generated from module-v2.html.tpl; identical on every page). -->
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand " href="../fr/index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Centre de confiance numérique</span></a>
+  <nav class="dcc-nav" aria-label="Navigation principale">
+   <a href="../fr/index.html">Accueil</a><a href="../fr/index.html#lessons">Leçons</a><a href="../support-directory.html">Aide (en anglais)</a>
+   <a class="lang-link" href="module-5.html" lang="en-CA">English</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Écouter</button>
+  <div class="text-size-group" role="group" aria-label="Taille du texte">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Texte standard">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Texte agrandi">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Très grand texte">A++</button>
+  </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Mode sombre</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Affichage</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Police de lecture</button>
+   <div class="rate-group" role="group" aria-label="Vitesse de lecture">
+    <button class="ts-btn" type="button" data-read-rate="slow">Plus lent</button><button class="ts-btn" type="button" data-read-rate="normal">Normale</button><button class="ts-btn" type="button" data-read-rate="fast">Plus rapide</button>
+   </div>
+  </div>
+ </div>
+</header>
+
+
+
+<nav class="breadcrumbs" aria-label="Fil d’Ariane">
+  <div class="container">
+    <ol>
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../fr/index.html#everyday-confidence">Au quotidien</a></li>
+      <li><span aria-current="page">Envoyez un courriel ou un texto</span></li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <header class="dcc-lesson-hero">
+      <div class="dcc-lesson-meta">
+        <a class="lesson-back" href="../fr/index.html">← Retour à l’accueil</a>
+        <span class="ttc">Environ 12 min</span>
+      </div>
+      <h1>Envoyez un courriel ou un texto</h1>
+      <p class="lead">Rédigez un courriel, joignez une photo de famille et repérez les messages suspects avant d’appuyer. Vous pouvez répéter cet exercice au besoin.</p>
+      <div class="dcc-limit-note">
+        <p><strong>Avant d’envoyer :</strong> Vérifiez deux fois l’adresse dans le champ « À » avant d’appuyer sur Envoyer, car il n’est pas toujours possible d’annuler un courriel ou un texto déjà envoyé.</p>
+      </div>
+    </header>
+
+    <div class="dcc-lesson-paper">
+      <h2 id="start-steps">Envoyez un message clair en quatre étapes</h2>
+      <div class="walkthrough">
+        <h3>Essayez de rédiger un courriel</h3>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <span class="step-text"><p><strong>Vérifiez la ligne « À » :</strong> Tapez attentivement l’adresse courriel du destinataire ou choisissez la personne dans vos contacts.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <span class="step-text"><p><strong>Ajoutez un objet clair :</strong> Écrivez de deux à cinq mots pour que la personne sache de quoi parle le message.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <span class="step-text"><p><strong>Écrivez ou joignez une photo :</strong> Tapez votre message dans le grand espace vide, puis appuyez sur l’icône de trombone ou de photo pour ajouter une image.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">4</span>
+          <span class="step-text"><p><strong>Faites une pause devant les liens et les pièces jointes :</strong> N’installez jamais de logiciel et ne vous connectez jamais à partir d’un lien inattendu ou d’une demande liée à un fichier PDF.</p></span>
+        </div>
+      </div>
+
+      
+
+      <h2 id="quick-check">Petite vérification</h2>
+      <p>Appuyez sur la réponse qui vous semble bonne. Aucun pointage n’est conservé et aucun compte n’est requis.</p>
+    <div class="lesson-quiz">
+      <div class="quiz-q" data-correct="b">
+        <h3>1. Qu’est-ce qu’un pourriel (courriel indésirable)?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Un type de viande en conserve</button>
+          <button class="quiz-opt" type="button" data-answer="b">Un courriel non désiré, qui tente habituellement de vendre quelque chose ou de vous frauder</button>
+          <button class="quiz-opt" type="button" data-answer="c">Un courriel envoyé par le gouvernement</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. Un pourriel est un courriel non désiré envoyé en masse, allant de la publicité inoffensive aux fraudes dangereuses. Votre application en filtre la majeure partie vers un dossier de courrier indésirable."
+          data-wrong="Pas tout à fait. Un pourriel est un courriel non désiré envoyé en masse, allant de la publicité aux fraudes. La majeure partie arrive automatiquement dans votre dossier de courrier indésirable."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>2. Un courriel vous demande de cliquer sur un lien pour « vérifier votre compte ». Quelle est la réaction la plus sûre?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Cliquer sur le lien, c’est probablement votre banque</button>
+          <button class="quiz-opt" type="button" data-answer="b">Ne pas cliquer et accéder vous-même à votre compte par le site Web ou l’application officielle</button>
+          <button class="quiz-opt" type="button" data-answer="c">Répondre pour demander si le message est vrai</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. Accédez toujours à votre banque par son application ou son site Web officiel, jamais par un lien dans un courriel."
+          data-wrong="Le geste le plus sûr est d’aller vous-même dans l’application ou sur le site Web officiel de votre banque. Les fraudeurs créent de fausses pages de connexion très convaincantes derrière ces liens."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>3. Vous recevez un texto d’un numéro inconnu contenant un lien. Vous devriez :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Appuyer sur le lien pour voir de quoi il s’agit</button>
+          <button class="quiz-opt" type="button" data-answer="b">Supprimer le message et ne toucher à aucun lien provenant d’un expéditeur inconnu</button>
+          <button class="quiz-opt" type="button" data-answer="c">Répondre pour demander qui l’a envoyé</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Parfait. N’appuyez jamais sur un lien provenant d’un expéditeur inconnu. Supprimez le message et passez à autre chose."
+          data-wrong="Le geste sûr est de le supprimer. N’appuyez jamais sur un lien provenant d’une personne que vous ne connaissez pas, même si le message semble urgent."></div>
+      </div>
+    </div>
+
+      <h2 id="more-detail">Explications détaillées et guides étape par étape</h2>
+      <p>Ouvrez n’importe quelle section ci-dessous pour lire l’explication complète, des exemples et d’autres conseils.</p>
+      <details class="dcc-detail">
+        <summary>Exemple fictif : l’histoire de Rose</summary>
+        <p>Rose, 71 ans, adore recevoir des courriels de ses petits-enfants : des photos des enfants, des histoires drôles sur l’école, des projets pour la fin de semaine. Mais elle reçoit aussi environ 30 courriels indésirables par jour, et pendant longtemps, elle avait peur d’en ouvrir un seul de crainte qu’il contienne un virus.</p>
+    <p>Une fois que Rose a appris quoi vérifier, tout a changé. Maintenant, elle fait le tri dans sa boîte de réception chaque matin, garde les messages qu’elle veut et supprime le reste, sans aucune inquiétude. La plupart de ces courriels inquiétants, dit-elle, sont comme la publicité dans votre vraie boîte aux lettres : agaçants, mais sans danger tant que vous les jetez.</p>
+
+    <div class="coach-block">
+      <div class="coach-body">
+        <span class="coach-label">Mot de votre coach</span>
+        <p>Le courriel peut donner l’impression qu’une seule mauvaise touche va tout gâcher. Ce n’est pas le cas. Lire un courriel ne peut pas abîmer votre appareil, et supprimer le mauvais message peut presque toujours être annulé. La seule vraie habileté consiste à apprendre à faire une pause avant d’appuyer sur un lien, et d’ici la fin de cette page, cette pause vous semblera naturelle.</p>
+      </div>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Votre boîte aux lettres numérique</summary>
+        <p>Votre appareil est livré avec une application de courriel : <strong>Mail</strong> sur un iPad ou un iPhone, <strong>Gmail</strong> sur la plupart des appareils Android. Quelle que soit celle que vous utilisez, elle fonctionne comme une série de cases postales au bureau de poste :</p>
+
+    <ul>
+      <li><strong>Boîte de réception :</strong> l’endroit où arrive le nouveau courrier.</li>
+      <li><strong>Envoyés :</strong> des copies des courriels que vous avez envoyés, pour pouvoir les consulter plus tard.</li>
+      <li><strong>Brouillons :</strong> les courriels que vous avez commencé à écrire mais que vous n’avez pas encore envoyés.</li>
+      <li><strong>Indésirables ou Pourriels :</strong> le courrier que votre appareil considère comme indésirable. Vérifiez-le de temps en temps, car un vrai message peut s’y retrouver par erreur.</li>
+      <li><strong>Corbeille :</strong> les courriels que vous avez supprimés. Ils y attendent quelque temps avant d’être retirés définitivement, ce qui vous permet d’en récupérer un si vous l’avez supprimé par accident.</li>
+    </ul>
+
+    <div class="tip-block">
+      <span class="block-label">Si votre boîte de réception semble pleine</span>
+      <p>Vous n’avez pas besoin de lire chaque courriel. Concentrez-vous sur les messages des personnes que vous connaissez. Vous pouvez toujours supprimer le reste, comme lorsqu’on met la publicité de sa boîte aux lettres au recyclage.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Envoyer un courriel</summary>
+        <div class="walkthrough">
+      <h3>Rédiger et envoyer un courriel</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez votre application de courriel (Mail sur Apple, Gmail sur Android).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Cherchez un bouton <strong>crayon</strong> ou <strong>Nouveau message</strong>, généralement dans un coin. Appuyez dessus pour commencer un nouveau courriel.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Dans le champ <strong>À</strong>, tapez l’adresse courriel de la personne à qui vous écrivez.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Appuyez sur le champ <strong>Objet</strong> et tapez une courte description, par exemple « Projets pour le souper de dimanche ».</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Appuyez dans le grand espace vide et tapez votre message.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Lorsque vous avez terminé, appuyez sur le bouton <strong>Envoyer</strong> (une flèche vers le haut ou un avion en papier).</p></span>
+      </div>
+    </div>
+
+    <div class="helper-note">
+      <span class="block-label">Vérification de confiance</span>
+      <p>Vous savez rédiger et envoyer un courriel. C’est une habileté précieuse pour rester en contact avec les personnes que vous aimez. Avant d’envoyer, prenez un instant pour vérifier l’adresse dans le champ « À », afin que votre message arrive à la bonne personne.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Repérer les courriels frauduleux</summary>
+        <p>Un courriel frauduleux est conçu pour avoir l’air authentique et vous pousser à agir vite. Voici une vérification simple à faire sur tout message provenant d’une personne que vous ne reconnaissez pas.</p>
+
+    <div class="walkthrough">
+      <h3>La vérification de sécurité d’un courriel</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p><strong>Vérifiez l’expéditeur.</strong> Appuyez sur le nom de l’expéditeur pour voir l’adresse complète. A-t-elle l’air authentique? (« rbc.com » est réel; « rbc-alerts-canada.com » est faux.)</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p><strong>Repérez l’urgence.</strong> « Agissez maintenant! » ou « Votre compte sera fermé! » Les vraies entreprises vous laissent le temps de réfléchir.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p><strong>Vérifiez la salutation.</strong> « Cher client » est un signal d’alarme. Votre banque connaît votre nom.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p><strong>N’appuyez pas sur les liens.</strong> Si vous devez vérifier, appuyez longuement sur un lien pour voir un aperçu de l’adresse où il mène vraiment.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p><strong>Dans le doute, supprimez-le.</strong> Si une vraie entreprise a besoin de vous joindre, elle communiquera avec vous autrement.</p></span>
+      </div>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Attention</span>
+      <p>N’appuyez jamais sur un lien dans un courriel qui vous demande de « vérifier votre compte » ou de « confirmer votre identité ». Les entreprises légitimes ne vous le demandent pas par courriel. En cas de doute, ouvrez votre navigateur et rendez-vous directement sur le site Web de l’entreprise.</p>
+    </div>
+
+    <div class="three-second-rule">
+      <h3>La règle des 3 secondes pour les courriels</h3>
+      <ol class="tsr-steps">
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg><span class="tsr-name">Arrêtez</span> N’appuyez sur aucun lien dans un courriel inattendu.</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4.5h-4.5"/><path d="M12 8v4l2.5 2"/></svg><span class="tsr-name">Respirez</span> Aucune vraie entreprise ne fermera votre compte parce que vous avez pris quelques minutes pour réfléchir.</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="m8 10.5 2 2 3.5-4"/></svg><span class="tsr-name">Vérifiez</span> Allez vous-même sur le site Web de l’entreprise ou appelez le numéro inscrit sur votre carte bancaire.</li>
+      </ol>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Vous ouvrez un PDF? Méfiez-vous des fausses demandes d’installation</summary>
+        <p>Un PDF est simplement un document, comme une lettre ou un formulaire, enregistré pour s’afficher de la même façon sur tous les appareils. Aujourd’hui, la plupart des navigateurs Web ouvrent un PDF directement dans un nouvel onglet, sans rien à télécharger ni à installer. Si un site Web vous dit soudainement que vous devez installer une « visionneuse » ou un « lecteur » spécial avant de pouvoir voir un document, c’est un signal d’alarme, pas une étape normale.</p>
+
+    <div class="tip-block">
+      <span class="block-label">Conseil</span>
+      <p>Adobe Acrobat Reader est un programme réel et bien connu pour ouvrir des PDF, et il est sûr à installer si vous le téléchargez directement depuis adobe.com. Mais vous n’en avez presque jamais besoin. Votre navigateur (Safari, Chrome ou Edge) ouvre déjà les PDF tout seul, sans logiciel supplémentaire.</p>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Attention</span>
+      <p>Si une fenêtre surgissante vous dit que vous devez installer quelque chose avant de voir un document, ne cliquez pas dessus. Fermez plutôt l’onglet. Si vous tentiez de joindre un véritable organisme, comme votre banque ou le gouvernement, ouvrez votre navigateur et rendez-vous directement sur son site Web.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Bloquer les appels et les textos indésirables</summary>
+        <p>Vous recevez des appels de numéros inconnus ou des textos agaçants? Vous pouvez les bloquer, et vous pourrez toujours les débloquer plus tard si vous changez d’avis.</p>
+
+    <div class="walkthrough">
+      <h3>Bloquer un numéro de téléphone</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’application <strong>Téléphone</strong> et appuyez sur <strong>Récents</strong> pour voir votre historique d’appels.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Trouvez le numéro que vous voulez bloquer.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Sur un iPhone, appuyez sur le petit « i » à côté du numéro; sur Android, appuyez longuement sur le numéro.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Choisissez <strong>Bloquer ce correspondant</strong> ou <strong>Bloquer le numéro</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Confirmez. Ce numéro ne pourra plus vous appeler ni vous envoyer de textos.</p></span>
+      </div>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Partager des photos avec votre famille</summary>
+        <div class="walkthrough">
+      <h3>Envoyer une photo par texto</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’application <strong>Messages</strong> et ouvrez une conversation avec la personne à qui vous voulez envoyer la photo.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Cherchez le bouton <strong>+</strong> ou l’icône d’<strong>appareil photo</strong> ou de <strong>photo</strong> près de l’endroit où vous tapez.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Appuyez sur <strong>Photos</strong> et choisissez l’image que vous voulez envoyer.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Appuyez sur la flèche <strong>Envoyer</strong>. Votre photo est partie.</p></span>
+      </div>
+    </div>
+
+    <div class="the-move">
+      <span class="move-label">Le geste à poser</span>
+      <p>Lisez librement, car lire un courriel ne peut pas nuire à votre appareil. Avant d’appuyer sur un lien ou d’installer quoi que ce soit, faites une pause et demandez-vous si vous attendiez ce message. Dans le doute, supprimez-le et rendez-vous vous-même sur le site Web de l’entreprise.</p>
+    </div>
+      </details>
+
+      <h2 id="lesson-progress">Votre progression</h2>
+      <p>Cochez ce que vous avez pratiqué. Enregistré dans ce navigateur seulement.</p>
+      <section class="small-wins" aria-label="Votre progression">
+        <p class="sw-label"><span>Étapes pratiquées</span> <span data-sw-count="module-5">0 sur 5</span></p>
+        <div class="sw-track"><div class="sw-fill" data-sw-fill="module-5"></div></div>
+      </section>
+      <ul class="checklist" data-checklist="module-5">
+        <li class="check-item"><input type="checkbox" id="module-5-1"><label for="module-5-1">Je sais trouver mes dossiers Boîte de réception, Envoyés et Indésirables</label></li>
+      <li class="check-item"><input type="checkbox" id="module-5-2"><label for="module-5-2">Je sais rédiger et envoyer un courriel</label></li>
+      <li class="check-item"><input type="checkbox" id="module-5-3"><label for="module-5-3">Je sais faire la vérification de sécurité sur un courriel que je ne reconnais pas</label></li>
+      <li class="check-item"><input type="checkbox" id="module-5-4"><label for="module-5-4">Je sais qu’il ne faut pas installer une « visionneuse » juste pour ouvrir un document</label></li>
+      <li class="check-item"><input type="checkbox" id="module-5-5"><label for="module-5-5">Je sais bloquer un appelant indésirable</label></li>
+      </ul>
+
+      <section class="send-lesson" aria-labelledby="send-h">
+        <h2 id="send-h">Partager cette leçon</h2>
+        <p>Envoyez un lien direct à un ami ou à un proche. Aucun compte requis.</p>
+        <div class="send-row">
+          <button class="btn btn-secondary" type="button" data-copy-link>Copier le lien de cette leçon</button>
+          <span class="send-done" data-copy-done hidden>Copié. Collez-le dans un texto ou un courriel.</span>
+        </div>
+        <input class="visually-hidden" type="text" data-copy-field hidden readonly aria-label="Lien vers cette leçon">
+      </section>
+
+      <div class="dcc-next-bar">
+        <a class="btn btn-secondary" href="../fr/index.html">← Retour à l’accueil</a>
+        <a class="btn btn-primary" href="module-8-fr.html">Suivant : Faites un appel vidéo →</a>
+      </div>
+    </div>
+
+    <nav class="related-modules" aria-label="Poursuivre votre apprentissage">
+      <h2>Et maintenant, où aller?</h2>
+      <div class="related-grid">
+        <a class="related-card" href="module-27-inbox-spam-fr.html">
+          <span class="related-num">Protégez votre argent</span>
+          <span class="related-name">Organisez votre boîte de réception</span>
+          <span class="related-desc">Séparez les messages utiles des indésirables et gardez votre courrier bien rangé.</span>
+        </a>
+        <a class="related-card" href="module-2-fr.html">
+          <span class="related-num">Protégez votre argent</span>
+          <span class="related-name">Repérez un message suspect</span>
+          <span class="related-desc">Repérez la pression, les demandes inattendues et les liens à vérifier avant d’agir.</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</main>
+
+<!-- SHARED SHELL: footer (identical on every page). -->
+<footer class="site-footer">
+  <div class="container">
+    <p>Le Centre de confiance numérique est une initiative communautaire gratuite de Two Birds Innovation, au Canada. Conseils de sécurité en langage clair, et non des conseils juridiques.</p>
+    <ul class="footer-links">
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../final-quiz.html">Évaluation finale (en anglais seulement)</a></li>
+      <li><a href="../for-families.html">Pour les familles (en anglais seulement)</a></li>
+      <li><a href="../fr/about.html">À propos de nous</a></li>
+      <li><a href="../faq.html">FAQ (en anglais seulement)</a></li>
+      <li><a href="../fr/glossaire.html">Glossaire</a></li>
+      <li><a href="../fr/privacy.html">Confidentialité</a></li>
+      <li><a href="../fr/terms.html">Conditions d’utilisation</a></li>
+      <li><a href="../disclaimer.html">Avis de non-responsabilité (en anglais seulement)</a></li>
+      <li><a href="../support-directory.html">Obtenir de l’aide (en anglais seulement)</a></li>
+      <li><a class="lang-link" href="module-5.html" lang="en-CA" hreflang="en-CA">English</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="../js/dcc.js"></script>
+<script src="../js/readaloud-discoverable.js"></script>
+<script src="../js/module.js"></script>
+<!-- Beta cohort (S-DCC-BETA-CONFIDENCE-001 / S-DCC-BETA-FEEDBACK-SURFACE-001, 2026-07-27).
+     beta.js supplies the DCCBeta identity API; confidence-quiz.js renders for the beta
+     cohort only; feedback-inflow.js must precede feedback-widget.js so the no-floating-
+     button flag is set before the widget boots (PRODUCT.md anti-reference). -->
+<script src="../js/beta.js"></script>
+<script src="../js/beta-collapsible-banner.js"></script>
+<script src="../js/confidence-quiz.js"></script>
+<script src="../js/feedback-inflow.js"></script>
+<script src="../feedback-widget.js"></script>
+</body>
+</html>

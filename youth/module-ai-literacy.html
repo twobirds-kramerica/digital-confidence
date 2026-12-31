@@ -5,49 +5,70 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script>
     (function () {
-      var t = null;
-      try { t = localStorage.getItem("dccv2-theme"); } catch (e) {}
+      var t = null, s = null;
+      try { t = localStorage.getItem("dccv2-theme"); s = localStorage.getItem("dccv2-text-size"); } catch (e) {}
       if (!t) t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
       document.documentElement.setAttribute("data-theme", t);
+      if (s) document.documentElement.classList.add("text-size-" + s);
     })();
   </script>
   <title>AI in Real Life - Youth AI literacy - DCC Youth</title>
   <link rel="canonical" href="https://twobirds-kramerica.github.io/digital-confidence/youth/module-ai-literacy.html">
-  <meta name="description" content="Deepfakes in the group chat, voice-clone scams, AI and schoolwork, and what AI is genuinely good for. Four real situations for teens - what would you do?">
+  <meta name="description" content="Four scenarios on deepfakes, voice clones and honest ways to use AI for schoolwork without losing your own skills. Free, Canadian, no account.">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="../manifest.json">
   <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="../css/tokens.css">
-  <link rel="stylesheet" href="youth.css">
+  <link rel="stylesheet" href="../css/dcc-shared.css">
+<noscript><style>.yt-scenario,.yt-debrief{display:block!important;}</style></noscript>
 </head>
 <body class="yt-body">
 
 <a class="yt-skip" href="#main">Skip to main content</a>
 
-<header class="yt-header">
-  <a class="yt-brand" href="index.html">Digital Confidence <span class="yt-brand-tag">Youth</span></a>
-  <button class="yt-theme-btn" type="button" id="theme-btn" aria-pressed="false">Dark mode</button>
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand yt-brand" href="../youth/index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Digital Confidence Centre · Youth</span></a>
+  <nav class="dcc-nav" aria-label="Main">
+   <a href="../youth/index.html">Home</a><a href="../youth/index.html#lessons">Lessons</a><a href="../youth/index.html#youth-help-h">Get help now</a>
+   <a class="lang-link" href="../fr/index.html" lang="fr-CA">Français (accueil)</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Listen</button>
+  <div class="text-size-group" role="group" aria-label="Text size">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Standard text">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Larger text">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Largest text">A++</button>
+  </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Dark mode</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Display</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Reading font</button>
+   <div class="rate-group" role="group" aria-label="Reading speed">
+    <button class="ts-btn" type="button" data-read-rate="slow">Slower</button><button class="ts-btn" type="button" data-read-rate="normal">Normal</button><button class="ts-btn" type="button" data-read-rate="fast">Faster</button>
+   </div>
+  </div>
+ </div>
 </header>
 
-<section class="yt-hero" aria-label="Module introduction">
+<section class="yt-hero" aria-label="Lesson introduction">
   <div class="yt-container">
-    <span class="yt-eyebrow">AI &amp; deepfakes &middot; About 15 minutes</span>
+    <div class="dcc-lesson-meta">
+      <a class="lesson-back" href="index.html">← All youth lessons</a>
+      <span class="ttc">About 15 min</span>
+    </div>
     <h1>AI in Real Life</h1>
-    <p>Four real situations involving AI happening to young Canadians right now &mdash; a flagged essay, a deepfake in the group chat, a tool that levelled the playing field, and a call that sounded exactly like Dad. What would you do?</p>
+    <p class="lead">Try four real-world choices about voice clones, synthetic images and using AI for schoolwork.</p>
   </div>
 </section>
 
-<main id="main" class="yt-container">
+<main id="main" tabindex="-1" class="yt-container">
 
-  <ul class="yt-straight" aria-label="How this works">
-    <li>Four situations</li>
-    <li>You choose, then we debrief</li>
-    <li>No grade, nothing to break</li>
-  </ul>
 
-  <div class="yt-takeaway">
+<div class="yt-takeaway">
     <h2>Straight with you</h2>
-    <p>If AI tools sometimes feel like they are everywhere &mdash; in your apps, your schoolwork, your feeds &mdash; that is because they are, and nobody handed out a manual. Having mixed feelings about that is reasonable. Asking &ldquo;how does this actually work, and who benefits?&rdquo; puts you ahead of most adults.</p>
+    <p>If AI tools sometimes feel like they are everywhere, in your apps, your schoolwork, your feeds, that is because they are, and nobody handed out a manual. Having mixed feelings about that is reasonable. Asking &ldquo;how does this actually work, and who benefits?&rdquo; puts you ahead of most adults.</p>
   </div>
 
   <div class="yt-progress" aria-hidden="true">
@@ -67,18 +88,18 @@
     <div class="yt-scenario-body">
       <h2 class="yt-scenario-title">The essay that got flagged</h2>
       <div class="yt-story">
-        <p>A Grade 10 student used an AI chatbot to write a paragraph for a history assignment. The teacher&rsquo;s AI detection tool flagged it. The student argued: &ldquo;I didn&rsquo;t think it was cheating &mdash; I just used it to start.&rdquo;</p>
+        <p>A Grade 10 student used an AI chatbot to write a paragraph for a history assignment. The teacher&rsquo;s AI detection tool flagged it. The student argued: &ldquo;I didn&rsquo;t think it was cheating: I just used it to start.&rdquo;</p>
       </div>
       <p class="yt-question">What&rsquo;s the difference between using AI as a tool and having AI do your thinking for you?</p>
       <div class="yt-answers" data-sc="0">
-        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> There is no difference &mdash; all AI use is cheating in school</button>
+        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> There is no difference: all AI use is cheating in school</button>
         <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">B</span> Using AI to brainstorm or get unstuck is a tool skill. Submitting AI writing as your own thinking is misrepresentation.</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">C</span> It depends whether the teacher can detect it</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">D</span> If you edit the AI&rsquo;s writing, it becomes your own work</button>
       </div>
       <div class="yt-debrief" id="db-0">
         <p class="yt-debrief-label">The key distinction</p>
-        <p>AI is a tool &mdash; like a dictionary or a calculator. Using it to brainstorm, get unstuck, or understand a concept is a legitimate skill. Submitting AI-generated text as your own thinking is misrepresentation &mdash; the assignment is testing your analysis, not your ability to prompt an AI. Most schools are updating their policies, but the ethical line does not move: did you do the thinking?</p>
+        <p>AI is a tool: like a dictionary or a calculator. Using it to brainstorm, get unstuck, or understand a concept is a legitimate skill. Submitting AI-generated text as your own thinking is misrepresentation: the assignment is testing your analysis, not your ability to prompt an AI. Most schools are updating their policies, but the ethical line does not move: did you do the thinking?</p>
       </div>
       <button class="yt-next" id="next-0">Next scenario &rarr;</button>
     </div>
@@ -93,18 +114,18 @@
     <div class="yt-scenario-body">
       <h2 class="yt-scenario-title">The deepfake in the group chat</h2>
       <div class="yt-story">
-        <p>A video circulated in a school group chat showing the principal saying something embarrassing. It looked completely real. Students who shared it faced consequences &mdash; even though they didn&rsquo;t create it. An AI image tool made it in under five minutes.</p>
+        <p>A video circulated in a school group chat showing the principal saying something embarrassing. It looked completely real. Students who shared it faced consequences: even though they didn&rsquo;t create it. An AI image tool made it in under five minutes.</p>
       </div>
       <p class="yt-question">What should you do before sharing something like this?</p>
       <div class="yt-answers" data-sc="1">
-        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> Share it &mdash; if it came from someone you trust, it is probably real</button>
+        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> Share it: if it came from someone you trust, it is probably real</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">B</span> Only share it if it is funny, not mean</button>
-        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">C</span> Verify before sharing &mdash; one search on CBC or CTV takes 30 seconds. Sharing is amplifying. Your name goes on it.</button>
+        <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">C</span> Verify before sharing: one search on CBC or CTV takes 30 seconds. Sharing is amplifying. Your name goes on it.</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">D</span> Report it to the school, then share it yourself</button>
       </div>
       <div class="yt-debrief" id="db-1">
         <p class="yt-debrief-label">Sharing is amplifying</p>
-        <p>When you share something &mdash; even if you did not create it &mdash; your name goes on it. AI-generated images and videos can be created in minutes and look completely real. A 30-second search on CBC.ca, CTV News, or a basic Google search with &ldquo;site:cbc.ca&rdquo; can tell you whether something significant actually happened. If you cannot verify it in 30 seconds, do not share it. The original video got 4,000 shares. The correction got 80.</p>
+        <p>When you share something, even if you did not create it, your name goes on it. AI-generated images and videos can be created in minutes and look completely real. A 30-second search on CBC.ca, CTV News, or a basic Google search with &ldquo;site:cbc.ca&rdquo; can tell you whether something significant actually happened. If you cannot verify it in 30 seconds, do not share it. The original video got 4,000 shares. The correction got 80.</p>
       </div>
       <button class="yt-next" id="next-1">Next scenario &rarr;</button>
     </div>
@@ -130,7 +151,7 @@
       </div>
       <div class="yt-debrief" id="db-2">
         <p class="yt-debrief-label">The equity angle</p>
-        <p>AI accessibility tools &mdash; text-to-speech, translation, real-time captioning, image description &mdash; remove barriers that have always existed for some learners. This is one of the most meaningful applications of AI: not replacing human capability, but giving everyone access to the same information regardless of how their brain processes it. The student&rsquo;s reading comprehension was never the issue. The format was.</p>
+        <p>AI accessibility tools, text-to-speech, translation, real-time captioning, image description, remove barriers that have always existed for some learners. This is one of the most meaningful applications of AI: not replacing human capability, but giving everyone access to the same information regardless of how their brain processes it. The student&rsquo;s reading comprehension was never the issue. The format was.</p>
       </div>
       <button class="yt-next" id="next-2">Next scenario &rarr;</button>
     </div>
@@ -149,14 +170,14 @@
       </div>
       <p class="yt-question">What is the correct response?</p>
       <div class="yt-answers" data-sc="3">
-        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> Transfer the money first &mdash; you can sort it out later</button>
+        <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">A</span> Transfer the money first: you can sort it out later</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">B</span> Ask the caller questions only your dad would know</button>
         <button class="yt-answer" data-correct="true"><span class="yt-letter" aria-hidden="true">C</span> Hang up and call back on a known number. Real emergencies will still be emergencies in 60 seconds.</button>
         <button class="yt-answer" data-correct="false"><span class="yt-letter" aria-hidden="true">D</span> Ask your parent to send a photo to prove who they are</button>
       </div>
       <div class="yt-debrief" id="db-3">
         <p class="yt-debrief-label">The voice clone rule</p>
-        <p>AI voice cloning can recreate anyone&rsquo;s voice from a few minutes of audio &mdash; and social media gives scammers a library of recordings to work from. The voice sounding real proves nothing. The correct response is always: hang up, call back on a number you already have saved. A real emergency will still be a real emergency in 60 seconds. Anyone who says there is no time to verify is using urgency as a weapon.</p>
+        <p>AI voice cloning can recreate anyone&rsquo;s voice from a few minutes of audio: and social media gives scammers a library of recordings to work from. The voice sounding real proves nothing. The correct response is always: hang up, call back on a number you already have saved. A real emergency will still be a real emergency in 60 seconds. Anyone who says there is no time to verify is using urgency as a weapon.</p>
       </div>
       <button class="yt-next" id="next-3">See how you did &rarr;</button>
     </div>
@@ -165,15 +186,15 @@
   <!-- Results -->
   <div class="yt-results" id="results" role="region" aria-label="Your results">
     <p class="yt-score" id="score-line"></p>
-    <p class="yt-score-sub">First-try answers. The point was never the score &mdash; it&rsquo;s that you can now name what&rsquo;s happening when AI shows up in real life.</p>
+    <p class="yt-score-sub">First-try answers. The point was never the score: it&rsquo;s that you can now name what&rsquo;s happening when AI shows up in real life.</p>
   </div>
 
   <div class="yt-takeaway">
     <h2>The four things worth keeping</h2>
     <ul>
-      <li>Did you do the thinking? That&rsquo;s the line between AI as a tool and AI doing your work &mdash; and it doesn&rsquo;t move when the policy does.</li>
-      <li>Sharing is amplifying. Verify before you share &mdash; 30 seconds on CBC or CTV. Your name goes on everything you forward.</li>
-      <li>AI sounds confident even when it&rsquo;s wrong. Confidence is not accuracy &mdash; check anything that matters.</li>
+      <li>Did you do the thinking? That&rsquo;s the line between AI as a tool and AI doing your work: and it doesn&rsquo;t move when the policy does.</li>
+      <li>Sharing is amplifying. Verify before you share: 30 seconds on CBC or CTV. Your name goes on everything you forward.</li>
+      <li>AI sounds confident even when it&rsquo;s wrong. Confidence is not accuracy: check anything that matters.</li>
       <li>The voice clone rule: hang up, call back on a number you already have. A real emergency will still be one in 60 seconds.</li>
     </ul>
   </div>
@@ -189,7 +210,7 @@
       <li class="yt-card">
         <span class="yt-card-tag">The attention economy</span>
         <h3><a href="module-ads.html">Who&rsquo;s Paying for Your Attention?</a></h3>
-        <p>If the app is free, someone else is paying &mdash; and what they&rsquo;re buying is your attention.</p>
+        <p>If the app is free, someone else is paying: and what they&rsquo;re buying is your attention.</p>
       </li>
     </ul>
   </div>
@@ -197,6 +218,18 @@
   <nav class="yt-footnav" aria-label="Module navigation">
     <a href="index.html">&larr; All youth modules</a>
   </nav>
+
+
+  <section aria-labelledby="youth-help-h" class="youth-help dcc-help-box">
+<h2 id="youth-help-h" tabindex="-1">Get help now</h2>
+<p>You do not have to handle threats, pressure or heavy feelings alone.</p>
+<ul>
+<li>Kids Help Phone, 24/7 and confidential: call <a href="tel:18006686868">1-800-668-6868</a> or text CONNECT to <a href="sms:686868">686868</a>.</li>
+<li>Someone threatening to share an image: <a href="https://needhelpnow.ca/" rel="noopener">NeedHelpNow.ca</a>.</li>
+<li>Report online exploitation or image threats: <a href="https://cybertip.ca" rel="noopener noreferrer">Cybertip.ca</a>.</li>
+<li>In danger right now? <a href="tel:911">Call 911</a>.</li>
+</ul>
+</section>
 
 </main>
 
@@ -207,26 +240,14 @@
       <a href="../index.html">Main site</a>
       <a href="../privacy.html">Privacy</a>
     </nav>
-    <p>Digital Confidence Centre &middot; Free for everyone, always &middot; Canada</p>
+    <p>Digital Confidence Centre · Two Birds Innovation · Canada</p>
   </div>
 </footer>
 
 <script>
   (function () {
-    // theme toggle
-    var btn = document.getElementById("theme-btn");
-    function syncTheme() {
-      var dark = document.documentElement.getAttribute("data-theme") === "dark";
-      btn.textContent = dark ? "Light mode" : "Dark mode";
-      btn.setAttribute("aria-pressed", dark ? "true" : "false");
-    }
-    btn.addEventListener("click", function () {
-      var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      document.documentElement.setAttribute("data-theme", next);
-      try { localStorage.setItem("dccv2-theme", next); } catch (e) {}
-      syncTheme();
-    });
-    syncTheme();
+
+
 
     // scenario engine
     var TOTAL = 4;
@@ -285,5 +306,6 @@
   })();
 </script>
 
+<script src="../js/dcc.js"></script>
 </body>
 </html>

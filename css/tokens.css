@@ -1,41 +1,4 @@
-/* ============================================================================
-   DCC v2 Design Tokens — Trust Blue theme  ·  Fable pass (2026-07-03)
-   ----------------------------------------------------------------------------
-   Built against the LOCKED brief (quality/DCC-FABLE-BUILD-BRIEF-2026-07-03.md).
-   Deep blue authority/safety anchor (FINRA, Canada.ca) carrying DCC's warm,
-   plain-Canadian voice. Same token NAMES as the live Warm Hearth system
-   (css/tokens.css) so this is a re-skin, not a parallel vocabulary.
-
-   Fonts are the existing self-hosted pair (Merriweather + Source Sans 3,
-   SIL OFL — fonts/LICENSE-OFL.txt), referenced from the repo root.
-
-   --------------------------------------------------------------------------
-   VERIFIED WCAG 2.2 AA CONTRAST (computed 2026-07-03)
-   --------------------------------------------------------------------------
-   LIGHT THEME
-     text        #1C2733 on bg      #F8F9FB  → 14.9:1  (AAA)
-     text        #1C2733 on surface #FFFFFF  → 15.6:1  (AAA)
-     text-light  #435463 on bg      #F8F9FB  →  7.4:1  (AAA)
-     primary     #1D4E89 on white            →  8.4:1  (AAA)
-     white       on primary #1D4E89          →  8.4:1  (AAA)  ← buttons
-     link        #1D4E89 on bg #F8F9FB       →  8.0:1  (AAA)
-     error       #B42318 on white            →  6.5:1  (AA+)
-     warning-deep #7A5800 on #FFF8E1         →  6.1:1  (AA+)
-     success-deep #1B5E20 on #E8F5E9         →  7.0:1  (AAA)
-     accent-deep #7A4A00 on #FDF3E3          →  6.6:1  (AA+)
-   DARK THEME
-     text        #ECF1F6 on bg      #10171F  → 15.8:1  (AAA)
-     text        #ECF1F6 on surface #1A2430  → 13.7:1  (AAA)
-     text-light  #ADBDCB on surface #1A2430  →  8.2:1  (AAA)
-     link/primary #7FB3E8 on bg #10171F      →  8.2:1  (AAA)
-     white       on button #1D4E89           →  8.4:1  (AAA)
-     warning-deep #F5D48A on #3A2F10         →  8.9:1  (AAA)
-     success-deep #A5D6A7 on #12301A         →  9.3:1  (AAA)
-     error text  #F5A9A0 on #10171F          →  9.0:1  (AAA)
-   Brief rule enforced: NO light-grey/light-blue text on cream or white.
-   The lightest text token on a light surface is #435463 (7.4:1).
-   ========================================================================== */
-
+/* Crisp Hearth: current tokens. See DESIGN-SYSTEM.md. */
 /* --- Self-hosted fonts (reuse repo copies — paths relative to this file) -- */
 @font-face {
   font-family: 'Merriweather';
@@ -115,7 +78,7 @@ html.dyslexic-font body, body.dyslexic-font {
   /* --- Colour: structure --------------------------------------------------- */
   --color-border-subtle:   #E3EAF2; /* Structural hairline divider */
   --color-border:          #CFD9E6; /* Resting card perimeter (1px crisp edge) */
-  --color-border-strong:   #94A7BE; /* Interactive input & high-visibility boundary (3.1:1 UI contrast) */
+  --color-border-strong:   #7186A0; /* Input boundary: 3.74:1 on white, 3.54:1 on page background. */
   --color-divider:         #E3EAF2;
 
   /* --- Colour: state (Semantic Layering) ----------------------------------- */
@@ -150,7 +113,7 @@ html.dyslexic-font body, body.dyslexic-font {
   /* --- Typography: size scale (senior-first) ------------------------------- */
   --font-size-base:        19px;  /* overridden by A− / A / A+ classes below */
   --font-size-sm:          16px;  /* absolute minimum */
-  --font-size-caption:     15px;  /* meta only */
+  --font-size-caption:     16px;  /* meta only */
 
   --font-size-h1:          clamp(30px, 2.4vw + 20px, 38px);
   --font-size-h2:          clamp(24px, 1.6vw + 18px, 28px);
@@ -264,9 +227,10 @@ html[data-theme="dark"] {
   --color-text-link-hover: #A3C9F0;
 
   --color-border:          #33445A;
-  --color-border-strong:   #4A5E77;
+  --color-border-strong:   #7186A0; /* 3.43:1 on dark surface-alt. */
   --color-divider:         #33445A;
 
+  --color-success:         #81C784;
   --color-success-light:   #12301A;
   --color-success-deep:    #A5D6A7;
   --color-error:           #F5A9A0;
@@ -314,3 +278,84 @@ html[data-theme="dark"] {
 html.text-size-s { --font-size-base: 18px; }
 html.text-size-m { --font-size-base: 21px; }
 html.text-size-l { --font-size-base: 24px; }
+html.text-size-xl { --font-size-base: 28px; }
+
+:root {
+  --color-bg: #FAF8F5;
+  --color-surface: #FFFFFF;
+  --color-surface-elevated: #FFFFFF;
+  --color-surface-alt: #F1EFEA;
+  --color-surface-primary: #EBF5F2;
+  --color-surface-warm: #FDF1E6;
+  --color-primary: #176359;
+  --color-primary-hover: #124F47;
+  --color-primary-active: #0D3D36;
+  --color-primary-light: #EBF5F2;
+  --color-primary-contrast: #FFFFFF;
+  --color-accent: #E8842C;
+  --color-accent-strong: #B24C16;
+  --color-accent-hover: #8F3B0F;
+  --color-accent-active: #7C330C;
+  --color-accent-light: #FDF1E6;
+  --color-accent-deep: #7C330C;
+  --color-text: #1A2220;
+  --color-text-light: #4A5652;
+  --color-text-link: #176359;
+  --color-text-link-hover: #124F47;
+  --color-border: #DCE3DF;
+  --color-border-subtle: #DCE3DF;
+  --color-border-strong: #6F7F7A;
+  --color-divider: #DCE3DF;
+  --color-btn-primary-bg: #B24C16;
+  --color-btn-primary-hover: #8F3B0F;
+  --color-btn-primary-text: #FFFFFF;
+  --color-focus: #9A5B00;
+  --color-info: #176359;
+  --color-info-light: #EBF5F2;
+  --font-body: 'Source Sans 3', system-ui, sans-serif;
+  --font-display: 'Merriweather', Georgia, serif;
+  --font-size-h1: clamp(1.875rem, 2.8vw + 1rem, 2.625rem);
+  --font-size-h2: clamp(1.5rem, 1.8vw + 1rem, 1.875rem);
+  --dcc-width: 70rem;
+  --dcc-measure: 65ch;
+  --dcc-target: 44px;
+  --dcc-primary-target: 56px;
+  --dcc-line: 1px;
+  --dcc-icon: 2rem;
+  --dcc-focus-width: 3px;
+  --dcc-focus-offset: 3px;
+  --focus-ring: var(--dcc-focus-width) solid var(--color-focus);
+}
+html[data-theme="dark"] {
+  --color-bg: #101817;
+  --color-surface: #182422;
+  --color-surface-elevated: #182422;
+  --color-surface-alt: #202F2C;
+  --color-surface-primary: #162E2A;
+  --color-surface-warm: #352113;
+  --color-primary: #6CD4C3;
+  --color-primary-hover: #8BE0D2;
+  --color-primary-active: #8BE0D2;
+  --color-primary-light: #162E2A;
+  --color-primary-contrast: #0D1A18;
+  --color-accent: #F29D63;
+  --color-accent-strong: #F29D63;
+  --color-accent-hover: #FAD5B5;
+  --color-accent-active: #FAD5B5;
+  --color-accent-light: #352113;
+  --color-accent-deep: #FAD5B5;
+  --color-text: #F2F5F3;
+  --color-text-light: #B8C7C2;
+  --color-text-link: #6CD4C3;
+  --color-text-link-hover: #8BE0D2;
+  --color-border: #2E413D;
+  --color-border-subtle: #2E413D;
+  --color-border-strong: #768D86;
+  --color-divider: #2E413D;
+  --color-btn-primary-bg: #F29D63;
+  --color-btn-primary-hover: #FAD5B5;
+  --color-btn-primary-text: #1B0F08;
+  --color-focus: #F5BA4B;
+  --color-info: #6CD4C3;
+  --color-info-light: #162E2A;
+}

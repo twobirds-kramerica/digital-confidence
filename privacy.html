@@ -21,54 +21,42 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/core.css">
   <link rel="stylesheet" href="css/pages.css">
   <link rel="stylesheet" href="css/print.css" media="print">
+<link rel="stylesheet" href="css/dcc-shared.css">
 </head>
 <body>
 
 <a class="skip-link" href="#main">Skip to main content</a>
 
-<header class="site-header">
-  <div class="container">
-    <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Digital Confidence Centre</a>
-    <span class="secure-badge"><span aria-hidden="true">🔒</span> Secure connection<span class="ca-badge" aria-label="Canadian"><svg class="ca-leaf" viewBox="490 350 3820 4130" aria-hidden="true" focusable="false"><path fill="currentColor" d="m2490 4430-45-863a95 95 0 0 1 111-98l859 151-116-320a65 65 0 0 1 20-73l941-762-212-99a65 65 0 0 1-34-79l186-572-542 115a65 65 0 0 1-73-38l-105-247-423 454a65 65 0 0 1-111-57l204-1052-327 189a65 65 0 0 1-91-27l-332-652-332 652a65 65 0 0 1-91 27l-327-189 204 1052a65 65 0 0 1-111 57l-423-454-105 247a65 65 0 0 1-73 38l-542-115 186 572a65 65 0 0 1-34 79l-212 99 941 762a65 65 0 0 1 20 73l-116 320 859-151a95 95 0 0 1 111 98l-45 863z"/></svg><span class="ca-badge-label" aria-hidden="true">Canadian</span></span></span>
-    <a class="lang-link" href="fr/privacy.html" lang="fr-CA" hreflang="fr-CA">Français</a>
-    <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">
-      <span aria-hidden="true">⚙</span> Display settings
-    </button>
-    <div class="header-tools" id="display-settings" hidden>
-      <div class="text-size-group" role="group" aria-label="Text size">
-        <span class="group-label" aria-hidden="true">Text size</span>
-        <button class="ts-btn" type="button" data-text-size="s" aria-pressed="false" aria-label="Smaller text">A−</button>
-        <button class="ts-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Standard text">A</button>
-        <button class="ts-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Larger text">A+</button>
-      </div>
-      <div class="read-group" role="group" aria-label="Read this page aloud">
-        <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">🔊 Listen to this page</button>
-        <div class="rate-group" role="group" aria-label="Reading speed">
-          <button class="ts-btn rate-btn" type="button" data-read-rate="slow" aria-pressed="false">Slower</button>
-          <button class="ts-btn rate-btn" type="button" data-read-rate="normal" aria-pressed="true">Normal</button>
-          <button class="ts-btn rate-btn" type="button" data-read-rate="fast" aria-pressed="false">Faster</button>
-        </div>
-      </div>
-      <button class="theme-btn" type="button" data-theme-toggle aria-pressed="false">🌙 Dark mode</button>
-      <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">👓 Dyslexia-friendly font</button>
-    </div>
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand " href="index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Digital Confidence Centre</span></a>
+  <nav class="dcc-nav" aria-label="Main">
+   <a href="index.html">Home</a><a href="index.html#lessons">Lessons</a><a href="support-directory.html">Get help</a>
+   <a class="lang-link" href="fr/privacy.html" lang="fr-CA">Français</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Listen</button>
+  <div class="text-size-group" role="group" aria-label="Text size">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Standard text">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Larger text">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Largest text">A++</button>
   </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Dark mode</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Display</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Reading font</button>
+   <div class="rate-group" role="group" aria-label="Reading speed">
+    <button class="ts-btn" type="button" data-read-rate="slow">Slower</button><button class="ts-btn" type="button" data-read-rate="normal">Normal</button><button class="ts-btn" type="button" data-read-rate="fast">Faster</button>
+   </div>
+  </div>
+ </div>
 </header>
 
-<nav class="primary-nav" aria-label="Lesson sections">
-  <div class="container">
-    <a href="index.html">All lessons</a>
-    <a href="index.html#everyday-confidence">Everyday confidence</a>
-    <a href="index.html#protect-money">Protect your money</a>
-    <a href="for-families.html">For families</a>
-    <a href="support-directory.html">Get help</a>
-    <a href="final-quiz.html">Final assessment</a>
-  </div>
-</nav>
+
 
 <nav class="breadcrumbs" aria-label="Breadcrumb">
   <div class="container">
@@ -90,118 +78,27 @@
       This is a draft policy and is not legal advice. It is published so you can see how it reads and works. A licensed Ontario lawyer should review it before anyone relies on it.</p>
     </div>
 
-    <p>This Privacy Policy explains how Two Birds Innovation ("Two Birds", "we", "us", "our"), based in St. Thomas, Ontario, Canada, handles information in connection with our websites and free digital products, including the Digital Confidence Centre (a free digital-literacy and scam-safety web tool), our job-search tool, and other static web tools we publish (together, the "Products").</p>
-    <p>We built these Products to be <strong>minimal-data by design</strong>. In plain terms: we try to collect as little information as possible, and most of our Products collect no personal information about you at all. This policy is written to be consistent with Canada's federal Personal Information Protection and Electronic Documents Act (PIPEDA) and applicable Ontario law.</p>
+    <p>This policy explains what the Digital Confidence Centre, a free web tool from Two Birds Innovation in St. Thomas, Ontario, does with information. It covers this site only.</p>
 
     <div class="story-block">
       <span class="story-label">Plain Language Summary</span>
-      <p>The Digital Confidence Centre has no accounts and no login. We do not sell, rent, or trade your information, ever. We do not run third-party ad networks. Where we measure how the site is used, we use privacy-respecting analytics that only run if you agree. Some optional features (a feedback form, or an optional email sign-up) collect a little information, and only if you choose to use them. Anything a tool saves in your own browser stays on your device.</p>
+      <p>There are no accounts, no ads, no analytics and no tracking cookies. Your progress stays in your own browser. Information is sent to us only if you send feedback or join the beta test.</p>
     </div>
 
     <section class="legal-section">
-      <h2>1. Summary (the short version)</h2>
+      <h2>1. The short version</h2>
       <ul>
-        <li>The Digital Confidence Centre has <strong>no accounts and no login</strong>, and does not require you to give us personal information to use it.</li>
-        <li>We do <strong>not</strong> sell, rent, or trade your information to anyone. Ever.</li>
-        <li>We do <strong>not</strong> use your information for targeted advertising, and we do <strong>not</strong> run third-party ad networks on our Products.</li>
-        <li>Where we measure how our Products are used, we use consent-gated analytics (Google Analytics 4, on older Digital Confidence Centre pages only) that only run after you agree. See Section 4.</li>
-        <li>Some Products offer an <strong>optional</strong> email sign-up or feedback form. These are opt-in only, and you can unsubscribe or ask us to delete your data at any time. See Section 5.</li>
-        <li>Data that stays <strong>on your own device</strong> (such as browser local storage used to remember your progress, your city, or your preferences) is not sent to us.</li>
+        <li>No accounts and no login. You can use every lesson without giving us your name or email.</li>
+        <li>No advertising, no analytics and no tracking cookies on the current site.</li>
+        <li>Your progress and settings are saved in your own browser.</li>
+        <li>Something is sent to us only if you send feedback, or if you joined the beta test.</li>
+        <li>We never sell, rent or trade your information.</li>
       </ul>
     </section>
-
     <section class="legal-section">
-      <h2>2. What we do NOT collect</h2>
-      <p>Across the Digital Confidence Centre and our other static web tools, we do <strong>not</strong>:</p>
-      <ul>
-        <li>create user accounts, profiles, or logins;</li>
-        <li>require your name, address, phone number, date of birth, or government identifiers;</li>
-        <li>collect payment or financial information (our free Products are free, there is nothing to pay);</li>
-        <li>require you to sign in with Google, Facebook, or any other identity provider;</li>
-        <li>sell, rent, license, or trade any information about you;</li>
-        <li>use your information to target ads to you, or allow third parties to do so on our Products;</li>
-        <li>build advertising or tracking profiles about you.</li>
-      </ul>
-      <p>Where a specific Product does collect something (for example, an optional email address you choose to provide, see Section 5), that collection is described in this policy, and you are told about it at the point where you provide it.</p>
-    </section>
-
-    <section class="legal-section">
-      <h2>3. Information we may handle, and why</h2>
-      <p>We keep the categories of information we handle deliberately small:</p>
-      <ul>
-        <li><strong>Consent-gated usage data</strong> (non-identifying counts and trends, such as which pages are visited and which device types are used) via privacy-respecting analytics that only run after you agree. We handle it to understand which tools are useful and to improve them.</li>
-        <li><strong>Technical/server data</strong> (standard information your browser and our hosting provider exchange to serve a page, such as an IP address at the network layer, timestamp, and requested file). We do not use this to identify individuals; it is handled by our hosting and content-delivery providers to deliver the site, keep it available, and protect it from abuse.</li>
-        <li><strong>Optional email address</strong>, only if you choose to submit it through an opt-in form, so we can send you the specific thing you asked for. Basis: express opt-in consent (see Section 5).</li>
-        <li><strong>On-device data (local storage)</strong>: your progress, answers, city, and preferences that a tool saves in your own browser. This stays on your device and is not transmitted to us.</li>
-      </ul>
-      <p>We do <strong>not</strong> combine these categories to identify you, and we do <strong>not</strong> attempt to re-identify aggregate analytics data.</p>
-    </section>
-
-    <section class="legal-section">
-      <h2>4. Analytics (older pages only, consent-gated)</h2>
-      <p>To understand whether our free Products are actually helping people, we measure very little. The current Digital Confidence Centre pages load no analytics tools. Some older pages (addresses containing /classic/) can load the tool below, and only <strong>after you agree</strong> through the consent banner:</p>
-      <ul>
-        <li><strong>Google Analytics 4</strong>: aggregate page views, general device types, and usage trends. It does not load unless you grant analytics consent, and you can decline.</li>
-      </ul>
-      <p>This tool is configured to measure trends in the aggregate, not to build a profile of you as an individual. We do not use it to sell data or to serve targeted ads. If and when we add, remove, or change an analytics tool, we will update this section.</p>
-    </section>
-
-    <section class="legal-section">
-      <h2>5. Optional email capture and feedback (opt-in only)</h2>
-      <p>Some Products include an <strong>optional</strong> form where you can choose to give us your email address (for example, to receive programme updates), or a feedback form where you can send us a comment or suggestion. If you use one of these forms:</p>
-      <ul>
-        <li>Giving your email or feedback is <strong>entirely optional</strong>. The Product still works without it.</li>
-        <li>We use what you submit <strong>only</strong> for the specific purpose stated on the form.</li>
-        <li>We do <strong>not</strong> sell or share it, and we do <strong>not</strong> add you to unrelated mailing lists.</li>
-        <li>You can <strong>unsubscribe or ask us to delete it at any time</strong>, using the unsubscribe option in any message or by contacting us (Section 12).</li>
-        <li>Emails and feedback you submit are processed by our form provider, Formspree, which may store data outside Canada.</li>
-      </ul>
-      <p>If a Product does not show a form, then that Product does not collect your email or feedback.</p>
-    </section>
-
-    <section class="legal-section">
-      <h2>6. Consent</h2>
-      <p>Under PIPEDA, we rely on consent appropriate to the sensitivity of the information:</p>
-      <ul>
-        <li><strong>Express (opt-in) consent</strong> for anything you actively submit, such as an optional email address or feedback (Section 5), and for the consent-gated analytics in Section 4.</li>
-        <li><strong>Implied consent</strong> for the standard technical data needed to serve a web page, where the purpose is one a reasonable person would consider appropriate.</li>
-      </ul>
-      <p>You can withdraw consent at any time (subject to legal or contractual limits), for example by declining or clearing analytics consent, unsubscribing, asking us to delete an optional email, or clearing your browser's local storage. To withdraw consent, contact us (Section 12). Withdrawing consent will not affect the lawfulness of anything done before you withdrew it.</p>
-      <p>We do <strong>not</strong> require you to consent to the collection, use, or disclosure of information beyond what is needed to provide a Product, as a condition of using that Product.</p>
-    </section>
-
-    <section class="legal-section">
-      <h2>7. How we use information</h2>
-      <p>We use the limited information described above only to:</p>
-      <ul>
-        <li>deliver, host, and secure the Products;</li>
-        <li>understand, in the aggregate, how the Products are used, so we can improve them;</li>
-        <li>respond to you and provide anything you specifically requested (for example, via an optional email or feedback form);</li>
-        <li>comply with legal obligations.</li>
-      </ul>
-      <p>We do <strong>not</strong> use information for automated decision-making that produces legal or similarly significant effects about you.</p>
-    </section>
-
-    <section class="legal-section">
-      <h2>8. Disclosure and service providers</h2>
-      <p>We do <strong>not sell</strong> your information and we do <strong>not</strong> disclose it for anyone else's independent marketing. We rely on a small number of reputable service providers ("processors") to operate the Products:</p>
-      <ul>
-        <li><strong>Hosting / static site delivery:</strong> GitHub Pages serves the website files.</li>
-        <li><strong>Analytics:</strong> Google Analytics 4 (older pages only, consent-gated, see Section 4).</li>
-        <li><strong>Email / form handling (only where an optional form exists):</strong> Formspree (see Section 5).</li>
-      </ul>
-      <p>Each provider only handles the information needed to perform its function, and is expected to protect it with safeguards comparable to those in this policy. We may also disclose information if required by law (for example, in response to a valid legal request), or to protect the rights, safety, or property of Two Birds, our users, or the public.</p>
-      <h3>Storage outside Canada</h3>
-      <p>Some providers may store or process data outside Canada (for example, in the United States). When data is handled outside Canada, it may be subject to the laws of that country, including lawful access by foreign courts, law enforcement, or government agencies. We choose providers we consider reputable and, where practical, prefer configurations that keep data in Canada.</p>
-    </section>
-
-    <section class="legal-section">
-      <h2>9. Cookies and local storage</h2>
-      <ul>
-        <li>Our static Products aim to be cookie-light. Analytics cookies are only set after you grant analytics consent.</li>
-        <li>Some tools use browser local storage on your own device to remember your progress, answers, city, or preferences. This stays on your device and is not transmitted to us. You can save it, restore it, or clear it any time using the tool below, or through your browser settings.</li>
-      </ul>
-      <p>You can control or block cookies through your browser settings. Blocking cookies will not stop our core static tools from working, though it may affect features that rely on remembering your on-device preferences.</p>
+      <h2>2. What stays on your device</h2>
+      <p>Your browser's local storage keeps your lesson progress, quiz results, the name you type for a certificate, your text size, colour, font and reading-speed choices, and the province you pick for local help. We do not receive any of it. Clearing your browser data deletes it.</p>
+      <p>On the Get help page you can type a postal code or choose "Use my location". Your browser asks first. The province is worked out on your device, and your location is not sent anywhere.</p>
 
       <div class="story-block data-manager" id="manage-my-data">
         <span class="story-label">Manage the data saved on this device</span>
@@ -215,66 +112,52 @@
         <p class="data-manager-status" id="dcc-data-status" role="status" aria-live="polite"></p>
       </div>
     </section>
-
     <section class="legal-section">
-      <h2>10. Data retention</h2>
+      <h2>3. If you send feedback</h2>
+      <p>The feedback button sends what you wrote to a service we run on Cloudflare. It also sends: the address and title of the page you were on, the page you came from, your type of device and browser, your screen size and scroll position, your browser language, the time, and whether your browser offers voice typing. No email address is asked for, and feedback is one-way.</p>
+      <p>We keep feedback for 180 days. To limit abuse, the service notes your IP address for about an hour. It is not stored with your message. If sending fails, a copy stays in your browser.</p>
+      <p>If you use voice typing, your browser turns your speech into text. Some browsers do that by sending the audio to the company that makes the browser.</p>
+    </section>
+    <section class="legal-section">
+      <h2>4. If you joined the beta test</h2>
+      <p>This applies only if you opened the site with a beta tester link.</p>
       <ul>
-        <li><strong>Analytics</strong> are retained only in non-identifying, aggregate form, for as long as it is useful to understand usage trends, in line with the retention period of the analytics tool in use.</li>
-        <li><strong>Standard server logs</strong> are retained by our hosting provider for a limited period for security and operations, then discarded, according to that provider's practices.</li>
-        <li><strong>Optional email addresses and feedback</strong> are retained only until you unsubscribe or ask us to delete them, or until they are no longer needed for the purpose you gave them for, whichever comes first.</li>
-        <li><strong>On-device local storage</strong> is retained on your device until you clear it.</li>
-      </ul>
-      <p>We do not keep personal information longer than necessary for the purpose it was collected for, or as required by law.</p>
-    </section>
-
-    <section class="legal-section">
-      <h2>11. Security</h2>
-      <p>We take reasonable steps to protect information appropriate to its sensitivity, including serving Products over encrypted connections (HTTPS), minimizing what we collect in the first place, relying on reputable hosting and form providers with their own security safeguards, and limiting who can access any optional email data we do hold.</p>
-      <p>No method of transmission or storage is completely secure, and we cannot guarantee absolute security. If we ever become aware of a privacy breach that creates a real risk of significant harm, we will respond in accordance with our obligations under PIPEDA, which may include notifying affected individuals and the Office of the Privacy Commissioner of Canada.</p>
-    </section>
-
-    <section class="legal-section">
-      <h2>12. Your rights: access, correction, and questions</h2>
-      <p>Subject to legal limits, you have the right to ask what personal information we hold about you (in most cases, for our static tools, the answer is "none"), to access it, to correct it if it is inaccurate, to withdraw consent or ask us to delete an optional email you provided, and to ask how your information has been used or disclosed.</p>
-      <p>To make a request, contact our privacy contact:</p>
-      <p><strong>Aaron Patzalek, Two Birds Innovation</strong><br>
-      Contact: <a href="https://twobirds-kramerica.github.io/two-birds-innovation/consulting.html">contact form</a><br>
-      St. Thomas, Ontario, Canada</p>
-      <p>We will respond within the timeframe required by PIPEDA (generally 30 days), and will let you know if we need more time or cannot fulfill a request (with reasons). If you are not satisfied with our response, you may contact the Office of the Privacy Commissioner of Canada (<a href="https://www.priv.gc.ca" target="_blank" rel="noopener noreferrer">www.priv.gc.ca</a>).</p>
-    </section>
-
-    <section class="legal-section">
-      <h2>13. Younger users</h2>
-      <p>The Digital Confidence Centre is designed to be safe for a wide audience, including seniors and youth.</p>
-      <ul>
-        <li>For youth users of the Digital Confidence Centre and our other free tools: we do not require personal information, do not create accounts, and do not run targeted advertising. There is nothing to sign up for and nothing that profiles a young person.</li>
-        <li>We do not knowingly collect personal information from children. If a Product offers an optional email form, it is not directed at children, and we ask that anyone under the age of majority in Ontario not submit personal information without a parent or guardian's involvement.</li>
-        <li>If you believe a child has provided us personal information and you would like it removed, contact us (Section 12) and we will delete it.</li>
+        <li>A first name and email address are optional. They are kept in your browser. Your email address is not sent to us. Your browser turns it into a code, and only the code is sent.</li>
+        <li>If you type a first name, it is attached to the feedback you send, along with the code.</li>
+        <li>If you answer the "how confident do you feel" questions, your answer, the lesson, the language, the time, a random number for your device and the email code (if any) are sent to a database we run on Cloudflare. We keep these until the testing results are no longer needed, or until you ask us to delete them.</li>
       </ul>
     </section>
-
     <section class="legal-section">
-      <h2>14. Which laws apply</h2>
+      <h2>5. Read aloud</h2>
+      <p>Read aloud uses the voices built into your browser or device. Some of those voices work online, which means the company that provides the voice receives the text being read. We do not receive anything.</p>
+    </section>
+    <section class="legal-section">
+      <h2>6. Older pages, links and email</h2>
+      <p>Some older pages may load Google Analytics 4 only after you agree through the consent banner. The current site does not load analytics.</p>
+      <p>An older copy of the site is still online at addresses containing "/classic/". Some of those pages have sign-up or feedback forms that are sent to Formspree, a form company that stores data outside Canada. Nothing is sent from those forms unless you submit them.</p>
+      <p>Links to other sites follow those sites' own privacy policies.</p>
+    </section>
+    <section class="legal-section">
+      <h2>7. Who else is involved</h2>
       <ul>
-        <li>Two Birds Innovation is based in St. Thomas, Ontario, Canada, and operates under Canadian federal and Ontario provincial law.</li>
-        <li>Our handling of personal information in the course of commercial activity is governed primarily by Canada's PIPEDA.</li>
-        <li>Depending on the activity, other laws may apply, such as Canada's Anti-Spam Legislation (CASL) for any commercial electronic messages (for example, an optional email you opt into).</li>
-        <li>If you access our Products from outside Canada, you understand your information will be handled as described in this policy and under Canadian law.</li>
+        <li><strong>GitHub Pages</strong> serves the website. Like any web host, it receives your IP address and the files you request, and keeps logs under its own practices.</li>
+        <li><strong>Cloudflare</strong> runs the feedback and beta services.</li>
+        <li><strong>Formspree</strong> handles the forms on the older pages.</li>
       </ul>
+      <p>These companies may store or process information outside Canada, for example in the United States, where it is subject to local law. We may also disclose information if the law requires it.</p>
     </section>
-
     <section class="legal-section">
-      <h2>15. Changes to this policy</h2>
-      <p>We may update this Privacy Policy from time to time (for example, if we change an analytics tool or add an optional feature). When we do, we will change the "Last updated" date at the top. Material changes will be highlighted on the affected Product where practical. Your continued use of a Product after an update means you accept the revised policy.</p>
+      <h2>8. Consent and your rights</h2>
+      <p>Sending feedback or joining the beta is your choice. You can ask what we hold about you, ask us to correct or delete it, or withdraw your consent. Contact us below. We reply within the time set by Canada's privacy law (PIPEDA), generally 30 days. If you are not satisfied, you can contact the Office of the Privacy Commissioner of Canada at <a href="https://www.priv.gc.ca" target="_blank" rel="noopener noreferrer">www.priv.gc.ca</a>.</p>
     </section>
-
     <section class="legal-section">
-      <h2>16. Contact</h2>
-      <p><strong>Two Birds Innovation</strong><br>
-      Attn: Aaron Patzalek, Privacy Contact<br>
-      Contact: <a href="https://twobirds-kramerica.github.io/two-birds-innovation/consulting.html">contact form</a><br>
-      St. Thomas, Ontario, Canada</p>
-      <p>Questions, access requests, corrections, or complaints about privacy can all be sent to the address above. We take them seriously and will respond promptly.</p>
+      <h2>9. Children</h2>
+      <p>The site asks for no personal information to use it. Please do not send us a child's personal information. If you think a child has, contact us and we will delete it.</p>
+    </section>
+    <section class="legal-section">
+      <h2>10. Changes and contact</h2>
+      <p>If what the site does changes, we will change this page and the date at the top.</p>
+      <p><strong>Privacy Contact, Two Birds Innovation</strong><br>St. Thomas, Ontario, Canada<br>Website: <a href="https://twobirds-kramerica.github.io/digital-confidence/">Digital Confidence Centre</a></p>
     </section>
 
     <p>See also our <a href="terms.html">Terms of Service</a> and <a href="disclaimer.html">Disclaimer</a>.</p>
@@ -293,6 +176,7 @@
     <p>Digital Confidence Centre is free to use, a community initiative by Two Birds Innovation, a Canadian company, to help Canadian adults stay safe and connected online. No account, no tracking, no sales calls.</p>
     <p class="scope-note">Note: this site offers plain-language safety tips, not legal advice. If you suspect a scam, contact your bank directly.</p>
     <ul class="footer-links">
+<li><a href="final-quiz.html">Final assessment</a></li>
       <li><a href="for-families.html">For families</a></li>
       <li><a href="about.html">About us</a></li>
       <li><a href="faq.html">FAQ</a></li>
@@ -305,37 +189,6 @@
     </ul>
   </div>
 </footer>
-
-<div class="consent-bar" id="consent-bar" hidden role="region" aria-label="Privacy choices">
-  <div class="container">
-    <p>We use a small browser memory to keep the site working and remember your text size. <a href="privacy.html">Read more</a>.</p>
-    <div class="consent-actions">
-      <button class="btn btn-primary" type="button" id="consent-accept">Accept</button>
-      <button class="btn btn-secondary" type="button" id="consent-reject">Reject</button>
-      <button class="btn-quiet" type="button" id="consent-prefs-toggle" aria-expanded="false" aria-controls="consent-prefs">Preferences</button>
-    </div>
-  </div>
-  <div class="consent-prefs" id="consent-prefs" hidden>
-    <div class="container">
-      <label class="consent-option">
-        <input type="checkbox" checked disabled>
-        <span><span class="opt-name">Functional (always on)</span>
-        <p>Keeps the site working and remembers your text size.</p></span>
-      </label>
-      <label class="consent-option">
-        <input type="checkbox" id="consent-performance">
-        <span><span class="opt-name">Performance</span>
-        <p>Helps us see which lessons help most. It doesn't identify you.</p></span>
-      </label>
-      <label class="consent-option">
-        <input type="checkbox" id="consent-marketing">
-        <span><span class="opt-name">Marketing (your choice)</span>
-        <p>Helps us reach more seniors. We never sell your personal information.</p></span>
-      </label>
-      <button class="btn btn-primary" type="button" id="consent-save">Save my choices</button>
-    </div>
-  </div>
-</div>
 
 <script src="js/dcc.js"></script>
 <script src="js/readaloud-discoverable.js"></script>

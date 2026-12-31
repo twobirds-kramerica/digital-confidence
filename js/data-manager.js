@@ -22,7 +22,7 @@
      consolidation done in the same sprint, and classic/js/storage-keys.js).
      Deliberately NOT a blanket localStorage.clear() — only DCC's own keys
      are ever touched, even though this origin only ever holds DCC data. */
-  var PREFIXES = ["dc-", "dcc-", "dccv2-", "dcc_"];
+  var PREFIXES = ["dc-", "dcc-", "dccv2-", "dcc_", "ffw."];
   var EXTRA_KEYS = [
     "userName", "finalQuizUnlocked", "finalQuizScore", "finalQuizDate",
     "emailCaptured", "emailCaptureDate", "userEmail",

@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // Theme + text size before first paint (no flash). Local only, no tracking.
+    (function () {
+      var t = null, s = null;
+      try { t = localStorage.getItem("dccv2-theme"); s = localStorage.getItem("dccv2-text-size"); } catch (e) {}
+      if (!t) t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+      if (s) document.documentElement.classList.add("text-size-" + s);
+    })();
+  </script>
+  <title>Demandez de l’aide technique - Centre de confiance numérique</title>
+  <link rel="canonical" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-12-fr.html">
+  <link rel="alternate" hreflang="en-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-12.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-12-fr.html">
+  <link rel="alternate" hreflang="x-default" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-12.html">
+  <meta name="description" content="Naviguez dans les menus téléphoniques automatisés, demandez aux personnes qui vous aident de ralentir et protégez-vous contre le faux soutien technique à distance. Guide canadien gratuit.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/print.css" media="print">
+<link rel="stylesheet" href="../css/dcc-shared.css">
+</head>
+<body class="dcc-page">
+
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<!-- SHARED SHELL: header (generated from module-v2.html.tpl; identical on every page). -->
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand " href="../fr/index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Centre de confiance numérique</span></a>
+  <nav class="dcc-nav" aria-label="Navigation principale">
+   <a href="../fr/index.html">Accueil</a><a href="../fr/index.html#lessons">Leçons</a><a href="../support-directory.html">Aide (en anglais)</a>
+   <a class="lang-link" href="module-12.html" lang="en-CA">English</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Écouter</button>
+  <div class="text-size-group" role="group" aria-label="Taille du texte">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Texte standard">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Texte agrandi">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Très grand texte">A++</button>
+  </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Mode sombre</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Affichage</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Police de lecture</button>
+   <div class="rate-group" role="group" aria-label="Vitesse de lecture">
+    <button class="ts-btn" type="button" data-read-rate="slow">Plus lent</button><button class="ts-btn" type="button" data-read-rate="normal">Normale</button><button class="ts-btn" type="button" data-read-rate="fast">Plus rapide</button>
+   </div>
+  </div>
+ </div>
+</header>
+
+
+
+<nav class="breadcrumbs" aria-label="Fil d’Ariane">
+  <div class="container">
+    <ol>
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../fr/index.html#everyday-confidence">Au quotidien</a></li>
+      <li><span aria-current="page">Demandez de l’aide technique</span></li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <header class="dcc-lesson-hero">
+      <div class="dcc-lesson-meta">
+        <a class="lesson-back" href="../fr/index.html">← Retour à l’accueil</a>
+        <span class="ttc">Environ 20 min</span>
+      </div>
+      <h1>Demandez de l’aide technique</h1>
+      <p class="lead">Demandez au service à la clientèle ou à vos proches d’aller à votre rythme, et repérez les fausses offres de soutien. Vous méritez une aide claire et patiente.</p>
+      <div class="dcc-limit-note">
+        <p><strong>Règle de sécurité :</strong> Ne laissez quelqu’un voir votre écran que si vous l’avez appelé en premier à un numéro officiel, ou s’il s’agit d’un proche choisi à l’avance.</p>
+      </div>
+    </header>
+
+    <div class="dcc-lesson-paper">
+      <h2 id="start-steps">Trois étapes pour un soutien technique plus calme</h2>
+      <div class="walkthrough">
+        <h3>Gardez la maîtrise de chaque conversation d’aide</h3>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <span class="step-text"><p><strong>Demandez-leur de ralentir :</strong> Dites : « S’il vous plaît, faites une pause entre chaque étape pendant que je prends des notes. »</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <span class="step-text"><p><strong>Dépassez les robots de clavardage automatisés :</strong> Tapez « agent » ou « parler à une personne », ou utilisez le numéro de téléphone officiel indiqué sur votre facture.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <span class="step-text"><p><strong>Gardez le clavier entre vos mains :</strong> Demandez aux proches qui vous aident de pointer et d’expliquer au lieu de prendre votre appareil.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">4</span>
+          <span class="step-text"><p><strong>Refusez tout accès à distance non sollicité :</strong> Raccrochez au nez de toute personne qui vous a appelé en premier pour proposer de réparer votre appareil.</p></span>
+        </div>
+      </div>
+
+      <section class="tip-block" aria-labelledby="freehelp-h">
+        <h2 id="freehelp-h">Aide technique canadienne gratuite par téléphone</h2>
+        <ul>
+          <li><strong>2-1-1 :</strong> Composez le <strong>2-1-1</strong> partout au Canada pour trouver des cliniques d’aide technique gratuites dans les bibliothèques locales et des services communautaires.</li>
+          <li><strong>Connected Canadians :</strong> Aide technique gratuite et patiente au <strong>1-877-304-5813</strong>.</li>
+          <li><strong>Cyber-Seniors :</strong> Accompagnement gratuit par téléphone au <strong>1-844-217-3057</strong>.</li>
+        </ul>
+      </section>
+
+      <h2 id="quick-check">Petite vérification</h2>
+      <p>Touchez la réponse qui vous semble bonne. Aucun pointage n’est conservé et aucune connexion n’est requise.</p>
+    <div class="lesson-quiz">
+      <div class="quiz-q" data-correct="b">
+        <h3>1. Au téléphone, une personne du soutien technique vous demande un accès à distance à votre ordinateur pour régler un problème. Que devriez-vous faire?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Accorder l’accès si elle vous donne le nom de son entreprise et son numéro d’employé</button>
+          <button class="quiz-opt" type="button" data-answer="b">Ne jamais accorder d’accès à distance à quelqu’un qui vous a appelé sans sollicitation. Raccrochez et appelez l’entreprise directement.</button>
+          <button class="quiz-opt" type="button" data-answer="c">Autoriser l’accès pendant 10 minutes seulement et surveiller tout ce qu’elle fait</button>
+          <button class="quiz-opt" type="button" data-answer="d">Demander d’abord à un membre de la famille d’assister à l’appel</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. Si cette personne vous a appelé, raccrochez. Une vraie entreprise n’appelle jamais à l’improviste pour demander l’accès à votre appareil. Rappelez l’entreprise à son numéro officiel."
+          data-wrong="La règle est simple : n’accordez jamais d’accès à distance à quelqu’un qui vous a contacté sans sollicitation, même si la personne semble très officielle. Raccrochez et appelez l’entreprise directement à son numéro officiel."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>2. Vous êtes en attente au téléphone avec un organisme gouvernemental depuis 45 minutes. Quelle est une bonne stratégie?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Rappeler en espérant une attente plus courte</button>
+          <button class="quiz-opt" type="button" data-answer="b">Demander dès que vous avez quelqu’un en ligne : « Y a-t-il un meilleur moment pour appeler ou un moyen d’éviter cette attente? »</button>
+          <button class="quiz-opt" type="button" data-answer="c">Appeler seulement le matin. Les lignes sont toujours plus courtes.</button>
+          <button class="quiz-opt" type="button" data-answer="d">Raccrocher et utiliser le site Web à la place. Les appels téléphoniques ne fonctionnent plus.</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Bien vu. Demander directement à l’agent quels sont les meilleurs moments ou s’il existe une option de rappel vous évite l’attente la prochaine fois, et l’option de rappel vous permet de garder votre place dans la file."
+          data-wrong="Le meilleur réflexe est de demander à l’agent, une fois en ligne, s’il y a un meilleur moment pour appeler ou un moyen d’éviter l’attente, comme une option de rappel."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>3. Un membre de votre famille bien intentionné veut « réparer » votre téléphone et vous le prend des mains sans expliquer ce qu’il fait. Quelle est une réponse raisonnable?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Le laisser faire. Les proches veulent toujours notre bien.</button>
+          <button class="quiz-opt" type="button" data-answer="b">Lui demander d’expliquer ce qu’il fait et de le faire devant vous pour que vous puissiez apprendre</button>
+          <button class="quiz-opt" type="button" data-answer="c">Lui dire de ne pas y toucher et apprendre à le réparer par vous-même</button>
+          <button class="quiz-opt" type="button" data-answer="d">Verrouiller votre téléphone avec un nouveau NIP qu’il ne connaît pas</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Parfait. « Peux-tu me montrer comment faire, sans le faire à ma place? » transforme un dépannage rapide en une leçon que vous garderez pour toujours."
+          data-wrong="La réponse raisonnable est de lui demander d’expliquer et de montrer les étapes devant vous. Les meilleures personnes qui aident enseignent; chaque étape qu’elles vous montrent vous appartient ensuite."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>4. Lorsque vous parlez à un représentant du service à la clientèle qui parle très vite, une phrase utile est :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">« Je vais enregistrer cet appel. »</button>
+          <button class="quiz-opt" type="button" data-answer="b">« Veuillez ralentir, s’il vous plaît. J’ai besoin d’un moment pour noter cela. »</button>
+          <button class="quiz-opt" type="button" data-answer="c">« Pouvez-vous me transférer tout de suite à votre superviseur? »</button>
+          <button class="quiz-opt" type="button" data-answer="d">« Je vais rappeler quand quelqu’un sera avec moi. »</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Oui. Lui demander de ralentir est poli, professionnel et tout à fait dans vos droits. Les agents sont formés pour vous aider, pas pour vous presser."
+          data-wrong="La phrase la plus utile est simplement de lui demander de ralentir pour vous laisser noter. Vous avez tout à fait le droit de comprendre chaque mot avant d’accepter quoi que ce soit."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>5. Connected Canadians est :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Une entreprise payante de soutien technique pour les aînés</button>
+          <button class="quiz-opt" type="button" data-answer="b">Un service gratuit où des bénévoles formés aident les aînés canadiens avec leurs questions technologiques</button>
+          <button class="quiz-opt" type="button" data-answer="c">Un programme gouvernemental géré par Service Canada</button>
+          <button class="quiz-opt" type="button" data-answer="d">Un forfait téléphonique conçu pour les aînés</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. Connected Canadians offre du soutien technique individuel gratuit aux aînés par téléphone ou par appel vidéo : 1-877-304-5813."
+          data-wrong="Connected Canadians est un service gratuit où des bénévoles formés aident les aînés canadiens avec la technologie. Appelez le 1-877-304-5813, aucun paiement requis."></div>
+      </div>
+    </div>
+
+      <h2 id="more-detail">Plus de détails et guides étape par étape</h2>
+      <p>Ouvrez n’importe quelle section ci-dessous pour lire l’explication complète, des exemples et d’autres conseils.</p>
+      <details class="dcc-detail">
+        <summary>Vous méritez une bonne aide</summary>
+        <p>Obtenir de l’aide avec la technologie, ou au sujet d’une facture, de frais ou d’une plainte, ne devrait pas ressembler à une bataille. Pourtant, c’est parfois le cas. Vous attendez en ligne, vous appuyez sur des touches sans fin et vous avez quand même l’impression de ne pas avoir obtenu ce dont vous aviez besoin.</p>
+    <p>Cette leçon vise à changer cela. Vous avez des droits comme consommateur au Canada. Des ressources sont à votre disposition. Et vous avez le droit de demander de l’aide à votre rythme, en langage clair, jusqu’à bien comprendre ce qui se passe.</p>
+    <p>Vous méritez une bonne aide. Cette leçon vous montre comment l’obtenir.</p>
+
+    <div class="coach-block">
+      <div class="coach-body">
+        <span class="coach-label">Un mot de votre accompagnateur</span>
+        <p>Demander de l’aide avec la technologie peut sembler gênant, comme si vous deviez déjà connaître la réponse. Retenez bien ceci : le soutien technique existe parce que personne ne connaît toutes les réponses. Les personnes qui valent la peine qu’on leur parle ne vous feront jamais sentir petit parce que vous posez une question. Savoir quand et comment demander de l’aide est une compétence en soi, et c’est précisément ce que cette leçon enseigne.</p>
+      </div>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Le piège des menus automatisés</summary>
+        <p>Quand vous appelez une entreprise et que vous tombez sur un système téléphonique automatisé, parfois appelé RVI (réponse vocale interactive), vous pouvez avoir l’impression d’être pris au piège. Le système pose des questions, propose des choix et revient au début s’il ne vous comprend pas. La bonne nouvelle : la plupart des systèmes automatisés ont des sorties de secours. Il suffit de connaître les mots magiques.</p>
+
+    <h3>Les mots magiques pour joindre une vraie personne</h3>
+
+    <ul>
+      <li><strong>« Représentant »</strong> : fonctionne sur la plupart des systèmes canadiens de télécommunications, de banques et de services publics</li>
+      <li><strong>« Agent »</strong> : particulièrement efficace chez Rogers, Bell, Telus et Shaw</li>
+      <li><strong>Appuyez sur 0</strong> : la touche zéro transfère vers un téléphoniste en direct sur de nombreux systèmes</li>
+      <li><strong>« J’ai besoin d’aide »</strong> : déclenche un transfert sur certains systèmes bancaires et de services publics</li>
+      <li><strong>« Téléphoniste »</strong> (ou « Opérateur ») : une formule plus ancienne qui fonctionne encore sur de nombreuses lignes gouvernementales</li>
+      <li><strong>Appuyez sur 0 0 0</strong> : appuyer rapidement trois fois sur zéro permet de contourner certains menus tenaces</li>
+    </ul>
+
+    <div class="tip-block">
+      <span class="block-label">Avant d’appeler</span>
+      <p>Prenez en note : votre numéro de compte, le montant en question et la date à laquelle il est apparu. Avoir ces renseignements sous les yeux accélère l’appel et vous donne un ton assuré, ce qui aide vraiment. Les temps d’attente les plus courts sont généralement du mardi au jeudi, de 10 h à midi.</p>
+    </div>
+
+    <h3>La découverte de Dorothy</h3>
+
+    <p>Dorothy a appelé sa banque au sujet de frais qu’elle ne reconnaissait pas. Elle a passé 15 minutes à appuyer sur des touches avant de se rappeler de simplement dire « représentant » clairement. Elle a été mise en ligne en quelques secondes. « Je me suis sentie un peu bête de ne pas l’avoir su plus tôt, a-t-elle dit. Mais maintenant je le sais, et c’est ce qui compte. »</p>
+
+    <h3>Ressources canadiennes de recours</h3>
+
+    <p>Lorsqu’une entreprise ne règle pas votre plainte, voici qui appeler ensuite, tout à fait gratuitement :</p>
+
+    <div class="walkthrough">
+      <h3>Qui appeler quand l’entreprise ne vous aide pas</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p><strong>CPRST, Commission des plaintes relatives aux services de télécom-télévision.</strong> Pour les problèmes de téléphone, d’Internet et de câble que votre fournisseur n’a pas réglés après 30 jours. Site Web : ccts-cprst.ca. Téléphone : 1-888-221-1687. Gratuit, sans avocat, offert partout au Canada.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p><strong>OSBI, Ombudsman des services bancaires et d’investissement.</strong> Pour les problèmes bancaires ou de placement que votre banque ne règle pas. Site Web : obsi.ca. Téléphone : 1-888-451-4519. Gratuit et indépendant; les banques sont tenues de collaborer.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p><strong>Protection du consommateur de l’Ontario.</strong> Pour les achats, les contrats, la vente porte-à-porte et toute plainte de consommateur en Ontario. Site Web : consumerprotection.on.ca. Téléphone : 1-800-889-9768. Appel gratuit partout en Ontario.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p><strong>Commissariat à la protection de la vie privée du Canada.</strong> Si une entreprise utilise mal vos renseignements personnels. Site Web : priv.gc.ca. Téléphone : 1-800-282-1376.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Tenez un carnet d’appels</span>
+      <p>Gardez un petit cahier près de votre téléphone. Notez : la date, l’heure, le nom de l’entreprise, le nom de la personne à qui vous avez parlé et ce qu’elle a accepté de faire. Ce sont vos preuves si vous devez déposer un recours. Une capture d’écran d’une conversation par clavardage fonctionne aussi.</p>
+    </div>
+
+    <h3>Scénario pratique : le menu téléphonique qui tourne en boucle</h3>
+
+    <p><strong>La situation :</strong> vous appelez votre fournisseur Internet parce que votre facture a augmenté de 15 $ ce mois-ci sans préavis. Le système automatisé vous demande sans cesse d’appuyer sur 1 pour la facturation, puis revient au menu principal. Vous avez essayé trois fois.</p>
+
+    <div class="helper-note">
+      <span class="block-label">Que faire</span>
+      <p>Dites clairement le mot <strong>« représentant »</strong> dès que le message d’accueil automatisé se termine. Si cela ne fonctionne pas, appuyez deux fois sur <strong>0</strong>. Si vous n’arrivez toujours pas à passer, raccrochez et rappelez; il arrive parfois que le second essai vous mène sur un autre parcours d’acheminement. Une fois en ligne avec une personne, dites : « J’appelle au sujet d’une augmentation imprévue de 15 $ sur ma facture ce mois-ci. J’aimerais comprendre ce qui a changé. » Notez tout ce qu’elle vous dit ainsi que le nom de l’agent. Si elle dit ne pas pouvoir annuler la hausse, demandez : « Pouvez-vous me transférer à un superviseur? » Vous avez tout à fait le droit de le demander.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Surmonter les obstacles de communication</summary>
+        <p>Même lorsque vous joignez une vraie personne, l’aide peut rester frustrante. Les agents parlent parfois vite, utilisent des mots techniques ou semblent impatients. Vous pouvez vous sentir gêné de dire que vous n’avez pas compris, ou craindre de prendre trop de temps. <strong>Vous avez tout à fait le droit de leur demander de ralentir.</strong> Les agents du service à la clientèle sont formés pour vous aider, et non l’inverse.</p>
+
+    <h3>Des phrases préparées qui fonctionnent vraiment</h3>
+
+    <p>Ces formulations exactes sont polies, professionnelles et donnent des résultats. Vous pouvez les écrire sur un papillon adhésif et le garder près de votre téléphone.</p>
+
+    <ul>
+      <li><strong>Pour les faire ralentir :</strong> « Excusez-moi, pourriez-vous parler un peu plus lentement, s’il vous plaît? Je veux m’assurer de bien tout comprendre. »</li>
+      <li><strong>Pour demander un langage simple :</strong> « Pourriez-vous expliquer cela sans les termes techniques? J’ai simplement besoin de comprendre ce qui se passe en mots simples. »</li>
+      <li><strong>Pour confirmer ce que vous avez entendu :</strong> « Laissez-moi vérifier que j’ai bien compris. Vous dites que [répétez ce que vous avez compris]. Est-ce bien exact? »</li>
+      <li><strong>Pour demander du temps :</strong> « J’ai besoin d’un moment pour noter cela. Pouvez-vous attendre juste une seconde? »</li>
+      <li><strong>Pour demander un recours poliment :</strong> « J’apprécie votre aide. Serait-il possible de parler à un superviseur? Je veux simplement m’assurer d’obtenir la bonne information. »</li>
+    </ul>
+
+    <div class="helper-note">
+      <span class="block-label">Rappel de confiance</span>
+      <p>Vous ne devez à personne un appel rapide. Vous avez le droit de comprendre chaque mot de toute entente avant de dire oui. Un bon agent prendra le temps d’attendre. Un agent impatient est une bonne raison de rappeler et de parler à quelqu’un d’autre.</p>
+    </div>
+
+    <h3>Changer de moyen lorsque le téléphone ne fonctionne pas</h3>
+
+    <div class="walkthrough">
+      <h3>Autres façons d’obtenir de l’aide par écrit</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p><strong>Demandez une confirmation par courriel :</strong> « Pourriez-vous m’envoyer par courriel un résumé de ce que nous avons convenu? J’aime avoir les choses par écrit. » Cela vous protège et incite souvent les agents à faire plus attention à ce qu’ils promettent.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p><strong>Utilisez le clavardage en ligne au lieu du téléphone :</strong> beaucoup d’entreprises offrent un clavardage en direct sur leur site Web. L’avantage : tout est déjà écrit, et vous pouvez prendre tout le temps qu’il vous faut pour taper votre question sans vous sentir pressé.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p><strong>Écrivez une lettre ou un courriel officiel :</strong> pour les différends sérieux (erreurs de facturation, désaccords sur un contrat), une plainte écrite a plus de poids qu’un appel téléphonique. Les entreprises sont légalement tenues de répondre aux plaintes écrites.</p></span>
+      </div>
+    </div>
+
+    <h3>Scénario pratique : l’agent qui parle trop vite</h3>
+
+    <p><strong>La situation :</strong> vous appelez au sujet de frais mystérieux et l’agent parle très vite, emploie des sigles que vous ne connaissez pas et semble pressé. Vous dites « désolé » et acceptez quelque chose que vous n’avez pas bien compris, puis vous restez perplexe après avoir raccroché.</p>
+
+    <div class="helper-note">
+      <span class="block-label">Que faire</span>
+      <p>Pendant l’appel, arrêtez-vous et dites : « J’ai besoin d’un moment. Pourriez-vous ralentir et me réexpliquer cela en mots plus simples? Je veux être certain de comprendre avant d’accepter quoi que ce soit. » Ne vous excusez pas d’avoir besoin de clarté; c’est votre droit. Après l’appel, rappelez et dites : « J’ai parlé à quelqu’un plus tôt aujourd’hui et je ne suis pas certain d’avoir compris toutes les conditions de ce que j’ai accepté. Pourriez-vous consulter les notes de mon dossier et m’aider à comprendre? » Demandez si vous pouvez encore annuler, et faites-le rapidement. Il n’existe pas de droit automatique d’annuler tous les contrats. En Ontario, un contrat signé chez vous bénéficie d’un délai de réflexion de 10 jours, et certains autres contrats en offrent un aussi.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Gérer les proches bien intentionnés</summary>
+        <p>Avoir un membre de sa famille qui aide avec la technologie est un beau cadeau. Mais cela peut aussi créer un malaise : il va vite, il prend le contrôle, et soudain des choses ont changé sur votre téléphone sans que vous sachiez ce qui s’est passé ni comment revenir en arrière. Ce n’est pas de l’ingratitude. C’est une question d’apprentissage. Les meilleures personnes qui aident enseignent. Celles qui sont bien intentionnées mais pressées vous rendent involontairement plus dépendant.</p>
+
+    <div class="tip-block">
+      <span class="block-label">Votre phrase la plus efficace</span>
+      <p><strong>« Peux-tu me montrer comment faire, sans le faire à ma place? »</strong> Cette seule phrase change tout. Elle fait comprendre que vous voulez apprendre, pas seulement faire réparer le problème. Les personnes patientes réagiront bien. Celles qui sont impatientes risquent de soupirer, et cela vous donne aussi une indication utile.</p>
+    </div>
+
+    <h3>La règle de la pause de 5 minutes</h3>
+
+    <ul>
+      <li><strong>Quand la personne va trop vite :</strong> « Peux-tu refaire cela une fois de plus, lentement? Je veux l’essayer moi-même pour m’en souvenir la prochaine fois. »</li>
+      <li><strong>Quand elle s’apprête à prendre le relais :</strong> « Donne-moi cinq minutes pour essayer par moi-même d’abord. Si je suis bloqué après, je te demanderai. »</li>
+      <li><strong>Quand elle l’a déjà fait à votre place :</strong> « Merci. Maintenant, peux-tu me montrer comment tu as fait? Je veux pouvoir le faire moi-même la prochaine fois. »</li>
+      <li><strong>Quand elle veut modifier vos réglages :</strong> « Je préfère garder mes réglages comme je les ai choisis. Peux-tu simplement m’aider avec cette seule chose? »</li>
+    </ul>
+
+    <h3>Quand accepter de l’aide ou poser vos limites</h3>
+
+    <ul>
+      <li><strong>Acceptez de l’aide</strong> lorsque quelque chose est brisé, vous cause du stress ou que vous avez vraiment essayé sans réussir à trouver la solution. Accepter de l’aide dans ces situations est sage, pas une faiblesse.</li>
+      <li><strong>Acceptez de l’aide</strong> lorsque la personne explique ce qu’elle fait au fur et à mesure et vous invite à essayer vous-même ensuite.</li>
+      <li><strong>Posez vos limites</strong> lorsque quelqu’un veut changer vos mots de passe, vos réglages ou vos comptes « pour rendre les choses plus simples », surtout si vous ne l’avez pas demandé. Votre appareil et vos comptes vous appartiennent.</li>
+      <li><strong>Posez vos limites</strong> lorsque quelqu’un agit si vite que vous n’avez aucune idée de ce qui a changé. Demandez-lui d’annuler ce qu’il vient de faire et de recommencer lentement. C’est tout à fait raisonnable.</li>
+    </ul>
+
+    <h3>L’expérience de Margaret</h3>
+
+    <p>La fille de Margaret est venue lui rendre visite et a « mis de l’ordre » dans son iPad : elle a déplacé toutes ses applications, changé la taille du texte et créé un nouveau mot de passe. « Cela lui a pris dix minutes, a raconté Margaret. Mais il m’a fallu un mois pour me sentir à nouveau à l’aise avec mon propre appareil. » Aujourd’hui, Margaret applique la règle du « montre-moi » et sa fille est devenue une bien meilleure enseignante.</p>
+
+    <h3>Scénario pratique : le petit-fils trop rapide</h3>
+
+    <p><strong>La situation :</strong> votre petit-fils est en visite et vous propose de vous aider à installer une nouvelle application. Il touche les écrans tellement vite que vous perdez le fil, et avant que vous puissiez poser une seule question, tout est terminé. Vous lui êtes reconnaissant, mais vous ne savez pas vraiment ce qui vient de se passer.</p>
+
+    <div class="helper-note">
+      <span class="block-label">Quoi dire</span>
+      <p>« Merci d’avoir installé cela! Avant de partir, peux-tu me montrer comment tu as fait? Je veux comprendre sur quoi tu as appuyé pour savoir comment m’en servir. Pourrais-tu la supprimer et me laisser essayer de l’installer moi-même pendant que tu regardes? » La plupart des jeunes sont heureux de le faire; ils supposent simplement que les aînés veulent que la tâche soit faite, pas qu’on la leur enseigne. Le simple fait de demander change la dynamique. Vous n’êtes pas difficile. Vous êtes un bon élève.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Le soutien à distance en toute sécurité</summary>
+        <p>Il arrive qu’une personne qui vous aide sur le plan technique — un membre de la famille, une boutique informatique ou une ligne de soutien que vous avez contactée — ait besoin de voir votre écran. C’est ce qu’on appelle l’<strong>accès à distance</strong> : elle peut voir et parfois commander votre appareil depuis un autre endroit par Internet. L’accès à distance peut être tout à fait sûr. Il peut aussi servir à l’une des arnaques les plus dangereuses qui visent les aînés. La différence tient à une seule question : <strong>est-ce vous qui les avez contactés en premier?</strong></p>
+
+    <div class="walkthrough">
+      <h3>Outils légitimes de soutien à distance</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p><strong>Assistance rapide de Windows</strong> (intégrée à Windows 10 et 11). Recherchez « Assistance rapide » sur votre ordinateur Windows pour recevoir l’aide d’une personne de confiance. Vous contrôlez le début et la fin de la séance. C’est gratuit, sans téléchargement, et Microsoft ne vous demandera jamais de l’utiliser sans que vous ayez appelé.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p><strong>Partage d’écran Apple / Partage d’écran FaceTime.</strong> Sur un iPhone ou un iPad, dans FaceTime, touchez l’écran et choisissez « Partager mon écran ». L’autre personne peut voir votre écran, mais ne peut pas le commander, et vous pouvez arrêter le partage à tout moment.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p><strong>TeamViewer</strong> (pour les ordinateurs). Un outil légitime utilisé par de nombreux techniciens informatiques. Ne l’utilisez que si vous l’avez téléchargé vous-même sur teamviewer.com après avoir contacté une personne de confiance. Des fraudeurs prétendent aussi utiliser TeamViewer; vérifiez toujours qui vous a demandé de l’installer.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p><strong>AnyDesk</strong> (pour les ordinateurs). Semblable à TeamViewer. Légitime lorsqu’il est utilisé avec une personne de confiance que vous avez contactée. Le même avertissement s’applique : ne l’installez jamais parce que quelqu’un vous a appelé en premier.</p></span>
+      </div>
+    </div>
+
+    <h3>Liste de vérification de sécurité pour l’accès à distance</h3>
+
+    <p>Avant de permettre à qui que ce soit d’accéder à votre appareil, vérifiez TOUS ces six points. Si même un seul est « non », n’allez pas plus loin.</p>
+
+    <ul>
+      <li><strong>J’ai pris contact en premier.</strong> J’ai appelé ou envoyé un courriel à cette personne ou à cette entreprise; elle ne m’a pas contacté à l’improviste.</li>
+      <li><strong>Je sais qui est cette personne.</strong> C’est un membre de ma famille, un ami ou une entreprise avec laquelle j’ai déjà fait affaire et en qui j’ai confiance.</li>
+      <li><strong>Je comprends ce qu’elle va faire.</strong> Elle a expliqué clairement ce qu’elle a besoin de voir et pourquoi, avant le début de la séance.</li>
+      <li><strong>Personne n’a demandé de paiement en cartes-cadeaux.</strong> Les personnes et entreprises légitimes ne demandent jamais de paiement en cartes iTunes, cartes Google Play ou cryptomonnaie.</li>
+      <li><strong>Je peux mettre fin à la séance à tout moment.</strong> Je sais comment fermer l’application ou éteindre mon appareil pour couper la connexion immédiatement.</li>
+      <li><strong>Je ne ressens aucune pression.</strong> Personne ne me presse, ne crée d’urgence ni ne prétend que quelque chose de terrible va arriver si je n’agis pas tout de suite.</li>
+    </ul>
+
+    <div class="warning-block">
+      <span class="block-label">Avertissement essentiel : cette arnaque est très courante</span>
+      <p>N’autorisez jamais un accès à distance si quelqu’un <strong>VOUS a appelé à l’improviste</strong>, même si l’afficheur indique Apple, Microsoft, votre banque ou l’Agence du revenu du Canada. L’afficheur de numéro peut être falsifié. C’est l’une des arnaques les plus coûteuses visant les aînés. Les fraudeurs peuvent avoir l’air officiel, utiliser de vrais noms d’entreprises et créer un sentiment d’urgence bien réel. <strong>Raccrochez quand même.</strong> Rappelez la vraie entreprise au numéro indiqué sur son site Web officiel. Utilisez un autre téléphone si vous le pouvez. Si vous n’avez qu’un seul téléphone, attendez 10 minutes avant de rappeler, car le fraudeur pourrait encore être sur la ligne. Ils peuvent aussi prétendre que votre ordinateur a un virus et qu’ils le voient, affirmer que votre NAS a été compromis, dire que votre compte bancaire est en train d’être vidé ou exiger que vous restiez en ligne pendant qu’ils « règlent » le problème. Chaque mot est un mensonge conçu pour vous faire peur et vous pousser à obéir.</p>
+    </div>
+
+    <div class="helper-note">
+      <span class="block-label">La règle unique pour l’accès à distance</span>
+      <p>Si quelqu’un VOUS contacte pour demander l’accès à votre appareil, raccrochez. Sans exception. Une vraie entreprise, une vraie banque ou un vrai organisme gouvernemental ne vous appellera jamais à l’improviste pour demander l’accès à votre appareil. Si vous avez accidentellement donné accès à quelqu’un, éteignez votre appareil immédiatement. Appelez d’abord votre banque, au numéro inscrit au dos de votre carte. Appelez ensuite un proche de confiance ou le Centre antifraude du Canada : <strong>1-888-495-8501</strong>.</p>
+    </div>
+
+    <h3>Scénario pratique : l’appel de « Microsoft Security »</h3>
+
+    <p><strong>La situation :</strong> votre téléphone sonne. La personne dit appeler de « Microsoft Security » et affirme que votre ordinateur envoie des rapports d’erreur. Elle dit pouvoir réparer le problème à distance, mais qu’il faut d’abord télécharger un programme appelé AnyDesk. Sa voix semble professionnelle et pressante.</p>
+
+    <div class="helper-note">
+      <span class="block-label">Que faire</span>
+      <p>Raccrochez le téléphone sans vous justifier. Vous ne lui devez aucune explication. Microsoft ne surveille pas les ordinateurs personnels et n’appelle pas les clients au sujet d’erreurs. Il s’agit d’une arnaque au faux soutien technique. Si vous avez téléchargé quelque chose ou donné accès avant de vous en rendre compte, éteignez votre appareil immédiatement, puis appelez une personne de confiance ou le Centre antifraude du Canada au 1-888-495-8501. Si vous avez un doute, allez vous-même sur support.microsoft.com. Microsoft ne fait pas d’appels non sollicités pour offrir du soutien technique.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Points clés à retenir</summary>
+        <ul>
+      <li><strong>Les mots magiques fonctionnent.</strong> Dites « représentant » ou « agent », ou appuyez sur 0 pour sortir des systèmes téléphoniques automatisés.</li>
+      <li><strong>Le recours est votre droit.</strong> Le CPRST, l’OSBI et Protection du consommateur de l’Ontario sont des ressources gratuites auxquelles les entreprises doivent répondre.</li>
+      <li><strong>Les phrases préparées réduisent le stress.</strong> « Pourriez-vous ralentir? » et « Pouvez-vous expliquer cela sans termes techniques? » sont efficaces et professionnelles.</li>
+      <li><strong>« Montre-moi » vaut mieux que « fais-le à ma place ».</strong> Chaque étape qu’une personne vous enseigne vous appartient pour toujours. Demandez d’essayer par vous-même.</li>
+      <li><strong>L’accès à distance exige votre consentement.</strong> Il n’est sûr que si vous avez pris contact en premier, si vous savez qui est la personne et si vous pouvez arrêter à tout moment.</li>
+      <li><strong>Appel non sollicité = raccrochez.</strong> Aucune vraie entreprise ne vous appelle à l’improviste pour demander l’accès à votre appareil. Sans exception.</li>
+    </ul>
+
+    <div class="tip-block">
+      <span class="block-label">Ressources canadiennes pour obtenir de l’aide</span>
+      <p><strong>Connected Canadians</strong> (aide technique gratuite pour les aînés) : 1-877-304-5813. <strong>Cyber-Seniors</strong> (soutien technique intergénérationnel) : 1-844-217-3057. <strong>Protection du consommateur de l’Ontario :</strong> 1-800-889-9768. <strong>CPRST</strong> (plaintes liées aux télécommunications) : 1-888-221-1687. <strong>OSBI</strong> (plaintes bancaires) : 1-888-451-4519. <strong>Centre antifraude du Canada :</strong> 1-888-495-8501.</p>
+    </div>
+      </details>
+
+      <h2 id="lesson-progress">Votre progression</h2>
+      <p>Cochez ce que vous avez pratiqué. Enregistré dans ce navigateur seulement.</p>
+      <section class="small-wins" aria-label="Votre progression">
+        <p class="sw-label"><span>Étapes pratiquées</span> <span data-sw-count="module-12">0 sur 6</span></p>
+        <div class="sw-track"><div class="sw-fill" data-sw-fill="module-12"></div></div>
+      </section>
+      <ul class="checklist" data-checklist="module-12">
+        <li class="check-item"><input type="checkbox" id="module-12-1"><label for="module-12-1">Je connais les mots magiques pour joindre une vraie personne dans un système téléphonique automatisé</label></li>
+      <li class="check-item"><input type="checkbox" id="module-12-2"><label for="module-12-2">Je sais qui appeler quand une entreprise ne règle pas ma plainte (CPRST, OSBI, Protection du consommateur de l’Ontario)</label></li>
+      <li class="check-item"><input type="checkbox" id="module-12-3"><label for="module-12-3">Je sais utiliser les phrases préparées pour faire ralentir un agent qui parle vite et confirmer ce que j’ai entendu</label></li>
+      <li class="check-item"><input type="checkbox" id="module-12-4"><label for="module-12-4">Je sais demander à quelqu’un qui m’aide de me montrer, au lieu de simplement le faire à ma place</label></li>
+      <li class="check-item"><input type="checkbox" id="module-12-5"><label for="module-12-5">Je connais la liste de vérification de sécurité en six points pour l’accès à distance</label></li>
+      <li class="check-item"><input type="checkbox" id="module-12-6"><label for="module-12-6">Je sais qu’il faut raccrocher face à tout appel non sollicité demandant l’accès à mon appareil</label></li>
+      </ul>
+
+      <section class="send-lesson" aria-labelledby="send-h">
+        <h2 id="send-h">Partager cette leçon</h2>
+        <p>Envoyez ce lien à un proche. Aucun compte requis.</p>
+        <div class="send-row">
+          <button class="btn btn-secondary" type="button" data-copy-link>Copier le lien de cette leçon</button>
+          <span class="send-done" data-copy-done hidden>Copié. Collez-le dans un texto ou un courriel.</span>
+        </div>
+        <input class="visually-hidden" type="text" data-copy-field hidden readonly aria-label="Lien vers cette leçon">
+      </section>
+
+      <div class="dcc-next-bar">
+        <a class="btn btn-secondary" href="../fr/index.html">← Retour à l’accueil</a>
+        <a class="btn btn-primary" href="module-2-fr.html">Suivant : Repérez un message suspect →</a>
+      </div>
+    </div>
+
+    <nav class="related-modules" aria-label="Poursuivre votre apprentissage">
+      <h2>Et maintenant, où aller?</h2>
+      <div class="related-grid">
+        <a class="related-card" href="module-1-fr.html">
+          <span class="related-num">Au quotidien</span>
+          <span class="related-name">Retrouvez votre écran d’accueil</span>
+          <span class="related-desc">Quittez calmement les écrans déroutants ou les fenêtres surgissantes.</span>
+        </a>
+        <a class="related-card" href="module-2-fr.html">
+          <span class="related-num">Protégez votre argent</span>
+          <span class="related-name">Repérez un message suspect</span>
+          <span class="related-desc">Reconnaissez les faux appels de soutien technique et les pièges de partage d’écran.</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</main>
+
+<!-- SHARED SHELL: footer (identical on every page). -->
+<footer class="site-footer">
+  <div class="container">
+    <p>Le Centre de confiance numérique est une initiative communautaire gratuite de Two Birds Innovation, au Canada. Conseils de sécurité en langage clair, et non des conseils juridiques.</p>
+    <ul class="footer-links">
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../final-quiz.html">Évaluation finale (en anglais seulement)</a></li>
+      <li><a href="../for-families.html">Pour les familles (en anglais seulement)</a></li>
+      <li><a href="../fr/about.html">À propos de nous</a></li>
+      <li><a href="../faq.html">FAQ (en anglais seulement)</a></li>
+      <li><a href="../fr/glossaire.html">Glossaire</a></li>
+      <li><a href="../fr/privacy.html">Confidentialité</a></li>
+      <li><a href="../fr/terms.html">Conditions d’utilisation</a></li>
+      <li><a href="../disclaimer.html">Avis de non-responsabilité (en anglais seulement)</a></li>
+      <li><a href="../support-directory.html">Obtenir de l’aide (en anglais seulement)</a></li>
+      <li><a class="lang-link" href="module-12.html" lang="en-CA" hreflang="en-CA">English</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="../js/dcc.js"></script>
+<script src="../js/readaloud-discoverable.js"></script>
+<script src="../js/module.js"></script>
+<!-- Beta cohort (S-DCC-BETA-CONFIDENCE-001 / S-DCC-BETA-FEEDBACK-SURFACE-001, 2026-07-27).
+     beta.js supplies the DCCBeta identity API; confidence-quiz.js renders for the beta
+     cohort only; feedback-inflow.js must precede feedback-widget.js so the no-floating-
+     button flag is set before the widget boots (PRODUCT.md anti-reference). -->
+<script src="../js/beta.js"></script>
+<script src="../js/beta-collapsible-banner.js"></script>
+<script src="../js/confidence-quiz.js"></script>
+<script src="../js/feedback-inflow.js"></script>
+<script src="../feedback-widget.js"></script>
+</body>
+</html>

@@ -10,29 +10,14 @@
  * of 41 pages, so a tester who got stuck inside a module had no way to say so.
  * It now loads on every Adult module page.
  *
- * WHY NOT THE FLOATING BUTTON
- *   PRODUCT.md anti-references name "floating overlays that cover content
- *   (? Help buttons, feedback bubbles)" as a current anti-pattern on the live
- *   site, and design principle 4 says nothing hovers over readable content. Per
- *   DESIGN GATE, anti-references outrank the plan. So this script sets
- *   window.FFW_NO_FAB before the widget boots, and provides two in-flow entry
- *   points instead:
- *
- *     1. A full-width "Tell us what you think" block at the end of the lesson,
- *        where someone has just finished something and has an opinion.
- *     2. A plain labelled "Give feedback" link in the site footer, so the offer
- *        is reachable from anywhere on the page without anything hovering.
- *
- * This must load BEFORE feedback-widget.js so the no-FAB flag is set at parse
- * time rather than racing the widget's own DOMContentLoaded boot.
+ * Two in-flow entry points, never a floating button (PRODUCT.md): a block at
+ * the end of the page and a footer link, both labelled "Tell us what you think".
+ * Load before feedback-widget.js.
  *
  * Canadian English. No em-dashes.
  */
 (function () {
   "use strict";
-
-  /* Read by feedback-widget.js at boot. Set synchronously, at parse time. */
-  window.FFW_NO_FAB = true;
 
   if (window.__dccFeedbackInflowLoaded) { return; }
   window.__dccFeedbackInflowLoaded = true;
@@ -53,10 +38,10 @@
 
   var T = IS_FR ? {
     title: "Dites-nous ce que vous en pensez",
-    body: "Quelque chose vous a semble confus, ou n'a pas fonctionne? Dites-le nous. Cela prend une minute et cela nous aide beaucoup.",
-    cta: "Donner mon avis sur cette lecon",
-    ctaPage: "Donner mon avis sur cette page",
-    footer: "Donner mon avis",
+    body: "Un passage peu clair? Dites-le-nous.",
+    cta: "Dites-nous ce que vous en pensez",
+    ctaPage: "Dites-nous ce que vous en pensez",
+    footer: "Dites-nous ce que vous en pensez",
     betaTag: "Testeurs bêta",
     betaSentence: "Vous faites partie de nos testeurs bêta, alors votre avis compte doublement.",
     shareLead: "Vous connaissez quelqu'un qui aimerait l'essayer? Partagez la version bêta avec un proche.",
@@ -66,10 +51,10 @@
     copiedLong: "Lien copié. Collez-le dans un message."
   } : {
     title: "Tell us what you think",
-    body: "Did anything here feel confusing, or not work the way you expected? Please tell us. It takes a minute and it helps us more than you might think.",
-    cta: "Give feedback on this lesson",
-    ctaPage: "Give feedback on this page",
-    footer: "Give feedback",
+    body: "Something unclear? Let us know.",
+    cta: "Tell us what you think",
+    ctaPage: "Tell us what you think",
+    footer: "Tell us what you think",
     betaTag: "Beta testers",
     betaSentence: "You are one of our beta testers, so this matters twice as much.",
     shareLead: "Know someone who would like to try this? Share the beta with a friend.",

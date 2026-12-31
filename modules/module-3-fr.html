@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // Theme + text size before first paint (no flash). Local only, no tracking.
+    (function () {
+      var t = null, s = null;
+      try { t = localStorage.getItem("dccv2-theme"); s = localStorage.getItem("dccv2-text-size"); } catch (e) {}
+      if (!t) t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+      if (s) document.documentElement.classList.add("text-size-" + s);
+    })();
+  </script>
+  <title>Gérez vos mots de passe - Centre de confiance numérique</title>
+  <link rel="canonical" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-3-fr.html">
+  <link rel="alternate" hreflang="en-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-3.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-3-fr.html">
+  <link rel="alternate" hreflang="x-default" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-3.html">
+  <meta name="description" content="Créez des phrases de passe plus solides faciles à retenir, activez la vérification en deux étapes et récupérez vos comptes verrouillés en toute sécurité. Guide canadien gratuit.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/print.css" media="print">
+<link rel="stylesheet" href="../css/dcc-shared.css">
+</head>
+<body class="dcc-page">
+
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<!-- SHARED SHELL: header (generated from module-v2.html.tpl; identical on every page). -->
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand " href="../fr/index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Centre de confiance numérique</span></a>
+  <nav class="dcc-nav" aria-label="Navigation principale">
+   <a href="../fr/index.html">Accueil</a><a href="../fr/index.html#lessons">Leçons</a><a href="../support-directory.html">Aide (en anglais)</a>
+   <a class="lang-link" href="module-3.html" lang="en-CA">English</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Écouter</button>
+  <div class="text-size-group" role="group" aria-label="Taille du texte">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Texte standard">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Texte agrandi">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Très grand texte">A++</button>
+  </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Mode sombre</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Affichage</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Police de lecture</button>
+   <div class="rate-group" role="group" aria-label="Vitesse de lecture">
+    <button class="ts-btn" type="button" data-read-rate="slow">Plus lent</button><button class="ts-btn" type="button" data-read-rate="normal">Normale</button><button class="ts-btn" type="button" data-read-rate="fast">Plus rapide</button>
+   </div>
+  </div>
+ </div>
+</header>
+
+
+
+<nav class="breadcrumbs" aria-label="Fil d’Ariane">
+  <div class="container">
+    <ol>
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../fr/index.html#protect-money">Protégez votre argent</a></li>
+      <li><span aria-current="page">Gérez vos mots de passe</span></li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <header class="dcc-lesson-hero">
+      <div class="dcc-lesson-meta">
+        <a class="lesson-back" href="../fr/index.html">← Retour à l’accueil</a>
+        <span class="ttc">Environ 25 min</span>
+      </div>
+      <h1>Gérez vos mots de passe</h1>
+      <p class="lead">Créez des phrases de passe solides et faciles à retenir, activez la connexion par Face ID ou empreinte digitale, et sachez comment réinitialiser un mot de passe oublié.</p>
+      <div class="dcc-limit-note">
+        <p><strong>Commencez par deux comptes :</strong> Vous n’avez pas besoin de changer tous vos mots de passe aujourd’hui. Commencez par votre courriel principal et votre compte bancaire.</p>
+      </div>
+    </header>
+
+    <div class="dcc-lesson-paper">
+      <h2 id="start-steps">Créez une phrase de passe facile à retenir</h2>
+      <div class="walkthrough">
+        <h3>Quatre étapes pour des connexions plus sûres et plus simples</h3>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <span class="step-text"><p><strong>Choisissez trois mots sans lien et ajoutez un nombre :</strong> Une phrase de passe comme <code>Érable-Bouilloire-Rivière-48!</code> est facile à taper et difficile à deviner.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <span class="step-text"><p><strong>Donnez un mot de passe unique à votre courriel et à votre banque :</strong> Ne réutilisez jamais le mot de passe de votre courriel ou de votre banque sur des sites d’achats ou d’actualités.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <span class="step-text"><p><strong>Utilisez Face ID, Touch ID ou un carnet de mots de passe à la maison :</strong> Rangez vos mots de passe écrits dans un tiroir privé à la maison, jamais collés sur votre écran.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">4</span>
+          <span class="step-text"><p><strong>Activez l’authentification à deux facteurs (2FA) :</strong> L’ajout d’un code à usage unique crée un deuxième verrou même si un mot de passe fuit.</p></span>
+        </div>
+      </div>
+
+      
+
+      <h2 id="quick-check">Petite vérification</h2>
+      <p>Touchez la réponse qui vous semble la bonne. Aucun pointage n’est conservé et aucune connexion n’est requise.</p>
+    <div class="lesson-quiz">
+      <div class="quiz-q" data-correct="b">
+        <h3>1. Quel est le mot de passe le plus solide?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">MonNom1954!</button>
+          <button class="quiz-opt" type="button" data-answer="b">Tasse-Mauve-Pont-44</button>
+          <button class="quiz-opt" type="button" data-answer="c">motdepasse123</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Bien joué. Une phrase de passe formée de mots choisis au hasard est beaucoup plus difficile à deviner qu’un nom avec une année ou un mot courant."
+          data-wrong="L’option la plus solide est Tasse-Mauve-Pont-44. Une phrase de passe composée de mots au hasard est difficile à percer pour un ordinateur, mais facile à retenir pour vous."></div>
+      </div>
+      <div class="quiz-q" data-correct="a">
+        <h3>2. Que fait un gestionnaire de mots de passe?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Il conserve tous vos mots de passe en sécurité afin que vous n’ayez qu’un seul mot de passe à retenir</button>
+          <button class="quiz-opt" type="button" data-answer="b">Il envoie vos mots de passe à Apple pour les garder en sécurité</button>
+          <button class="quiz-opt" type="button" data-answer="c">Il fait en sorte que tous vos comptes utilisent le même mot de passe</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. Un gestionnaire de mots de passe est votre coffre-fort numérique. Vous retenez un seul mot de passe, et il se souvient de tous les autres."
+          data-wrong="Un gestionnaire de mots de passe conserve tous vos mots de passe en sécurité sur votre appareil pour que vous n’ayez à retenir qu’un seul mot de passe principal (ou utiliser Face ID)."></div>
+      </div>
+      <div class="quiz-q" data-correct="c">
+        <h3>3. Vous recevez par texto un code de vérification que vous n’avez pas demandé. Que devez-vous faire?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">L’ignorer, les codes expirent et il n’y a pas lieu de s’inquiéter</button>
+          <button class="quiz-opt" type="button" data-answer="b">Répondre « STOP » au texto</button>
+          <button class="quiz-opt" type="button" data-answer="c">Ne partager le code avec personne et envisager de changer votre mot de passe pour ce compte</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. Un code inattendu peut vouloir dire que quelqu’un tente d’accéder à votre compte. Ne le partagez jamais et changez votre mot de passe par précaution."
+          data-wrong="Un code de vérification inattendu peut vouloir dire que quelqu’un a votre mot de passe et essaie de se connecter. Ne partagez jamais ce code et changez le mot de passe de ce compte."></div>
+      </div>
+    </div>
+
+      <h2 id="more-detail">Plus de détails et guides étape par étape</h2>
+      <p>Ouvrez n’importe quelle section ci-dessous pour lire l’explication complète, des exemples et des conseils supplémentaires.</p>
+      <details class="dcc-detail">
+        <summary>Exemple fictif : l’histoire de Helen</summary>
+        <p>Helen, 69 ans, avait un seul mot de passe pour tout : le prénom de son défunt mari suivi de l’année de leur mariage. Elle l’utilisait pour son courriel, sa banque, son iPad, Amazon, Facebook, tout. « C’est facile à retenir », disait-elle à sa fille.</p>
+    <p>Puis un jour, Helen a remarqué des achats étranges dans son compte Amazon : trois haut-parleurs Bluetooth coûteux qu’elle n’avait jamais commandés. Quelqu’un avait deviné son mot de passe (le prénom de son mari et l’année de leur anniversaire figuraient tous les deux sur son profil Facebook) et s’en était servi pour entrer dans son compte Amazon. Comme Helen utilisait le même mot de passe partout, le voleur l’a aussi essayé sur son courriel, et il a réussi à y entrer.</p>
+    <p>Helen a passé deux semaines stressantes à changer ses mots de passe, à appeler sa banque et à verrouiller ses comptes. Cette expérience lui a appris une leçon qu’elle partage maintenant avec tous ses amis : « Un seul mot de passe pour tout, c’est comme une seule clé pour votre maison, votre voiture et votre coffret de sûreté. Si quelqu’un copie cette clé, il entre partout. »</p>
+    <p>Aujourd’hui, Helen utilise Face ID et un gestionnaire de mots de passe. Elle dit que gérer ses mots de passe est maintenant plus simple qu’avant, et infiniment plus sûr.</p>
+
+    <div class="coach-block">
+      <div class="coach-body">
+        <span class="coach-label">Un mot de votre accompagnateur</span>
+        <p>Si la lecture d’une page remplie de termes de sécurité vous donne un peu le tournis, c’est tout à fait normal. Les mots de passe et le vocabulaire de sécurité ont été inventés par des ingénieurs pour d’autres ingénieurs. Ils n’ont jamais été conçus pour être simples à comprendre ou à retenir pour tout le monde. La confusion que vous ressentez est un défaut du système, pas le vôtre. Nous allons rendre tout cela beaucoup plus simple.</p>
+      </div>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Les termes de sécurité en langage clair</summary>
+        <p>Avant d’aller plus loin, définissons quelques mots que vous pourriez entendre. Voyez cette liste comme votre dictionnaire personnel :</p>
+
+    <ul>
+      <li><strong>Mot de passe :</strong> Un mot secret ou une phrase secrète qui prouve que vous êtes bien qui vous dites être. Comme la clé d’une serrure.</li>
+      <li><strong>Biométrie :</strong> Le fait d’utiliser votre corps pour prouver votre identité : votre visage, votre empreinte digitale ou même votre voix. « Bio » signifie la vie, et « métrie » signifie la mesure. La biométrie consiste donc à « mesurer quelque chose qui vous est propre ».</li>
+      <li><strong>Face ID :</strong> Le système d’Apple qui utilise la caméra avant de votre iPad ou de votre iPhone pour reconnaître votre visage. C’est comme un agent de sécurité qui vous reconnaît et vous ouvre la porte dès qu’il vous voit.</li>
+      <li><strong>Touch ID :</strong> Le lecteur d’empreinte digitale d’Apple, présent sur les modèles plus anciens d’iPad et d’iPhone. Vous posez votre doigt sur le bouton d’accueil et l’appareil reconnaît votre empreinte unique.</li>
+      <li><strong>Déverrouillage par reconnaissance faciale / par empreinte digitale :</strong> La version Android de la même idée. Beaucoup de téléphones et de tablettes Android peuvent reconnaître votre visage ou votre empreinte digitale pour déverrouiller l’appareil et confirmer votre identité.</li>
+      <li><strong>Gestionnaire de mots de passe :</strong> Un coffre-fort numérique sécurisé qui retient tous vos mots de passe pour vous. Vous n’avez qu’à retenir un seul mot de passe principal. Le coffre-fort se souvient du reste.</li>
+      <li><strong>Authentification à deux facteurs (aussi appelée 2FA ou « vérification en deux étapes ») :</strong> Une étape de sécurité supplémentaire lorsque vous vous connectez. Après avoir tapé votre mot de passe, vous devez fournir une deuxième preuve, habituellement un code envoyé sur votre téléphone. C’est comme une porte qui demande à la fois une clé et un coup secret.</li>
+      <li><strong>Identifiant Apple (Apple ID) :</strong> Votre compte personnel chez Apple. C’est l’adresse courriel et le mot de passe que vous utilisez pour télécharger des applications, utiliser iCloud et accéder aux services Apple. Voyez-le comme votre carte de membre pour tout ce qui touche Apple.</li>
+      <li><strong>Compte Google :</strong> Votre compte personnel chez Google. C’est l’adresse courriel (habituellement Gmail) et le mot de passe que vous utilisez pour télécharger des applications dans le Play Store, sauvegarder vos données et accéder aux services Google. Voyez-le comme votre carte de membre pour tout ce qui touche votre appareil Android.</li>
+    </ul>
+
+    <div class="helper-note">
+      <span class="block-label">Bilan de confiance</span>
+      <p>Ces mots font beaucoup moins peur quand ils sont bien expliqués, n’est-ce pas? Vous bâtissez votre vocabulaire technologique, et la plupart des gens n’apprennent jamais ce que ces termes signifient vraiment. Vous avez déjà une longueur d’avance.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>La biométrie : votre visage ou votre empreinte digitale comme mot de passe</summary>
+        <p>Les appareils modernes peuvent vous reconnaître grâce à votre visage ou à votre empreinte digitale. C’est l’une des façons les plus pratiques et les plus sûres de protéger votre appareil.</p>
+
+    <p><strong>Comment fonctionne Face ID :</strong> Lorsque vous configurez Face ID sur un iPad ou un iPhone récent, votre appareil crée une carte détaillée de votre visage à l’aide de capteurs spéciaux. Il ne prend pas une photo ordinaire. Il crée un modèle mathématique de la forme de votre visage, conservé uniquement dans votre appareil (il n’est jamais envoyé à Apple ni à qui que ce soit d’autre). Quand vous prenez votre appareil et regardez l’écran, il vérifie : « Est-ce le même visage? » Si oui, il se déverrouille.</p>
+
+    <div class="walkthrough">
+      <h3>Configurer Face ID sur iPad ou iPhone</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Trouvez l’application <strong>Réglages</strong> sur votre écran d’accueil. Elle ressemble à des engrenages gris. Touchez-la pour l’ouvrir.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Faites défiler vers le bas et touchez <strong>« Face ID et code »</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Entrez votre code actuel (le nombre que vous tapez pour déverrouiller votre appareil).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Touchez <strong>« Configurer Face ID »</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Tenez votre appareil à bout de bras et placez votre visage dans le cercle à l’écran. Bougez lentement la tête en cercle, comme si vous traciez le contour d’une grande horloge avec votre nez.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Vous devrez le faire deux fois. Suivez les instructions affichées à l’écran.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">7</span>
+        <span class="step-text"><p>Quand l’écran indique que Face ID est configuré, c’est terminé. Votre visage est maintenant votre mot de passe.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Bon à savoir</span>
+      <p>Face ID fonctionne avec ou sans lunettes, et il s’adapte aux changements graduels de votre apparence au fil du temps. Sur iPhone 12 et versions ultérieures, avec iOS 15.4 ou une version ultérieure, vous pouvez activer Face ID avec un masque. Sur les autres modèles, vous pourriez devoir entrer votre code lorsque vous portez un masque. De plus, Face ID ne permet pas à quelqu’un de déverrouiller votre appareil pendant que vous dormez. Vos yeux doivent être ouverts et tournés vers l’écran.</p>
+    </div>
+
+    <p>La plupart des téléphones et tablettes Android sont munis d’un lecteur d’empreinte digitale, et plusieurs modèles récents offrent aussi le déverrouillage par reconnaissance faciale. Le lecteur d’empreinte digitale se trouve habituellement à l’arrière de l’appareil, sur le côté (intégré au bouton d’alimentation) ou directement sous l’écran.</p>
+
+    <div class="walkthrough">
+      <h3>Configurer le déverrouillage par empreinte digitale sur Android</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’application <strong>Paramètres</strong> (l’icône d’engrenage sur votre écran d’accueil ou dans le tiroir d’applications).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Faites défiler vers le bas et touchez <strong>« Sécurité »</strong> ou <strong>« Données biométriques et sécurité »</strong> (le nom exact varie légèrement entre Samsung, Google Pixel et les autres marques).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez <strong>« Empreinte digitale »</strong> ou <strong>« Empreintes digitales »</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Entrez votre NIP, schéma ou mot de passe actuel. Si vous n’en avez pas encore, l’appareil vous demandera d’abord d’en créer un.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Touchez <strong>« Ajouter une empreinte digitale »</strong> et posez votre doigt sur le capteur d’empreinte.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Posez puis soulevez doucement votre doigt sur le capteur plusieurs fois. L’écran montre quelle portion de votre empreinte a été enregistrée. Déplacez légèrement votre doigt chaque fois pour couvrir tous les côtés.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">7</span>
+        <span class="step-text"><p>Lorsque l’appareil indique que votre empreinte a été ajoutée, c’est terminé. Votre doigt est maintenant votre mot de passe.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Bon à savoir</span>
+      <p>Le déverrouillage par empreinte digitale sur Android est très fiable et fonctionne même si vos mains sont légèrement humides. La reconnaissance faciale sur Android est pratique, mais sur la plupart des appareils elle est un peu moins sûre que l’empreinte digitale. Certains modèles peuvent être déverrouillés avec une bonne photo. Pour une meilleure sécurité, utilisez l’empreinte digitale comme méthode principale et la reconnaissance faciale en solution de rechange. Vous pouvez configurer les deux en même temps.</p>
+    </div>
+
+    <p>Les ordinateurs Windows comprennent un système de connexion intégré appelé <strong>Windows Hello</strong>. Il vous permet d’ouvrir votre session avec un NIP, votre visage (sur les ordinateurs équipés de la bonne caméra) ou une empreinte digitale (sur les ordinateurs dotés d’un lecteur d’empreinte). Un NIP Windows Hello est particulièrement utile : il est différent du mot de passe de votre compte Microsoft et il ne fonctionne que sur cet ordinateur précis.</p>
+
+    <div class="walkthrough">
+      <h3>Configurer un NIP Windows Hello</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Cliquez sur le <strong>bouton Démarrer</strong> (le logo Windows, en bas à gauche), puis cliquez sur l’<strong>icône d’engrenage Paramètres</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Cliquez sur <strong>« Comptes »</strong> dans la liste à gauche.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Cliquez sur <strong>« Options de connexion »</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Sous <strong>« NIP (Windows Hello) »</strong>, cliquez sur <strong>« Ajouter »</strong> ou <strong>« Configurer »</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Confirmez le mot de passe de votre compte Microsoft, puis choisissez un NIP d’au moins 4 chiffres. Notez-le et conservez-le dans un endroit sûr.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Une fois configuré, vous tapez ce NIP plus court pour vous connecter au lieu de votre long mot de passe. Beaucoup plus facile à retenir.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Bon à savoir</span>
+      <p>Votre NIP Windows Hello est lié uniquement à votre ordinateur. Il ne peut être utilisé nulle part ailleurs. Ainsi, même si quelqu’un trouvait votre NIP écrit sur un papier, il ne pourrait pas s’en servir pour accéder à votre compte à partir d’un autre appareil. Vous pouvez donc noter votre NIP sur papier et le ranger en sécurité.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Créer des mots de passe solides</summary>
+        <p>Pour les comptes où vous devez encore taper un mot de passe, voici comment en créer un bon.</p>
+
+    <div class="warning-block">
+      <span class="block-label">Mots de passe faibles à éviter</span>
+      <p>123456, motdepasse, votre nom, le nom de votre animal, votre date de naissance, votre date d’anniversaire de mariage, votre adresse, « qwerty » ou n’importe quel mot unique du dictionnaire.</p>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Attention</span>
+      <p>Utiliser le même mot de passe pour plusieurs comptes revient à utiliser la même clé pour votre maison, votre voiture et votre coffret de sûreté. Si un voleur copie cette unique clé, il entre partout.</p>
+    </div>
+
+    <p>Un mot de passe solide ressemble à une bonne serrure : il comporte plusieurs pièces qui travaillent ensemble. La meilleure façon d’en créer un est la <strong>méthode de la phrase de passe</strong>.</p>
+
+    <div class="tip-block">
+      <span class="block-label">La méthode de la phrase de passe</span>
+      <p>Au lieu d’un seul mot, utilisez une courte suite de mots choisis au hasard. Par exemple : <strong>Tasse-Mauve-Pont-44</strong>. C’est beaucoup plus difficile à deviner pour un ordinateur que « MonNom1954 », mais beaucoup plus facile à retenir pour vous. Vous pouvez imaginer une tasse mauve posée sur un pont avec le numéro 44 dessus. Plus l’image est cocasse, plus elle est facile à retenir. Autres exemples : <strong>Jardin-Lapin-Neige-17</strong> ou <strong>Cuisine-Rivière-Érable-82</strong>.</p>
+    </div>
+
+    <ul>
+      <li><strong>Ne réutilisez jamais le même mot de passe.</strong> Chaque compte devrait avoir son propre mot de passe unique.</li>
+      <li><strong>Ne partagez jamais vos mots de passe</strong> avec qui que ce soit, pas même avec une personne qui prétend appeler d’Apple ou de votre banque.</li>
+      <li><strong>Privilégiez la longueur.</strong> Une phrase de passe de 16 caractères est beaucoup plus solide qu’un mot de passe de 8 caractères rempli de symboles au hasard.</li>
+    </ul>
+
+    <div class="helper-note">
+      <span class="block-label">Bilan de confiance</span>
+      <p>Vous n’avez pas besoin d’être un expert en informatique pour avoir des mots de passe solides. Une phrase un peu drôle que vous pouvez visualiser dans votre tête suffit largement.</p>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Conseil</span>
+      <p>Écrivez votre mot de passe principal sur papier et gardez-le dans un tiroir verrouillé ou un coffre, jamais sur un papillon adhésif collé à votre appareil. Une copie papier rangée en lieu sûr est tout à fait convenable.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Les gestionnaires de mots de passe : votre coffre-fort numérique</summary>
+        <p>« Mais comment suis-je censé retenir un mot de passe différent pour chaque compte? » Excellente question. La réponse : vous n’avez pas à le faire. Un gestionnaire de mots de passe s’en occupe pour vous. Votre appareil en possède déjà un intégré : le <strong>Trousseau iCloud</strong> sur iPad et iPhone, le <strong>Gestionnaire de mots de passe Google</strong> sur Android, et un gestionnaire de mots de passe intégré à <strong>Microsoft Edge</strong> sur Windows. Voici ce qu’ils font :</p>
+
+    <ul>
+      <li>Quand vous créez un nouveau compte sur un site Web, votre appareil vous propose d’<strong>enregistrer le mot de passe</strong> pour vous.</li>
+      <li>Quand vous revenez sur ce site Web, votre appareil <strong>remplit automatiquement le mot de passe</strong>. Vous n’avez pas besoin de le taper.</li>
+      <li>Il peut <strong>suggérer des mots de passe solides</strong> lorsque vous créez un nouveau compte.</li>
+      <li>Il <strong>vous avertit</strong> si l’un de vos mots de passe enregistrés a été exposé lors d’une fuite de données.</li>
+      <li>Tout cela est protégé par Face ID, votre empreinte digitale, votre NIP ou votre code. Personne d’autre ne peut voir vos mots de passe.</li>
+    </ul>
+
+    <div class="walkthrough">
+      <h3>Vérifier que le Trousseau iCloud est activé (iPad ou iPhone)</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez <strong>Réglages</strong> (l’icône d’engrenages gris).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez votre <strong>nom</strong> tout en haut de l’écran Réglages (où s’affichent votre nom et « Identifiant Apple, iCloud, contenu multimédia et achats »).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez <strong>« iCloud »</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Touchez <strong>« Mots de passe et trousseau »</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Vérifiez que l’interrupteur à côté de <strong>« Synchroniser cet iPad »</strong> (ou « Synchroniser cet iPhone ») est activé (vert). S’il est déjà vert, tout est prêt.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Pour consulter vos mots de passe enregistrés plus tard : ouvrez Réglages, faites défiler vers le bas, touchez <strong>« Mots de passe »</strong>, puis confirmez avec Face ID ou votre code.</p></span>
+      </div>
+    </div>
+
+    <div class="walkthrough">
+      <h3>Vérifier que le Gestionnaire de mots de passe Google est activé (Android)</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’application <strong>Chrome</strong> (l’icône de cercle coloré).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez les <strong>trois points</strong> dans le coin supérieur droit de l’écran.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez <strong>« Paramètres »</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Touchez <strong>« Gestionnaire de mots de passe »</strong> (ou <strong>« Mots de passe »</strong> sur certaines versions).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Vérifiez que l’option <strong>« Proposer d’enregistrer les mots de passe »</strong> est activée (l’interrupteur doit être bleu). Si c’est déjà activé, tout est prêt.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Pour consulter vos mots de passe enregistrés plus tard : ouvrez Paramètres, touchez <strong>« Mots de passe et comptes »</strong> (ou « Google », puis « Gestionnaire de mots de passe »), et confirmez avec votre empreinte digitale, votre reconnaissance faciale ou votre NIP.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Astuce pratique</span>
+      <p>Vous pouvez aussi visiter <strong>passwords.google.com</strong> dans n’importe quel navigateur Web pour voir tous les mots de passe enregistrés dans votre compte Google. Vous devrez vous connecter à votre compte Google. C’est très pratique si vous voulez aussi consulter vos mots de passe sur un ordinateur.</p>
+    </div>
+
+    <div class="walkthrough">
+      <h3>Activer l’enregistrement des mots de passe dans Microsoft Edge (Windows)</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez <strong>Microsoft Edge</strong> (l’icône de vague bleue dans votre barre des tâches ou le menu Démarrer).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Cliquez sur les <strong>trois points (...)</strong> dans le coin supérieur droit du navigateur.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Cliquez sur <strong>« Paramètres »</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Sur le côté gauche, cliquez sur <strong>« Mots de passe »</strong> (ou tapez « Mots de passe » dans la barre de recherche en haut de Paramètres).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Vérifiez que l’option <strong>« Proposer d’enregistrer les mots de passe »</strong> est activée. Si c’est déjà le cas, tout est prêt.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Pour voir un mot de passe enregistré plus tard, retournez dans Paramètres, cliquez sur Mots de passe, puis cliquez sur l’<strong>icône d’œil</strong> à côté d’une entrée (on pourrait vous demander de confirmer avec votre NIP Windows Hello).</p></span>
+      </div>
+    </div>
+
+    <div class="helper-note">
+      <span class="block-label">Bilan de confiance</span>
+      <p>Vous comprenez maintenant le fonctionnement des gestionnaires de mots de passe, l’outil le plus efficace pour protéger vos comptes. Vous n’avez pas à mémoriser des dizaines de mots de passe. Le coffre-fort s’en charge pour vous.</p>
+    </div>
+
+    <h3>Qu’en est-il des gestionnaires de mots de passe indépendants?</h3>
+
+    <p>Le gestionnaire intégré à votre appareil (Trousseau iCloud, Gestionnaire de mots de passe Google ou Microsoft Edge) est gratuit, déjà en place et convient parfaitement à la plupart des gens. Toutefois, certaines personnes préfèrent une application distincte, surtout si elles utilisent plusieurs types d’appareils (par exemple, un iPhone et un ordinateur Windows). Voici les trois options les plus reconnues :</p>
+
+    <ul>
+      <li><strong>Bitwarden</strong> (gratuit; forfait payant d’environ 10 $ par année) : la meilleure option gratuite, à code source ouvert et largement reconnue. Facilité d’utilisation modérée.</li>
+      <li><strong>1Password</strong> (environ 36 $ par année) : le plus facile à utiliser, excellent pour les familles, fonctionne sur tous les appareils.</li>
+      <li><strong>LastPass</strong> (gratuit avec limites, ou environ 36 $ par année) : un service établi de longue date. En 2022, des criminels ont copié des sauvegardes des coffres-forts de mots de passe des clients. Les mots de passe enregistrés étaient chiffrés. Si vous utilisiez LastPass à ce moment-là, changez votre mot de passe principal et les mots de passe de vos comptes les plus importants. Facile à utiliser.</li>
+    </ul>
+
+    <div class="tip-block">
+      <span class="block-label">Notre recommandation</span>
+      <p><strong>Pour la plupart des aînés : utilisez votre gestionnaire de mots de passe intégré. Il est gratuit, déjà là et fonctionne à merveille.</strong> Si un proche vous suggère une application indépendante et vous propose de vous aider à la configurer, Bitwarden (gratuit) ou 1Password (payant, le plus simple) sont d’excellents choix. Rien ne presse. Commencez avec ce qui se trouve déjà sur votre appareil.</p>
+    </div>
+
+    <div class="walkthrough">
+      <h3>Configurer 1Password, l’option indépendante la plus simple</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p><strong>Téléchargez l’application.</strong> Ouvrez l’App Store (iPhone ou iPad) ou le Google Play Store (Android) et cherchez « 1Password ». L’installation est gratuite, avec un essai gratuit de 14 jours.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p><strong>Créez votre compte.</strong> Ouvrez 1Password et touchez « Créer un compte ». Entrez votre adresse courriel, puis ouvrez le courriel de confirmation et touchez le lien pour confirmer.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p><strong>Créez votre mot de passe principal.</strong> Choisissez UN seul mot de passe solide dont vous vous souviendrez. Trois ou quatre mots au hasard mis bout à bout fonctionnent très bien : « Soleil-Jardin-Vélo-Érable » est long et facile à imaginer, mais très difficile à deviner.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p><strong>Écrivez votre mot de passe principal sur papier.</strong> Notez-le clairement et rangez-le en lieu sûr à la maison : dans un tiroir, un coffret verrouillé ou avec vos documents importants. C’est l’un des rares cas où le papier vaut mieux que le numérique.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p><strong>Ajoutez votre premier mot de passe.</strong> Ouvrez un site Web que vous utilisez souvent. Quand la page de connexion s’affiche, 1Password vous propose d’enregistrer votre nom d’utilisateur et votre mot de passe. Touchez « Enregistrer l’identifiant ».</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p><strong>La prochaine fois que vous vous connecterez,</strong> 1Password proposera de remplir automatiquement votre nom d’utilisateur et votre mot de passe. Touchez simplement « Remplir ». Aucune saisie nécessaire.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">7</span>
+        <span class="step-text"><p><strong>Laissez-le créer vos nouveaux mots de passe.</strong> La prochaine fois que vous créerez un compte, touchez « Générer un mot de passe » dans 1Password. Il crée un mot de passe solide au hasard et l’enregistre. Vous n’avez jamais besoin de le voir ni de le retenir.</p></span>
+      </div>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Protégez votre mot de passe principal</span>
+      <p>Votre mot de passe principal est la clé qui ouvre tous vos autres mots de passe. Ne l’enregistrez jamais en format numérique : ni dans un fichier texte, ni dans un brouillon de courriel, ni dans l’application Notes de votre téléphone. Écrivez-le sur papier, rangez-le à la maison et ne le partagez avec personne, sauf un proche de confiance désigné en cas d’urgence. Si vous oubliez votre mot de passe principal, 1Password ne peut pas le récupérer. C’est ce qui assure sa sécurité. La copie papier est votre filet de sécurité. Gardez-la en lieu sûr.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>L’authentification à deux facteurs : le double verrou</summary>
+        <p>Imaginez que votre porte d’entrée possède deux serrures : une serrure ordinaire et un pêne dormant. Même si quelqu’un copiait votre clé, il ne pourrait toujours pas entrer sans la clé du pêne dormant. C’est exactement ce que fait l’authentification à deux facteurs pour vos comptes en ligne. Quand vous activez l’authentification à deux facteurs (appelons-la « le double verrou »), la connexion fonctionne ainsi :</p>
+
+    <ul>
+      <li>Vous tapez votre mot de passe comme d’habitude (le premier verrou).</li>
+      <li>Le site Web envoie un <strong>court code</strong> (habituellement 6 chiffres) sur votre téléphone ou votre iPad (le deuxième verrou).</li>
+      <li>Vous tapez ce code sur le site Web.</li>
+      <li>Le site Web sait alors que c’est vraiment vous, car même si quelqu’un volait votre mot de passe, il lui faudrait aussi votre téléphone pour obtenir le code.</li>
+    </ul>
+
+    <p>Votre identifiant Apple utilise déjà l’authentification à deux facteurs par défaut. Quand vous vous connectez sur un nouvel appareil, Apple envoie un code sur vos autres appareils. C’est normal et c’est ce qui vous protège.</p>
+
+    <div class="three-second-rule">
+      <h3>La règle des 3 secondes pour les codes</h3>
+      <ol class="tsr-steps">
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg><span class="tsr-name">Arrêtez</span> Avez-vous demandé ce code?</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4.5h-4.5"/><path d="M12 8v4l2.5 2"/></svg><span class="tsr-name">Respirez</span> Si vous n’avez pas tenté de vous connecter, quelqu’un d’autre essaie peut-être de le faire.</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="m8 10.5 2 2 3.5-4"/></svg><span class="tsr-name">Vérifiez</span> Ne partagez jamais un code de vérification avec quelqu’un qui vous appelle ou vous écrit par texto. Changez votre mot de passe si vous ne l’avez pas demandé.</li>
+      </ol>
+    </div>
+
+    <h3>Les quatre types d’authentification à deux facteurs</h3>
+
+    <p>Il existe plusieurs façons de configurer votre « deuxième verrou ». Les voici, de la plus simple à la plus avancée. Vous n’avez qu’à en choisir une :</p>
+
+    <ul>
+      <li><strong>1. Code par texto (SMS), la plus simple pour débuter.</strong> Quand vous vous connectez, le site Web envoie un code à 6 chiffres sur votre téléphone par texto. Vous tapez le code pour terminer la connexion. Cela prend environ 10 secondes de plus. Aucune application spéciale n’est requise, seulement votre numéro de téléphone mobile.</li>
+      <li><strong>2. Code par courriel.</strong> Semblable au texto, mais le code est envoyé à votre adresse courriel plutôt que sur votre téléphone. Bonne solution de rechange si vous préférez ne pas donner votre numéro de téléphone.</li>
+      <li><strong>3. Application d’authentification, plus avancée.</strong> Des applications comme <strong>Google Authenticator</strong> ou <strong>Microsoft Authenticator</strong> produisent de nouveaux codes toutes les 30 secondes, même sans connexion Internet. C’est plus sûr que le texto, car les codes ne passent pas par le réseau téléphonique. Demande une configuration unique par compte.</li>
+      <li><strong>4. Face ID ou empreinte digitale plus mot de passe.</strong> Combiner votre visage ou votre empreinte digitale avec votre mot de passe. Si vous utilisez déjà Face ID sur votre iPhone, vous utilisez déjà cette méthode pour votre compte Apple. Apple l’active par défaut.</li>
+    </ul>
+
+    <div class="tip-block">
+      <span class="block-label">Quels comptes ont le plus besoin du double verrou?</span>
+      <p><strong>Banque :</strong> la plupart des banques canadiennes l’exigent déjà; vous l’utilisez peut-être sans le savoir. <strong>Courriel (Gmail, Outlook) :</strong> très important, car votre courriel peut servir à réinitialiser tous vos autres mots de passe. <strong>Services gouvernementaux :</strong> Mon dossier de l’ARC, Service Canada. <strong>Facebook et Instagram :</strong> facultatif, mais recommandé. <strong>Amazon :</strong> facultatif, surtout important si vous y avez enregistré une carte de crédit. <strong>Commencez par votre courriel et votre banque.</strong> Ce sont les deux comptes les plus importants à protéger; une fois qu’ils sont sécurisés, le reste suit naturellement.</p>
+    </div>
+
+    <div class="walkthrough">
+      <h3>Activer le double verrou pour votre compte Gmail</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’<strong>application Gmail</strong> (l’icône d’enveloppe rouge et blanche) et vérifiez que vous êtes connecté. Sur un ordinateur, allez plutôt à <strong>myaccount.google.com</strong> dans votre navigateur.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez votre <strong>photo de profil</strong> (votre initiale ou votre photo, dans le coin supérieur droit), puis touchez <strong>Gérer votre compte Google</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez l’onglet <strong>Sécurité</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Faites défiler jusqu’à <strong>Connexion à Google</strong> et touchez <strong>Validation en deux étapes</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Touchez <strong>Commencer</strong> et suivez les étapes. Google vous demandera d’entrer votre numéro de téléphone afin de pouvoir vous envoyer un code par texto.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Entrez le code que Google vous envoie pour confirmer que cela fonctionne, puis touchez <strong>Activer</strong>.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">À quoi vous attendre après avoir activé la 2FA</span>
+      <p>La prochaine fois que vous vous connecterez à Gmail sur un nouvel appareil ou après vous être déconnecté, Google enverra un code à 6 chiffres sur votre téléphone. Tapez simplement le code et vous voilà connecté. Sur votre propre téléphone ou iPad, vous restez habituellement connecté et on ne vous demandera pas un code chaque fois. La plupart des services retiennent votre appareil pendant 30 jours ou plus.</p>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">La seule règle que vous devez retenir</span>
+      <p>Ne donnez jamais votre code 2FA à qui que ce soit. Une entreprise légitime ne vous appellera jamais pour vous demander votre code à 6 chiffres. Si quelqu’un vous appelle pour demander votre code, qu’il prétende venir de Google, de votre banque ou du gouvernement, raccrochez immédiatement. Ce code est la clé de votre compte, et le donner lui offre un accès complet.</p>
+    </div>
+
+    <h3>Réponses à vos questions sur le double verrou</h3>
+
+    <ul>
+      <li><strong>Et si je perds mon téléphone?</strong> Lorsque vous configurez la 2FA, la plupart des services vous fournissent des codes de secours : une liste de codes d’urgence à usage unique. Imprimez-les ou recopiez-les sur papier et rangez-les avec vos documents importants. Si vous perdez votre téléphone, utilisez un code de secours pour entrer, puis mettez vos paramètres à jour. Vous pouvez aussi communiquer avec le service à la clientèle de l’entreprise. Il dispose d’une procédure pour vérifier votre identité et rétablir votre accès.</li>
+      <li><strong>Devrai-je entrer un code chaque fois que je me connecte?</strong> Non. La plupart des services retiennent votre appareil pendant 30 jours ou plus. Vous recevez surtout un code lorsque vous vous connectez sur un nouvel appareil ou après une longue absence du site.</li>
+      <li><strong>Cette étape supplémentaire en vaut-elle vraiment la peine?</strong> Oui, sans aucun doute. L’authentification à deux facteurs bloque plus de 99 % des tentatives automatisées de piratage de compte. Ces 10 secondes de plus une fois par mois sont un bien petit prix pour savoir que votre compte bancaire, votre courriel et vos photos sont protégés.</li>
+      <li><strong>Suis-je obligé de l’utiliser?</strong> La plupart des sites Web la laissent facultative, mais certaines banques et certains sites gouvernementaux commencent à l’exiger. Même là où c’est facultatif, l’activer pour votre banque et votre courriel est fortement recommandé. Voyez cela comme attacher votre ceinture de sécurité : chaque trajet ne se termine pas par un accident, mais c’est le bon réflexe qui vous protège quand cela compte.</li>
+    </ul>
+
+    <div class="walkthrough">
+      <h3>Un exemple concret : vous connecter à votre banque avec le double verrou</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Allez sur le site Web de votre banque (tapez l’adresse vous-même, ne cliquez <strong>jamais</strong> sur un lien dans un courriel).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Entrez votre nom d’utilisateur et votre mot de passe comme d’habitude (le premier verrou).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>La banque envoie un code à 6 chiffres sur votre téléphone par texto.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Ouvrez vos textos. Le code arrive en quelques secondes.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Tapez le code à 6 chiffres sur le site Web de la banque.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Cochez « Se souvenir de cet appareil pendant 30 jours » si l’option apparaît.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">7</span>
+        <span class="step-text"><p>Vous êtes connecté et votre compte est protégé. Voilà le double verrou en action : simple, rapide et extrêmement efficace.</p></span>
+      </div>
+    </div>
+
+    <div class="helper-note">
+      <span class="block-label">Bilan de confiance</span>
+      <p>Vous comprenez maintenant les trois niveaux de sécurité : un mot de passe solide, un gestionnaire de mots de passe et le double verrou. Vous êtes mieux protégé que la plupart des gens en ligne.</p>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Conseil</span>
+      <p>Si vous recevez un code de vérification que vous n’avez pas demandé, ne paniquez pas, mais changez le mot de passe de ce compte dès que possible. Cela signifie que quelqu’un essaie de se connecter à votre place.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Les fraudes que chaque Canadien devrait connaître</summary>
+        <div class="warning-block">
+      <span class="block-label">Fraude du ramassage de carte (fraude du faux coursier)</span>
+      <p>Un fraudeur appelle en se faisant passer pour votre banque et affirme que votre carte a été compromise. Il propose d’envoyer un coursier la récupérer. <strong>Votre banque n’enverra JAMAIS quelqu’un chercher votre carte.</strong> Si cela arrive, raccrochez. Appelez ensuite le numéro imprimé au dos de votre carte, depuis un autre téléphone si vous le pouvez. Si vous n’avez qu’un seul téléphone, attendez 10 minutes avant d’appeler, car le fraudeur pourrait être resté en ligne.</p>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Fraude du renvoi d’appel</span>
+      <p>Un appelant se fait passer pour votre compagnie de téléphone ou le gouvernement et vous guide pour « réparer » votre téléphone. Sans vous en rendre compte, vous pourriez activer le renvoi d’appel, ce qui redirige tous vos appels vers le fraudeur. <strong>Si quelqu’un vous demande de composer *72 ou *21 suivi d’un numéro de téléphone, raccrochez immédiatement.</strong> Ce sont des codes de renvoi d’appel.</p>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Hameçonnage par texto (smishing)</span>
+      <p>Un texto d’hameçonnage semble provenir de votre banque, de Postes Canada ou de l’Agence du revenu du Canada. Il vous demande de cliquer sur un lien ou d’appeler un numéro pour « vérifier votre compte » ou « réclamer un colis ». Les vraies banques et les organismes gouvernementaux n’envoient pas de liens urgents par texto. Si vous recevez un texto inattendu vous pressant d’agir tout de suite, ne touchez pas le lien. Appelez directement l’organisation au numéro indiqué sur son site Web officiel ou au dos de votre carte.</p>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Piratage de compte WhatsApp</span>
+      <p>Un fraudeur entre votre numéro de téléphone dans WhatsApp, ce qui envoie un code de vérification à 6 chiffres par texto sur votre téléphone. Le fraudeur vous contacte ensuite, souvent en se faisant passer pour un ami dont le compte a déjà été volé, et vous dit : « J’ai envoyé un code par erreur à ton numéro, peux-tu me le transmettre? » <strong>Ne partagez ce code avec personne.</strong> WhatsApp ne vous demandera jamais un code par message. Dès qu’un fraudeur obtient votre code, il peut prendre le contrôle de votre compte.</p>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Fraude de l’« urgence familiale » sur Messenger</span>
+      <p>Un message sur Facebook Messenger prétend venir d’un petit-enfant, d’une nièce ou d’un neveu en difficulté, par exemple coincé dans une autre ville sans son portefeuille. On vous demande de l’argent par virement électronique ou par carte-cadeau. Les fraudeurs utilisent souvent des comptes déjà piratés pour rendre le message convaincant. <strong>Avant d’envoyer quoi que ce soit, téléphonez au membre de votre famille à son numéro habituel.</strong> Un vrai appel de vérification prend 30 secondes et ne coûte rien.</p>
+    </div>
+
+    <p>Source : Coalition canadienne anti-arnaques, <a href="https://standagainstscams.ca" target="_blank" rel="noopener noreferrer">standagainstscams.ca</a>.</p>
+      </details>
+
+      <h2 id="lesson-progress">Votre progression</h2>
+      <p>Cochez ce que vous avez pratiqué. Enregistré dans ce navigateur seulement.</p>
+      <section class="small-wins" aria-label="Progression des exercices">
+        <p class="sw-label"><span>Étapes pratiquées</span> <span data-sw-count="module-3">0 sur 6</span></p>
+        <div class="sw-track"><div class="sw-fill" data-sw-fill="module-3"></div></div>
+      </section>
+      <ul class="checklist" data-checklist="module-3">
+        <li class="check-item"><input type="checkbox" id="module-3-1"><label for="module-3-1">Je comprends ce que signifient Face ID, les mots de passe et l’authentification à deux facteurs</label></li>
+      <li class="check-item"><input type="checkbox" id="module-3-2"><label for="module-3-2">Face ID est configuré sur mon appareil</label></li>
+      <li class="check-item"><input type="checkbox" id="module-3-3"><label for="module-3-3">Je sais comment créer une phrase de passe solide</label></li>
+      <li class="check-item"><input type="checkbox" id="module-3-4"><label for="module-3-4">Je sais où sont conservés mes mots de passe enregistrés</label></li>
+      <li class="check-item"><input type="checkbox" id="module-3-5"><label for="module-3-5">J’ai changé au moins un mot de passe faible</label></li>
+      <li class="check-item"><input type="checkbox" id="module-3-6"><label for="module-3-6">Je comprends pourquoi je ne dois jamais partager mes codes de vérification</label></li>
+      </ul>
+
+      <section class="send-lesson" aria-labelledby="send-h">
+        <h2 id="send-h">Partager cette leçon</h2>
+        <p>Envoyez un lien direct à un ami ou à un proche. Aucun compte requis.</p>
+        <div class="send-row">
+          <button class="btn btn-secondary" type="button" data-copy-link>Copier le lien de cette leçon</button>
+          <span class="send-done" data-copy-done hidden>Copié. Collez-le dans un texto ou un courriel.</span>
+        </div>
+        <input class="visually-hidden" type="text" data-copy-field hidden readonly aria-label="Lien vers cette leçon">
+      </section>
+
+      <div class="dcc-next-bar">
+        <a class="btn btn-secondary" href="../fr/index.html">← Retour à l’accueil</a>
+        <a class="btn btn-primary" href="module-27-inbox-spam-fr.html">Suivant : Organisez votre boîte de réception →</a>
+      </div>
+    </div>
+
+    <nav class="related-modules" aria-label="Poursuivre votre apprentissage">
+      <h2>Et maintenant, où aller?</h2>
+      <div class="related-grid">
+        <a class="related-card" href="module-6-fr.html">
+          <span class="related-num">Protégez votre argent</span>
+          <span class="related-name">Utilisez votre application bancaire</span>
+          <span class="related-desc">Appliquez vos habitudes de mots de passe aux services bancaires en ligne.</span>
+        </a>
+        <a class="related-card" href="module-2-fr.html">
+          <span class="related-num">Protégez votre argent</span>
+          <span class="related-name">Repérez un message suspect</span>
+          <span class="related-desc">Ne partagez jamais de code de connexion à usage unique par téléphone ou par texto.</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</main>
+
+<!-- SHARED SHELL: footer (identical on every page). -->
+<footer class="site-footer">
+  <div class="container">
+    <p>Le Centre de confiance numérique est une initiative communautaire gratuite de Two Birds Innovation, au Canada. Conseils de sécurité en langage clair, et non des conseils juridiques.</p>
+    <ul class="footer-links">
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../final-quiz.html">Évaluation finale (en anglais seulement)</a></li>
+      <li><a href="../for-families.html">Pour les familles (en anglais seulement)</a></li>
+      <li><a href="../fr/about.html">À propos de nous</a></li>
+      <li><a href="../faq.html">FAQ (en anglais seulement)</a></li>
+      <li><a href="../fr/glossaire.html">Glossaire</a></li>
+      <li><a href="../fr/privacy.html">Confidentialité</a></li>
+      <li><a href="../fr/terms.html">Conditions d’utilisation</a></li>
+      <li><a href="../disclaimer.html">Avis de non-responsabilité (en anglais seulement)</a></li>
+      <li><a href="../support-directory.html">Obtenir de l’aide (en anglais seulement)</a></li>
+      <li><a class="lang-link" href="module-3.html" lang="en-CA" hreflang="en-CA">English</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="../js/dcc.js"></script>
+<script src="../js/readaloud-discoverable.js"></script>
+<script src="../js/module.js"></script>
+<!-- Beta cohort (S-DCC-BETA-CONFIDENCE-001 / S-DCC-BETA-FEEDBACK-SURFACE-001, 2026-07-27).
+     beta.js supplies the DCCBeta identity API; confidence-quiz.js renders for the beta
+     cohort only; feedback-inflow.js must precede feedback-widget.js so the no-floating-
+     button flag is set before the widget boots (PRODUCT.md anti-reference). -->
+<script src="../js/beta.js"></script>
+<script src="../js/beta-collapsible-banner.js"></script>
+<script src="../js/confidence-quiz.js"></script>
+<script src="../js/feedback-inflow.js"></script>
+<script src="../feedback-widget.js"></script>
+</body>
+</html>

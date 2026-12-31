@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // Theme + text size before first paint (no flash). Local only, no tracking.
+    (function () {
+      var t = null, s = null;
+      try { t = localStorage.getItem("dccv2-theme"); s = localStorage.getItem("dccv2-text-size"); } catch (e) {}
+      if (!t) t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+      if (s) document.documentElement.classList.add("text-size-" + s);
+    })();
+  </script>
+  <title>Essayez une tâche courante - Centre de confiance numérique</title>
+  <link rel="canonical" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-2-5-fr.html">
+  <link rel="alternate" hreflang="en-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-2-5.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-2-5-fr.html">
+  <link rel="alternate" hreflang="x-default" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-2-5.html">
+  <meta name="description" content="Pratique étape par étape pour envoyer un Virement Interac, prendre un rendez-vous, utiliser une carte et sauvegarder vos photos. Guide canadien gratuit.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/print.css" media="print">
+<link rel="stylesheet" href="../css/dcc-shared.css">
+</head>
+<body class="dcc-page">
+
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<!-- SHARED SHELL: header (generated from module-v2.html.tpl; identical on every page). -->
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand " href="../fr/index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Centre de confiance numérique</span></a>
+  <nav class="dcc-nav" aria-label="Navigation principale">
+   <a href="../fr/index.html">Accueil</a><a href="../fr/index.html#lessons">Leçons</a><a href="../support-directory.html">Aide (en anglais)</a>
+   <a class="lang-link" href="module-2-5.html" lang="en-CA">English</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Écouter</button>
+  <div class="text-size-group" role="group" aria-label="Taille du texte">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Texte standard">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Texte agrandi">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Très grand texte">A++</button>
+  </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Mode sombre</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Affichage</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Police de lecture</button>
+   <div class="rate-group" role="group" aria-label="Vitesse de lecture">
+    <button class="ts-btn" type="button" data-read-rate="slow">Plus lent</button><button class="ts-btn" type="button" data-read-rate="normal">Normale</button><button class="ts-btn" type="button" data-read-rate="fast">Plus rapide</button>
+   </div>
+  </div>
+ </div>
+</header>
+
+
+
+<nav class="breadcrumbs" aria-label="Fil d’Ariane">
+  <div class="container">
+    <ol>
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../fr/index.html#everyday-confidence">Au quotidien</a></li>
+      <li><span aria-current="page">Essayez une tâche courante</span></li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <header class="dcc-lesson-hero">
+      <div class="dcc-lesson-meta">
+        <a class="lesson-back" href="../fr/index.html">← Retour à l’accueil</a>
+        <span class="ttc">Environ 40 min</span>
+      </div>
+      <h1>Essayez une tâche courante</h1>
+      <p class="lead">Choisissez une tâche courante à la fois : Virement Interac, rendez-vous en ligne, itinéraires ou sauvegarde de photos. Vous pouvez répéter n’importe quelle section.</p>
+      <div class="dcc-limit-note">
+        <p><strong>Commencez doucement :</strong> Vous n’avez pas besoin de faire les huit tâches en une seule séance. Ouvrez seulement celle dont vous avez besoin aujourd’hui.</p>
+      </div>
+    </header>
+
+    <div class="dcc-lesson-paper">
+      <h2 id="start-steps">Choisissez une tâche courante pour commencer</h2>
+      <div class="walkthrough">
+        <h3>Quatre réflexes simples utiles pour chaque tâche courante</h3>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <span class="step-text"><p><strong>Vérifiez avant d’envoyer de l’argent :</strong> Revérifiez l’adresse courriel et la question de sécurité avant d’envoyer un Virement Interac.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <span class="step-text"><p><strong>Utilisez les portails officiels :</strong> Tapez vous-même l’adresse Web de votre clinique ou service au lieu de cliquer sur des liens publicitaires.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <span class="step-text"><p><strong>Regardez la carte avant de conduire :</strong> Vérifiez le trajet et les réglages audio pendant que vous êtes stationné, afin de ne pas toucher l’écran sur la route.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">4</span>
+          <span class="step-text"><p><strong>Activez la sauvegarde automatique des photos :</strong> Sauvegardez vos photos dans iCloud ou Google Photos en Wi-Fi pour garder vos souvenirs en sécurité si un téléphone est perdu.</p></span>
+        </div>
+      </div>
+
+      
+
+      <h2 id="quick-check">Petite vérification</h2>
+      <p>Une question pour chaque habileté pratiquée. Touchez la réponse qui vous semble la meilleure. Aucun pointage n’est conservé et aucune connexion n’est requise.</p>
+    <div class="lesson-quiz">
+      <div class="quiz-q" data-correct="c">
+        <h3>1. Quelle est la façon la plus sûre de communiquer la réponse de sécurité d’un Virement Interac au destinataire?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">L’écrire dans le message du Virement Interac</button>
+          <button class="quiz-opt" type="button" data-answer="b">L’envoyer dans un autre courriel juste après</button>
+          <button class="quiz-opt" type="button" data-answer="c">L’appeler et lui donner la réponse au téléphone</button>
+          <button class="quiz-opt" type="button" data-answer="d">Utiliser une réponse simple comme « oui » pour qu’elle soit facile à deviner</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. Donnez toujours la réponse de sécurité par téléphone. C’est ce qui protège le virement même si le courriel est intercepté."
+          data-wrong="La façon la plus sûre est d’appeler la personne et de lui donner la réponse au téléphone. Cela protège le virement même si le courriel est intercepté."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>2. Vous voulez prendre un rendez-vous médical en ligne. Que devez-vous vérifier avant d’entrer votre numéro de carte santé sur le site Web?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Que le site Web a une belle apparence</button>
+          <button class="quiz-opt" type="button" data-answer="b">Que l’adresse commence par https:// et affiche un cadenas</button>
+          <button class="quiz-opt" type="button" data-answer="c">Que le site Web était le premier résultat dans Google</button>
+          <button class="quiz-opt" type="button" data-answer="d">Que le site Web s’ouvre rapidement</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Bien vu. Le cadenas et https:// indiquent que vos renseignements sont chiffrés et transmis de façon sécuritaire."
+          data-wrong="Vérifiez que l’adresse commence par https:// et affiche un cadenas. Cela indique que vos renseignements sont chiffrés et transmis de façon sécuritaire."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>3. Vous utilisez une application de cartes pour un itinéraire en voiture et vous manquez un virage. Que se passe-t-il?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">L’application cesse de fonctionner et vous devez tout recommencer</button>
+          <button class="quiz-opt" type="button" data-answer="b">L’application recalcule automatiquement un nouvel itinéraire à partir de votre position actuelle</button>
+          <button class="quiz-opt" type="button" data-answer="c">Vous devez vous ranger sur le côté et chercher un nouvel itinéraire</button>
+          <button class="quiz-opt" type="button" data-answer="d">Un avis s’affiche et vous devez appeler quelqu’un à l’aide</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. Les applications de navigation recalculent automatiquement le trajet si vous manquez un virage. Inutile de vous inquiéter ou de vous arrêter."
+          data-wrong="Les applications de navigation recalculent automatiquement le trajet si vous manquez un virage, alors inutile de vous inquiéter ou de vous arrêter."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>4. Vous voulez télécharger une application météo. Un ami vous envoie par texto un lien pour la télécharger à partir d’un site Web. Que devez-vous faire?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Toucher le lien, car votre ami vous l’a recommandé et ce doit donc être sûr</button>
+          <button class="quiz-opt" type="button" data-answer="b">Aller dans l’App Store et chercher l’application météo vous-même</button>
+          <button class="quiz-opt" type="button" data-answer="c">Toucher le lien, mais fermer l’application tout de suite si elle semble étrange</button>
+          <button class="quiz-opt" type="button" data-answer="d">Demander à votre ami d’emprunter votre iPad pour l’installer à votre place</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Parfait. Téléchargez toujours vos applications directement dans l’App Store, et non à partir de liens reçus par texto ou par courriel. L’App Store est la source officielle et vérifiée d’Apple."
+          data-wrong="Téléchargez toujours vos applications directement dans l’App Store, et non à partir de liens reçus par texto ou par courriel. Cherchez plutôt l’application vous-même dans l’App Store."></div>
+      </div>
+      <div class="quiz-q" data-correct="c">
+        <h3>5. Pendant un appel FaceTime, l’image et le son coupent sans arrêt. Quelle est la cause la plus probable?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">L’écran de votre iPad est brisé</button>
+          <button class="quiz-opt" type="button" data-answer="b">FaceTime n’est pas offert au Canada</button>
+          <button class="quiz-opt" type="button" data-answer="c">Votre connexion Wi-Fi est lente ou faible</button>
+          <button class="quiz-opt" type="button" data-answer="d">L’iPad de l’autre personne est brisé</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="C’est bien cela. Un son et une image saccadés viennent presque toujours d’un signal Wi-Fi lent ou faible. Essayez de vous rapprocher de votre routeur."
+          data-wrong="Un son et une image saccadés viennent presque toujours d’un signal Wi-Fi lent ou faible. Essayez de vous rapprocher de votre routeur."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>6. Vous échappez accidentellement votre iPad et l’écran se fracasse. Vous aviez configuré Photos iCloud le mois dernier. Qu’arrive-t-il à vos photos?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Toutes vos photos sont perdues à jamais</button>
+          <button class="quiz-opt" type="button" data-answer="b">Vos photos sont en sécurité dans iCloud et peuvent être restaurées sur un nouvel iPad</button>
+          <button class="quiz-opt" type="button" data-answer="c">Vos photos sont enregistrées dans votre boîte de courriels</button>
+          <button class="quiz-opt" type="button" data-answer="d">Apple vous renverra vos photos sur une clé USB</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. Lorsque Photos iCloud est activé, toutes vos photos sont sauvegardées automatiquement. Un nouvel iPad connecté au même identifiant Apple les restaurera au complet."
+          data-wrong="Lorsque Photos iCloud est activé, vos photos sont sauvegardées automatiquement dans iCloud. Un nouvel iPad connecté au même identifiant Apple les restaurera au complet."></div>
+      </div>
+      <div class="quiz-q" data-correct="c">
+        <h3>7. Vous voulez regarder une longue vidéo sur votre iPhone. Laquelle de ces situations utilisera votre forfait de données cellulaires?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">La regarder à la maison en étant connecté à votre Wi-Fi domestique</button>
+          <button class="quiz-opt" type="button" data-answer="b">La regarder dans un café sur son Wi-Fi gratuit</button>
+          <button class="quiz-opt" type="button" data-answer="c">La regarder en marchant dans un parc sans Wi-Fi à proximité</button>
+          <button class="quiz-opt" type="button" data-answer="d">La regarder à la bibliothèque sur son Wi-Fi</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. Lorsqu’il n’y a pas de Wi-Fi, votre appareil passe à votre forfait de données cellulaires. Les vidéos consomment beaucoup de données, alors gardez leur visionnement pour les moments où vous êtes connecté au Wi-Fi."
+          data-wrong="Lorsqu’il n’y a pas de Wi-Fi (comme en marchant dans un parc), votre appareil passe à votre forfait de données cellulaires. Les vidéos consomment beaucoup de données, alors gardez leur visionnement pour le Wi-Fi."></div>
+      </div>
+      <div class="quiz-q" data-correct="c">
+        <h3>8. Un message s’affiche sur votre iPhone : « iOS 18.3 est maintenant disponible. Souhaitez-vous effectuer la mise à jour? » Ce message provient de Réglages. Que devez-vous faire?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">L’ignorer, car les mises à jour peuvent causer des problèmes</button>
+          <button class="quiz-opt" type="button" data-answer="b">Appeler Apple d’abord pour vérifier si la mise à jour est réelle</button>
+          <button class="quiz-opt" type="button" data-answer="c">Toucher Télécharger et installer, car il s’agit d’une mise à jour système légitime</button>
+          <button class="quiz-opt" type="button" data-answer="d">Supprimer le message et attendre que quelqu’un vous dise que c’est sûr</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Bien vu. Les invitations de mise à jour logicielle qui apparaissent dans l’application Réglages sont toujours légitimes, et ces mises à jour sont importantes pour votre sécurité. Ce sont les mises à jour proposées dans des fenêtres surgissantes sur des sites Web ou par texto que vous devez ignorer."
+          data-wrong="Les invitations de mise à jour logicielle qui apparaissent dans l’application Réglages sont toujours légitimes et importantes pour votre sécurité. Ce sont celles qui arrivent par des fenêtres surgissantes sur des sites Web ou par texto que vous devez ignorer."></div>
+      </div>
+    </div>
+
+      <h2 id="more-detail">Plus de détails et guides étape par étape</h2>
+      <p>Ouvrez n’importe quelle section ci-dessous pour lire l’explication complète, les exemples et les conseils pratiques.</p>
+      <details class="dcc-detail">
+        <summary>Exemple fictif : l’histoire de Dorothy</summary>
+        <p>Dorothy, 76 ans, habite à St. Thomas. Pendant des années, elle s’est fiée à son fils pour prendre ses rendez-vous, faire des virements d’argent et obtenir des itinéraires. Puis son fils a déménagé à Calgary. « Il fallait bien que j’apprenne, raconte-t-elle, sinon j’allais rester bloquée. »</p>
+    <p>Avec un peu de pratique patiente, Dorothy envoie maintenant des Virements Interac à ses petits-enfants, prend elle-même ses rendez-vous de physiothérapie en ligne et appelle son fils en vidéo tous les dimanches. « Mon iPad fait bien plus de choses que je l’aurais cru possible, dit-elle. J’avais simplement besoin que quelqu’un me montre les étapes. »</p>
+    <p>Cette leçon est ce guide patient. Huit tâches de la vie courante, une étape à la fois.</p>
+
+    <div class="coach-block">
+      <div class="coach-body">
+        <span class="coach-label">De la part de votre accompagnateur</span>
+        <p>Les tâches courantes, comme renommer un fichier ou retrouver un téléchargement, semblent anodines, mais ce sont souvent les moments où beaucoup de gens abandonnent en silence. Si vous avez déjà fixé votre écran en pensant que tout le monde sait faire cela naturellement, détrompez-vous. Personne ne naît en sachant où se trouve le dossier Téléchargements. Chaque étape que vous pratiquez ici, c’est un moment de frustration en moins plus tard.</p>
+      </div>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Section 1 : Comment envoyer un Virement Interac en toute sécurité</summary>
+        <p>Un Virement Interac vous permet d’envoyer de l’argent directement de votre compte bancaire à une autre personne, en utilisant seulement son adresse courriel ou son numéro de téléphone. C’est l’une des façons les plus courantes au Canada de se payer entre proches, par exemple pour un loyer, partager une facture ou envoyer un cadeau d’anniversaire à un petit-enfant. La plupart des banques canadiennes l’offrent directement dans leur application sur iPad ou iPhone. Les étapes sont semblables peu importe votre banque.</p>
+
+    <div class="walkthrough">
+      <h3>Comment envoyer un Virement Interac (la plupart des banques)</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’application de votre banque sur votre iPad ou votre iPhone et connectez-vous.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Cherchez une section appelée <strong>Virement Interac</strong>, <strong>Envoyer de l’argent</strong> ou <strong>Payer et virer</strong>. Elle se trouve habituellement dans le menu principal ou sur le tableau de bord.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez <strong>Envoyer</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Choisissez ou ajoutez un <strong>destinataire</strong>. Entrez son adresse courriel ou son numéro de téléphone exactement tel qu’il vous l’a donné.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Tapez le <strong>montant</strong> que vous voulez envoyer.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Ajoutez un <strong>message</strong> si vous le souhaitez (facultatif), par exemple « Bonne fête! » ou « Pour l’épicerie ».</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">7</span>
+        <span class="step-text"><p>Créez une <strong>question de sécurité</strong> et sa réponse, quelque chose que seul le destinataire connaît. Donnez-lui la réponse séparément (par téléphone, pas dans le message du Virement Interac).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">8</span>
+        <span class="step-text"><p>Relisez attentivement les détails, puis touchez <strong>Envoyer</strong>. Vous recevrez une confirmation que le virement a bien été envoyé.</p></span>
+      </div>
+    </div>
+
+    <div class="three-second-rule">
+      <h3>La règle des 3 secondes pour les Virements Interac</h3>
+      <ol class="tsr-steps">
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg><span class="tsr-name">Arrêtez</span> Revérifiez l’adresse courriel ou le numéro de téléphone avant de toucher Envoyer. Un Virement Interac envoyé à la mauvaise adresse est très difficile à récupérer.</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4.5h-4.5"/><path d="M12 8v4l2.5 2"/></svg><span class="tsr-name">Respirez</span> Connaissez-vous réellement cette personne? Vous a-t-elle demandé de l’argent dans un message auquel vous ne vous attendiez pas? Si oui, arrêtez-vous et vérifiez en l’appelant d’abord.</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="m8 10.5 2 2 3.5-4"/></svg><span class="tsr-name">Vérifiez</span> Les vraies banques et l’Agence du revenu du Canada ne vous demanderont jamais de payer par Virement Interac.</li>
+      </ol>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Bon à savoir</span>
+      <p>Une fois que le destinataire a accepté votre Virement Interac, il ne peut plus être annulé. Avant d’envoyer, vérifiez toujours que l’adresse courriel ou le numéro de téléphone est exact. Si vous l’envoyez par mégarde à la mauvaise adresse et que le virement n’a pas encore été accepté, votre banque pourra peut-être l’annuler. Appelez-la tout de suite.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Section 2 : Comment prendre un rendez-vous médical en ligne</summary>
+        <p>En Ontario, de nombreux médecins, cliniques et spécialistes vous permettent maintenant de prendre rendez-vous sur leur site Web ou au moyen d’un portail patient. C’est plus rapide que d’attendre en ligne au téléphone, et vous pouvez le faire à n’importe quelle heure sur votre iPad ou votre iPhone. Le portail patient le plus répandu en Ontario est <strong>MyChart</strong> (utilisé par de nombreux hôpitaux et cliniques). Votre médecin peut aussi utiliser son propre système de prise de rendez-vous. Ces étapes présentent la démarche générale. Les boutons peuvent varier légèrement d’un site à l’autre.</p>
+
+    <div class="walkthrough">
+      <h3>Comment prendre un rendez-vous en ligne (étapes générales)</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Demandez au cabinet de votre médecin l’adresse de son site de rendez-vous en ligne ou le nom de son portail patient. Prenez-la en note.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Ouvrez <strong>Safari</strong> sur votre iPad ou votre iPhone et tapez l’adresse du site Web.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>S’il s’agit de votre première visite, cherchez un bouton <strong>S’inscrire</strong> ou <strong>Créer un compte</strong>. On vous demandera habituellement votre numéro de carte santé et votre adresse courriel.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Une fois inscrit, connectez-vous avec votre adresse courriel et votre mot de passe.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Cherchez un bouton qui dit <strong>Prendre rendez-vous</strong>, <strong>Demander une visite</strong> ou <strong>Planifier</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Choisissez le <strong>type de rendez-vous</strong> (par exemple : « Examen annuel », « Suivi », « En personne » ou « Consultation virtuelle »).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">7</span>
+        <span class="step-text"><p>Sélectionnez une <strong>date et une heure</strong> dans le calendrier offert. Touchez la plage horaire qui vous convient.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">8</span>
+        <span class="step-text"><p>Vérifiez vos renseignements et touchez <strong>Réserver</strong> ou <strong>Confirmer le rendez-vous</strong>. Vous devriez recevoir un courriel de confirmation.</p></span>
+      </div>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">La règle des 3 secondes pour les sites de santé</span>
+      <p>Avant d’entrer votre numéro de carte santé ou vos renseignements personnels, vérifiez qu’il s’agit bien de l’adresse exacte fournie par le cabinet de votre médecin, et qu’elle commence par <strong>https://</strong> avec une icône de cadenas dans la barre d’adresse. Le cadenas indique que votre connexion est privée. Il ne prouve pas que le site est authentique, car de faux sites peuvent aussi en afficher un. N’entrez jamais de renseignements médicaux sur un site trouvé en cliquant sur un lien quelconque dans un courriel.</p>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Conseil pratique</span>
+      <p>Après avoir réservé, faites une capture d’écran de la page de confirmation. Sur iPad ou iPhone, appuyez en même temps sur le <strong>bouton latéral</strong> et le bouton <strong>Volume +</strong> (augmenter le volume). La capture s’enregistre dans votre application Photos. Vous gardez ainsi une trace de la date et de l’heure même si le courriel de confirmation est difficile à retrouver plus tard.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Section 3 : Comment utiliser une application de cartes pour obtenir un itinéraire</summary>
+        <p>Une application de cartes vous donne gratuitement des directives étape par étape partout au Canada. Elle connaît la circulation en temps réel, les fermetures de routes et même les trajets d’autobus. Voyez-la comme un copilote patient assis à côté de vous : elle recalcule le trajet si vous manquez un virage et ne s’impatiente jamais. L’application Plans (Apple Maps) est déjà installée sur la plupart des iPhone et des iPad. Vous pouvez aussi utiliser Google Maps. Les deux fonctionnent de la même façon pour obtenir un itinéraire de base.</p>
+
+    <div class="walkthrough">
+      <h3>Comment obtenir un itinéraire dans Plans (Apple Maps)</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Repérez l’application <strong>Plans</strong> (Maps) sur votre écran d’accueil. Son icône ressemble à une carte routière avec une épingle rouge.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez la <strong>barre de recherche</strong> au bas de l’écran et tapez votre destination, par exemple « St. Thomas Elgin General Hospital ».</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez le bon résultat dans la liste. Une carte s’affiche pour montrer l’emplacement.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Touchez le bouton <strong>Itinéraires</strong> (le bouton bleu en bas ou l’icône de voiture ou de piéton).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Choisissez votre mode de déplacement : <strong>Voiture</strong>, <strong>À pied</strong> ou <strong>Transport</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Touchez <strong>Aller</strong>. L’application annoncera chaque virage à voix haute pour que vous puissiez garder les yeux sur la route.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">7</span>
+        <span class="step-text"><p>Pour arrêter la navigation, touchez n’importe où sur l’écran, puis touchez <strong>Terminer</strong> ou <strong>Annuler l’itinéraire</strong>.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Conseil pratique</span>
+      <p>Vous pouvez chercher votre destination avant de quitter la maison, afin de savoir combien de temps durera le trajet et quelle route prévoir. Touchez simplement <strong>Partir maintenant</strong> ou entrez une heure de départ pour voir l’heure d’arrivée estimée. C’est particulièrement utile pour les rendez-vous médicaux où il importe d’arriver à l’heure.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Section 4 : Comment télécharger et utiliser une application en toute sécurité</summary>
+        <p>Votre iPad et votre iPhone donnent accès à des millions d’applications dans l’<strong>App Store</strong>, et la grande majorité sont entièrement sûres et gratuites à télécharger. Les applications peuvent vous aider pour tout : lire les nouvelles, appeler votre famille ou faire le suivi de vos médicaments. Télécharger une application dans l’App Store est sûr parce qu’Apple vérifie chaque application avant de la publier. Malgré tout, quelques habitudes simples vous aideront à rester protégé.</p>
+
+    <div class="walkthrough">
+      <h3>Comment télécharger une application dans l’App Store</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Repérez l’application <strong>App Store</strong> sur votre écran d’accueil. C’est un carré bleu avec une lettre « A » blanche faite de crayons.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez l’icône <strong>Rechercher</strong> (une loupe) dans le coin inférieur droit.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Tapez le nom de l’application recherchée, par exemple « Zoom » ou « Radio-Canada Info ».</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Regardez les résultats. Vérifiez le nom de l’application, le nom du développeur et la note en étoiles. Les applications fiables comptent des milliers d’avis et un nom de développeur reconnaissable.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Touchez l’application pour voir sa fiche complète. Lisez les premiers commentaires pour vous assurer que les autres utilisateurs ont eu une bonne expérience.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Touchez <strong>Obtenir</strong> (pour les applications gratuites) ou le bouton indiquant le prix (pour les applications payantes). On pourrait vous demander de confirmer avec Face ID ou le mot de passe de votre identifiant Apple.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">7</span>
+        <span class="step-text"><p>Attendez la fin du téléchargement. L’application apparaît sur votre écran d’accueil.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">8</span>
+        <span class="step-text"><p>Lorsque vous ouvrez l’application pour la première fois, elle peut demander des autorisations (localisation, caméra, notifications). Touchez <strong>Autoriser</strong> seulement pour ce qui a du sens par rapport à ce que fait l’application.</p></span>
+      </div>
+    </div>
+
+    <div class="three-second-rule">
+      <h3>La règle des 3 secondes pour télécharger une application</h3>
+      <ol class="tsr-steps">
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg><span class="tsr-name">Arrêtez</span> Quelqu’un vous a-t-il envoyé un lien pour télécharger une application en dehors de l’App Store? C’est un signal d’alerte. Téléchargez toujours vos applications dans l’App Store, jamais à partir d’un lien sur un site Web.</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4.5h-4.5"/><path d="M12 8v4l2.5 2"/></svg><span class="tsr-name">Respirez</span> L’application demande-t-elle plus d’autorisations qu’elle n’en a besoin? Une application de recettes n’a aucune raison d’accéder à vos contacts.</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="m8 10.5 2 2 3.5-4"/></svg><span class="tsr-name">Vérifiez</span> Vérifiez les avis et le nom du développeur. Une vraie application d’une organisation connue affiche clairement le nom de l’éditeur, comme « Apple Inc. » ou « CBC/Radio-Canada ».</li>
+      </ol>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Conseil pratique</span>
+      <p>Si une application téléchargée ne vous convient finalement pas, il est facile de la supprimer. Appuyez longuement sur son icône sur l’écran d’accueil jusqu’à ce qu’un petit menu s’affiche, puis touchez <strong>Supprimer l’app</strong>, puis <strong>Supprimer l’app</strong> pour confirmer. L’application et ses données sont retirées de votre appareil. Supprimer une application n’annule pas un abonnement payant. Annulez-le d’abord : ouvrez Réglages, touchez votre nom, puis Abonnements.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Section 5 : Comment faire un appel vidéo sur un iPad ou un iPhone</summary>
+        <p>Un appel vidéo vous permet de voir le visage de la personne à qui vous parlez, qu’elle soit dans la ville voisine ou à l’autre bout du pays. FaceTime est intégré à chaque iPhone et iPad, et il est gratuit tant que vous êtes connecté au Wi-Fi. Si un proche utilise un téléphone Android, vous pouvez plutôt l’appeler en vidéo avec <strong>Zoom</strong>, <strong>WhatsApp</strong> ou <strong>Google Meet</strong>. Toutes ces applications sont gratuites et fonctionnent sur iPad.</p>
+
+    <div class="walkthrough">
+      <h3>Comment faire un appel vidéo FaceTime</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Repérez l’application <strong>FaceTime</strong> sur votre écran d’accueil. Elle ressemble à un carré vert avec une caméra vidéo blanche.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez le bouton <strong>+</strong> (plus) dans le coin supérieur droit.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Tapez le nom, le numéro de téléphone ou l’adresse courriel de la personne que vous voulez appeler. Son nom apparaîtra si elle figure dans vos Contacts.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Touchez <strong>Vidéo</strong> pour lancer un appel vidéo, ou <strong>Audio</strong> pour la voix seulement.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Votre appel se connecte. Vous verrez votre propre visage dans un petit cadre dans un coin. Vous pouvez toucher et glisser ce cadre pour le déplacer hors de votre vue.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Pendant l’appel, touchez l’écran pour afficher les commandes. Vous pouvez couper votre micro (bouton microphone), éteindre votre caméra (bouton caméra) ou mettre fin à l’appel (bouton téléphone rouge).</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Conseil pratique</span>
+      <p>Pour un appel vidéo plus agréable, posez votre iPad sur un support ou appuyez-le contre un objet pour qu’il soit à la hauteur de vos yeux. Un bon éclairage fait toute la différence. Asseyez-vous face à une fenêtre si possible, afin que la lumière éclaire votre visage plutôt que de venir de derrière vous. Si l’appel coupe ou fige, rapprochez-vous de votre routeur Wi-Fi.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Section 6 : Comment sauvegarder vos photos sur iCloud</summary>
+        <p>Vos photos sont précieuses : anniversaires, petits-enfants, vacances et moments du quotidien impossibles à remplacer. La sauvegarde iCloud signifie qu’une copie de toutes vos photos est enregistrée automatiquement dans l’espace de stockage sécurisé d’Apple. Si votre iPad est un jour perdu, volé ou brisé, vos photos restent en sécurité et peuvent être restaurées sur un nouvel appareil. Apple offre 5 Go de stockage iCloud gratuit. La plupart des gens trouvent que cet espace se remplit vite avec des photos; envisagez donc <span data-claim="icloud-plus-50gb-price" data-src="Apple vendor pricing, iCloud+ 50GB tier, Canadian pricing" data-v="3" data-c="2" data-verified="2026-09-14">le forfait de 50 Go à 1,29 $ par mois</span>. Cela en vaut la peine pour avoir l’esprit tranquille.</p>
+
+    <div class="walkthrough">
+      <h3>Comment activer Photos iCloud</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’application <strong>Réglages</strong> (l’icône d’engrenage gris sur votre écran d’accueil).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez votre <strong>nom</strong> tout en haut de Réglages (cela ouvre les réglages de votre identifiant Apple).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez <strong>iCloud</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Touchez <strong>Photos</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Assurez-vous que <strong>Synchroniser cet iPhone</strong> (ou « Synchroniser cet iPad ») est activé. Le bouton doit être vert.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Choisissez <strong>Optimiser le stockage de l’iPhone</strong>. Cela garde des copies plus légères sur votre appareil et les originaux en pleine qualité dans iCloud, ce qui libère de l’espace sur votre appareil.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">7</span>
+        <span class="step-text"><p>Vos photos sont maintenant sauvegardées automatiquement chaque fois que votre iPad est connecté au Wi-Fi. Vous n’avez rien d’autre à faire. Tout se passe en arrière-plan.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Conseil pratique</span>
+      <p>Pour vérifier que votre sauvegarde fonctionne, allez dans <strong>Réglages</strong>, touchez votre nom, puis <strong>iCloud</strong>, puis <strong>Sauvegarde iCloud</strong>, et regardez la date et l’heure de la dernière sauvegarde réussie. S’il est indiqué « Dernière sauvegarde réussie : Aujourd’hui », tout est en ordre. S’il n’y a pas eu de sauvegarde depuis plusieurs jours, assurez-vous que votre iPad est branché et connecté au Wi-Fi.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Section 7 : Comment vérifier votre utilisation de données</summary>
+        <p>Votre iPhone ou votre iPad utilise des <strong>données</strong> pour se connecter à Internet lorsque vous n’êtes pas sur votre Wi-Fi domestique, par exemple lorsque vous faites des achats, êtes à la clinique ou rendez visite à un ami. Votre forfait téléphonique comprend une quantité précise de données chaque mois, et dépasser cette limite peut entraîner des frais supplémentaires de votre fournisseur. Vérifier votre utilisation de données prend environ 30 secondes et peut vous éviter une mauvaise surprise sur votre facture.</p>
+
+    <div class="walkthrough">
+      <h3>Comment vérifier l’utilisation de données sur iPhone ou iPad</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’application <strong>Réglages</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez <strong>Réseau cellulaire</strong> (sur iPhone) ou <strong>Données mobiles</strong> (sur certains modèles d’iPad dotés d’un forfait de données).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>En haut, vous verrez <strong>Période en cours</strong>. Cela indique la quantité de données utilisées depuis la dernière remise à zéro du compteur.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Faites défiler vers le bas pour voir la liste des applications et la quantité de données utilisées par chacune. Cela vous aide à repérer celles qui en consomment le plus.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Pour remettre ce compteur à zéro au début de chaque cycle de facturation, faites défiler tout en bas et touchez <strong>Réinitialiser les statistiques</strong>.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Conseil pratique</span>
+      <p>Regarder des vidéos en continu (comme YouTube ou Netflix) consomme une grande quantité de données très rapidement. Dès que possible, regardez vos vidéos à la maison sur le Wi-Fi plutôt que sur les données cellulaires. Pour vérifier si votre appareil est sur le Wi-Fi, cherchez l’icône Wi-Fi (des lignes courbes) dans le coin supérieur droit de l’écran. Si vous la voyez, vous êtes sur le Wi-Fi et n’utilisez pas votre forfait de données.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Section 8 : Comment mettre à jour vos applications et votre logiciel</summary>
+        <p>Garder vos applications et le logiciel de votre appareil à jour est l’une des choses les plus importantes pour votre sécurité. Les mises à jour corrigent des failles que des pirates pourraient exploiter, ajoutent de nouvelles fonctions utiles et assurent le bon fonctionnement de votre appareil. Voyez cela comme un rappel de vaccin : cela garde votre appareil en santé. Mettre à jour est gratuit et sécuritaire. Cela ne supprime ni vos photos, ni vos messages, ni vos réglages.</p>
+
+    <div class="walkthrough">
+      <h3>Comment mettre à jour vos applications</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’application <strong>App Store</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez votre <strong>photo de profil ou vos initiales</strong> dans le coin supérieur droit.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Faites défiler vers le bas jusqu’à <strong>Mises à jour disponibles</strong>. Toutes les applications ayant une mise à jour y sont affichées.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Touchez <strong>Tout mettre à jour</strong> pour mettre à jour toutes les applications d’un coup, ou touchez <strong>Mettre à jour</strong> à côté de chaque application.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Attendez que les mises à jour se téléchargent et s’installent. Cela prend habituellement de 1 à 3 minutes selon la vitesse de votre Wi-Fi.</p></span>
+      </div>
+    </div>
+
+    <div class="walkthrough">
+      <h3>Comment mettre à jour iOS (le système d’exploitation de l’iPad ou de l’iPhone)</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez <strong>Réglages</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez <strong>Général</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez <strong>Mise à jour logicielle</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Si une mise à jour est disponible, touchez <strong>Télécharger et installer</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Votre appareil pourrait devoir redémarrer. C’est tout à fait normal. Il se rallumera de lui-même après quelques minutes.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Conseil pratique</span>
+      <p>Vous pouvez activer les <strong>Mises à jour automatiques</strong> pour que votre iPad installe les mises à jour tout seul durant la nuit pendant qu’il recharge. Allez dans <strong>Réglages</strong>, puis <strong>App Store</strong>, puis <strong>Mises à jour d’apps</strong> et activez le bouton. Pour les mises à jour d’iOS, allez dans <strong>Réglages</strong>, puis <strong>Général</strong>, puis <strong>Mise à jour logicielle</strong>, puis <strong>Mises à jour automatiques</strong> et activez toutes les options. Une fois réglé, vous n’aurez plus à y penser.</p>
+    </div>
+      </details>
+
+      <h2 id="lesson-progress">Votre progression</h2>
+      <p>Cochez ce que vous avez pratiqué. Enregistré dans ce navigateur seulement.</p>
+      <section class="small-wins" aria-label="Progression des exercices">
+        <p class="sw-label"><span>Étapes pratiquées</span> <span data-sw-count="module-2-5">0 sur 8</span></p>
+        <div class="sw-track"><div class="sw-fill" data-sw-fill="module-2-5"></div></div>
+      </section>
+      <ul class="checklist" data-checklist="module-2-5">
+        <li class="check-item"><input type="checkbox" id="module-2-5-1"><label for="module-2-5-1">Je peux envoyer un Virement Interac en toute sécurité, y compris la question de sécurité</label></li>
+      <li class="check-item"><input type="checkbox" id="module-2-5-2"><label for="module-2-5-2">Je sais comment trouver le portail de rendez-vous en ligne de mon médecin et prendre un rendez-vous</label></li>
+      <li class="check-item"><input type="checkbox" id="module-2-5-3"><label for="module-2-5-3">Je peux utiliser Plans (Apple Maps) ou Google Maps pour obtenir un itinéraire étape par étape</label></li>
+      <li class="check-item"><input type="checkbox" id="module-2-5-4"><label for="module-2-5-4">Je sais comment télécharger une application en toute sécurité dans l’App Store</label></li>
+      <li class="check-item"><input type="checkbox" id="module-2-5-5"><label for="module-2-5-5">Je peux lancer un appel vidéo FaceTime sur mon iPad ou mon iPhone</label></li>
+      <li class="check-item"><input type="checkbox" id="module-2-5-6"><label for="module-2-5-6">J’ai activé Photos iCloud et mes photos sont sauvegardées</label></li>
+      <li class="check-item"><input type="checkbox" id="module-2-5-7"><label for="module-2-5-7">Je sais comment vérifier mon utilisation de données cellulaires dans Réglages</label></li>
+      <li class="check-item"><input type="checkbox" id="module-2-5-8"><label for="module-2-5-8">Je peux mettre à jour mes applications et le logiciel iOS pour garder mon appareil sécuritaire</label></li>
+      </ul>
+
+      <section class="send-lesson" aria-labelledby="send-h">
+        <h2 id="send-h">Partager cette leçon</h2>
+        <p>Envoyez ce lien à un proche. Aucun compte requis.</p>
+        <div class="send-row">
+          <button class="btn btn-secondary" type="button" data-copy-link>Copier le lien de cette leçon</button>
+          <span class="send-done" data-copy-done hidden>Copié. Collez-le dans un texto ou un courriel.</span>
+        </div>
+        <input class="visually-hidden" type="text" data-copy-field hidden readonly aria-label="Lien vers cette leçon">
+      </section>
+
+      <div class="dcc-next-bar">
+        <a class="btn btn-secondary" href="../fr/index.html">← Retour à l’accueil</a>
+        <a class="btn btn-primary" href="module-5-fr.html">Suivant : Envoyez un courriel ou un texto →</a>
+      </div>
+    </div>
+
+    <nav class="related-modules" aria-label="Poursuivre votre apprentissage">
+      <h2>Et maintenant, où aller?</h2>
+      <div class="related-grid">
+        <a class="related-card" href="module-6-fr.html">
+          <span class="related-num">Protégez votre argent</span>
+          <span class="related-name">Utilisez votre application bancaire</span>
+          <span class="related-desc">Trouvez l’application officielle de votre banque et exercez-vous à consulter vos comptes.</span>
+        </a>
+        <a class="related-card" href="module-3-fr.html">
+          <span class="related-num">Protégez votre argent</span>
+          <span class="related-name">Gérez vos mots de passe</span>
+          <span class="related-desc">Créez des mots de passe plus solides et retrouvez l’accès à vos comptes.</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</main>
+
+<!-- SHARED SHELL: footer (identical on every page). -->
+<footer class="site-footer">
+  <div class="container">
+    <p>Le Centre de confiance numérique est une initiative communautaire gratuite de Two Birds Innovation, au Canada. Conseils de sécurité en langage clair, et non des conseils juridiques.</p>
+    <ul class="footer-links">
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../final-quiz.html">Évaluation finale (en anglais seulement)</a></li>
+      <li><a href="../for-families.html">Pour les familles (en anglais seulement)</a></li>
+      <li><a href="../fr/about.html">À propos de nous</a></li>
+      <li><a href="../faq.html">FAQ (en anglais seulement)</a></li>
+      <li><a href="../fr/glossaire.html">Glossaire</a></li>
+      <li><a href="../fr/privacy.html">Confidentialité</a></li>
+      <li><a href="../fr/terms.html">Conditions d’utilisation</a></li>
+      <li><a href="../disclaimer.html">Avis de non-responsabilité (en anglais seulement)</a></li>
+      <li><a href="../support-directory.html">Obtenir de l’aide (en anglais seulement)</a></li>
+      <li><a class="lang-link" href="module-2-5.html" lang="en-CA" hreflang="en-CA">English</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="../js/dcc.js"></script>
+<script src="../js/readaloud-discoverable.js"></script>
+<script src="../js/module.js"></script>
+<!-- Beta cohort (S-DCC-BETA-CONFIDENCE-001 / S-DCC-BETA-FEEDBACK-SURFACE-001, 2026-07-27).
+     beta.js supplies the DCCBeta identity API; confidence-quiz.js renders for the beta
+     cohort only; feedback-inflow.js must precede feedback-widget.js so the no-floating-
+     button flag is set before the widget boots (PRODUCT.md anti-reference). -->
+<script src="../js/beta.js"></script>
+<script src="../js/beta-collapsible-banner.js"></script>
+<script src="../js/confidence-quiz.js"></script>
+<script src="../js/feedback-inflow.js"></script>
+<script src="../feedback-widget.js"></script>
+</body>
+</html>

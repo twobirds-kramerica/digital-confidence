@@ -13,297 +13,105 @@
       if (s) document.documentElement.classList.add("text-size-" + s);
     })();
   </script>
-  <title>Services bancaires et transactions - Centre de confiance numérique</title>
+  <title>Utilisez votre application bancaire - Centre de confiance numérique</title>
   <link rel="canonical" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-6-fr.html">
   <link rel="alternate" hreflang="en-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-6.html">
   <link rel="alternate" hreflang="fr-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-6-fr.html">
   <link rel="alternate" hreflang="x-default" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-6.html">
-  <meta name="description" content="Comment vérifier votre solde, payer vos factures et magasiner en ligne en toute sécurité, depuis votre appareil. Leçon gratuite, en langage clair, pour les aînés du Canada. Aucun compte requis.">
+  <meta name="description" content="Trouvez l’application officielle de votre banque, vérifiez votre solde et payez vos factures prudemment depuis la maison.">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="../manifest.json">
   <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="../css/tokens.css">
-  <link rel="stylesheet" href="../css/core.css">
   <link rel="stylesheet" href="../css/print.css" media="print">
+<link rel="stylesheet" href="../css/dcc-shared.css">
 </head>
 <body>
 
 <a class="skip-link" href="#main">Aller au contenu principal</a>
 
 <!-- SHARED SHELL: header (generated from module-v2.html.tpl; identical on every page). -->
-<header class="site-header">
-  <div class="container">
-    <a class="brand" href="../fr/index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Centre de confiance numérique</a>
-    <span class="secure-badge"><span aria-hidden="true">🔒</span> Connexion sécurisée<span class="ca-badge" aria-label="Canadien"><svg class="ca-leaf" viewBox="490 350 3820 4130" aria-hidden="true" focusable="false"><path fill="currentColor" d="m2490 4430-45-863a95 95 0 0 1 111-98l859 151-116-320a65 65 0 0 1 20-73l941-762-212-99a65 65 0 0 1-34-79l186-572-542 115a65 65 0 0 1-73-38l-105-247-423 454a65 65 0 0 1-111-57l204-1052-327 189a65 65 0 0 1-91-27l-332-652-332 652a65 65 0 0 1-91 27l-327-189 204 1052a65 65 0 0 1-111 57l-423-454-105 247a65 65 0 0 1-73 38l-542-115 186 572a65 65 0 0 1-34 79l-212 99 941 762a65 65 0 0 1 20 73l-116 320 859-151a95 95 0 0 1 111 98l-45 863z"/></svg><span class="ca-badge-label" aria-hidden="true">Canadien</span></span></span>
-    <a class="lang-link" href="module-6.html" lang="en-CA" hreflang="en-CA">English</a>
-    <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">
-      <span aria-hidden="true">⚙</span> Affichage
-    </button>
-    <div class="header-tools" id="display-settings" hidden>
-      <div class="text-size-group" role="group" aria-label="Taille du texte">
-        <span class="group-label" aria-hidden="true">Taille du texte</span>
-        <button class="ts-btn" type="button" data-text-size="s" aria-pressed="false" aria-label="Texte plus petit">A−</button>
-        <button class="ts-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Texte standard">A</button>
-        <button class="ts-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Texte plus grand">A+</button>
-      </div>
-      <div class="read-group" role="group" aria-label="Écouter cette page">
-        <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">🔊 Écouter cette page</button>
-        <div class="rate-group" role="group" aria-label="Vitesse de lecture">
-          <button class="ts-btn rate-btn" type="button" data-read-rate="slow" aria-pressed="false">Plus lent</button>
-          <button class="ts-btn rate-btn" type="button" data-read-rate="normal" aria-pressed="true">Normale</button>
-          <button class="ts-btn rate-btn" type="button" data-read-rate="fast" aria-pressed="false">Plus rapide</button>
-        </div>
-      </div>
-      <button class="theme-btn" type="button" data-theme-toggle aria-pressed="false">🌙 Mode sombre</button>
-      <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">👓 Police pour la dyslexie</button>
-    </div>
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand " href="../fr/index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Centre de confiance numérique</span></a>
+  <nav class="dcc-nav" aria-label="Navigation principale">
+   <a href="../fr/index.html">Accueil</a><a href="../fr/index.html#lessons">Leçons</a><a href="../support-directory.html">Aide (en anglais)</a>
+   <a class="lang-link" href="module-6.html" lang="en-CA">English</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Écouter</button>
+  <div class="text-size-group" role="group" aria-label="Taille du texte">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Texte standard">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Texte agrandi">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Très grand texte">A++</button>
   </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Mode sombre</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Affichage</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Police de lecture</button>
+   <div class="rate-group" role="group" aria-label="Vitesse de lecture">
+    <button class="ts-btn" type="button" data-read-rate="slow">Plus lent</button><button class="ts-btn" type="button" data-read-rate="normal">Normale</button><button class="ts-btn" type="button" data-read-rate="fast">Plus rapide</button>
+   </div>
+  </div>
+ </div>
 </header>
 
-<nav class="primary-nav" aria-label="Sections des leçons">
-  <div class="container">
-    <a href="../fr/index.html">Toutes les leçons</a>
-    <a href="../fr/index.html#everyday-confidence">Confiance au quotidien</a>
-    <a href="../fr/index.html#protect-money" aria-current="page">Protégez votre argent</a>
-    <a href="../for-families.html">Pour les familles (en anglais seulement)</a>
-    <a href="../support-directory.html">Obtenir de l’aide (en anglais seulement)</a>
-    <a href="../final-quiz.html">Évaluation finale</a>
-  </div>
-</nav>
+
 
 <nav class="breadcrumbs" aria-label="Fil d’Ariane">
   <div class="container">
     <ol>
-      <li><a href="../fr/index.html">Toutes les leçons</a></li>
+      <li><a href="../fr/index.html">Accueil</a></li>
       <li><a href="../fr/index.html#protect-money">Protégez votre argent</a></li>
-      <li><span aria-current="page">Services bancaires et transactions</span></li>
+      <li><span aria-current="page">Utilisez votre application bancaire</span></li>
     </ol>
   </div>
 </nav>
 
-<main id="main">
+<main id="main" tabindex="-1">
   <div class="container">
-
-    <a class="lesson-back" href="../fr/index.html">← Retour à toutes les leçons</a>
-
-    <p class="lesson-category"><span aria-hidden="true">🏦</span> Services bancaires</p>
-    <h1>Services bancaires et transactions</h1>
-    <p class="lesson-time"><span aria-hidden="true">⏱</span> Environ 15 minutes, à votre rythme</p>
-
-    <!-- Brenda: the first thing a nervous reader sees removes a fear. -->
-    <p class="reassurance"><span aria-hidden="true">✅</span> Vous êtes en lieu sûr. Rien sur cette page ne peut endommager votre appareil.</p>
-
-    <p class="lead">Comment vérifier votre solde, payer vos factures et faire des achats sûrs en ligne, depuis votre propre appareil.</p>
-
-    <h2>L’histoire de Jean</h2>
-    <p>Jean, 73 ans, se rendait en voiture à sa succursale bancaire tous les vendredis pour vérifier le solde de son compte. Pluie, neige, travaux : rien ne l’arrêtait. Elle faisait confiance à la caissière et elle faisait confiance au reçu imprimé.</p>
-    <p>Puis la pandémie a tout changé. La succursale a réduit ses heures, les files étaient longues, et la fille de Jean lui a proposé d’essayer les services bancaires mobiles. « J’étais terrifiée, se rappelle Jean. Et si quelqu’un volait mon argent par le téléphone? Et si j’appuyais sur le mauvais bouton et que j’envoyais mes économies quelque part par accident? »</p>
-    <p>La fille de Jean s’est assise avec elle et lui a fait découvrir l’application RBC, étape par étape. Elles ont vérifié son solde ensemble. Elles ont regardé les transactions récentes. Jean a réalisé que tout ce qu’elle pouvait voir au comptoir de la banque, elle pouvait le voir sur son iPad, sans quitter sa cuisine.</p>
-    <p>« Je vais encore à la succursale parfois, dit Jean avec un sourire. Mais maintenant, c’est parce que je le veux, pas parce que je le dois. Et je vérifie mon solde chaque matin avec mon café. »</p>
-
-    <div class="coach-block">
-      <img class="coach-mark" src="../assets/characters/margaret-welcome.png" alt="" aria-hidden="true">
-      <div class="coach-body">
-        <span class="coach-label">Mot de votre coach</span>
-        <p>Les services bancaires en ligne, c’est le sujet où presque tout le monde ressent le plus de peur, et cette peur se comprend : c’est votre argent. Mais pensez-y : les banques ont consacré des décennies et des milliards de dollars à protéger ces systèmes, et si jamais vous voyez une opération que vous n’avez pas faite, vous pouvez appeler votre banque sans tarder. Être prudent, c’est sage. Avoir peur, c’est facultatif.</p>
+    <header class="dcc-lesson-hero">
+      <div class="dcc-lesson-meta">
+        <a class="lesson-back" href="../fr/index.html">← Retour à l’accueil</a>
+        <span class="ttc">Environ 15 min</span>
       </div>
-    </div>
-
-    <h2>Pourquoi les services bancaires en ligne sont plus sûrs que vous le pensez</h2>
-
-    <p>Cela pourrait vous surprendre, mais les services bancaires en ligne par l’application officielle de votre banque sont extrêmement sécuritaires. Voici pourquoi :</p>
-
-    <ul>
-      <li><strong>Les applications bancaires utilisent le chiffrement.</strong> Le chiffrement brouille vos renseignements de sorte que même si quelqu’un les interceptait, il ne verrait que du charabia. C’est comme écrire une lettre dans un code secret que seuls vous et la banque connaissez.</li>
-      <li><strong>Votre banque surveille les activités inhabituelles.</strong> Si quelqu’un tente de se connecter depuis un endroit inconnu ou de faire un achat inhabituel, les systèmes de sécurité de votre banque le signalent immédiatement.</li>
-      <li><strong>Face ID ajoute une couche de plus.</strong> Si vous configurez Face ID ou une empreinte digitale, il est beaucoup plus difficile pour quelqu’un d’autre d’ouvrir votre application bancaire.</li>
-      <li><strong>Les banques canadiennes ont une assurance-dépôts.</strong> La Société d’assurance-dépôts du Canada (SADC) protège vos dépôts admissibles en cas de faillite de votre banque, jusqu’à 100 000 $ par catégorie dans chaque banque membre. Elle ne couvre pas l’argent perdu à cause d’une fraude, d’une arnaque ou d’un vol. Les habitudes de sécurité de cette leçon restent donc importantes.</li>
-    </ul>
-
-    <div class="helper-note">
-      <span class="block-label">Fait rassurant</span>
-      <p>Les banques dépensent des milliards de dollars en sécurité chaque année. Les systèmes qui protègent vos services bancaires en ligne sont les mêmes qui protègent la banque elle-même. Quand vous utilisez l’application officielle, vous êtes derrière les mêmes murs que la voûte de la banque.</p>
-    </div>
-
-    <div class="helper-note">
-      <span class="block-label">Petit rappel de confiance</span>
-      <p>Les services bancaires en ligne ne sont pas un risque : c’est un service bien gardé. Vous méritez le confort de consulter vos comptes depuis la maison.</p>
-    </div>
-
-    <div class="warning-block">
-      <span class="block-label">Attention</span>
-      <p>Votre banque ne vous téléphonera jamais, ne vous écrira jamais par courriel ni par texto pour vous demander votre mot de passe, votre NIP, un code à usage unique ou vos questions de sécurité. Si quelqu’un vous contacte en se disant de votre banque et demande ces renseignements, raccrochez ou supprimez le message immédiatement. Puis appelez votre banque directement au numéro inscrit au dos de votre carte bancaire. Si on vous a téléphoné, utilisez un autre téléphone si vous le pouvez, ou attendez 10 minutes avant d’appeler, car le fraudeur peut garder la ligne ouverte. Si vous pensez qu’une fraude a fait sortir de l’argent de votre compte, dites-le à votre banque pendant cet appel, puis signalez-le au Centre antifraude du Canada au 1-888-495-8501.</p>
-    </div>
-
-    <h2>Obtenir la vraie application de votre banque</h2>
-
-    <p>L’étape la plus importante est de télécharger la <strong>vraie</strong> application depuis le <strong>vrai</strong> App Store ou la boutique Google Play.</p>
-
-    <div class="walkthrough">
-      <h4>Télécharger l’application de votre banque</h4>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">1</span>
-        <span class="step-text"><p>Ouvrez l’<strong>App Store</strong> (icône bleue avec un « A » blanc) ou la <strong>boutique Google Play</strong> (icône en triangle coloré).</p></span>
+      <h1>Utilisez votre application bancaire</h1>
+      <p class="lead">Installez l’application officielle de votre banque, consultez votre solde et payez vos factures à votre rythme.</p>
+      <div class="dcc-limit-note">
+        <p><strong>Règle de sécurité :</strong> Ne vous connectez jamais à votre banque depuis un lien reçu par courriel ou texto. Ouvrez votre application officielle ou tapez l’adresse vous-même.</p>
       </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">2</span>
-        <span class="step-text"><p>Touchez <strong>Rechercher</strong> et tapez le nom de votre banque. Par exemple : « RBC Mobile », « TD Canada Trust » ou « BMO ».</p></span>
-      </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">3</span>
-        <span class="step-text"><p><strong>Vérifiez le développeur.</strong> La vraie application RBC est faite par « Royal Bank of Canada ». La vraie application TD est faite par « TD Bank Group ». Cherchez le nom officiel.</p></span>
-      </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">4</span>
-        <span class="step-text"><p>Vérifiez les évaluations. Les applications bancaires officielles comptent des millions de téléchargements et de bonnes notes.</p></span>
-      </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">5</span>
-        <span class="step-text"><p>Touchez <strong>Obtenir</strong> ou <strong>Installer</strong> et confirmez avec Face ID, votre empreinte digitale ou le verrouillage de votre écran.</p></span>
-      </div>
-    </div>
+    </header>
 
-    <div class="tip-block">
-      <span class="block-label">Sur un ordinateur Windows</span>
-      <p>Vous n’avez pas besoin d’installer une application. Ouvrez Edge ou Chrome, tapez l’adresse Web de votre banque directement dans la barre d’adresse (par exemple rbc.com ou td.com), puis enregistrez-la comme favori en appuyant sur Ctrl et D. Par la suite, ouvrez toujours le site de votre banque depuis ce favori, jamais depuis un lien reçu par courriel ou par texto.</p>
-    </div>
-
-    <div class="warning-block">
-      <span class="block-label">Règle de sécurité essentielle</span>
-      <p>Ne vous connectez jamais à votre banque par un lien reçu dans un courriel, un texto ou un site Web que quelqu’un vous a envoyé. Ouvrez toujours l’application bancaire directement depuis votre écran d’accueil, ou tapez vous-même l’adresse Web de la banque. C’est l’habitude la plus importante pour vous protéger des fraudes bancaires.</p>
-    </div>
-
-    <div class="warning-block">
-      <span class="block-label">Attention</span>
-      <p>Soyez prudent quand vous cherchez l’application de votre banque. Des fraudeurs créent parfois de fausses applications bancaires aux noms semblables. Vérifiez toujours le nom du développeur. Il doit correspondre au nom officiel de votre banque, par exemple « Royal Bank of Canada » pour RBC.</p>
-    </div>
-
-    <h2>Vérifier votre solde</h2>
-
-    <div class="walkthrough">
-      <h4>Consulter le solde de votre compte</h4>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">1</span>
-        <span class="step-text"><p>Ouvrez votre <strong>application bancaire</strong> depuis l’écran d’accueil ou, sur un ordinateur, ouvrez le favori de votre banque et cliquez sur <strong>Ouvrir une session</strong>.</p></span>
+    <div class="dcc-lesson-paper">
+      <h2 id="start-steps">Trois réflexes pour vos opérations bancaires</h2>
+      <div class="walkthrough">
+        <h3>Avant de vous connecter à votre banque</h3>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <span class="step-text"><p><strong>Utilisez votre Wi-Fi personnel ou vos données mobiles :</strong> Évitez les réseaux Wi-Fi publics gratuits pour les opérations bancaires.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <span class="step-text"><p><strong>Ouvrez la vraie application :</strong> Vérifiez le nom officiel de votre banque dans l’App Store ou Google Play.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <span class="step-text"><p><strong>Activez les alertes et la vérification en deux étapes :</strong> Recevez un avis dès qu’une opération inhabituelle survient.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">4</span>
+          <span class="step-text"><p><strong>Déconnectez-vous en terminant :</strong> Touchez « Déconnexion », surtout sur un appareil partagé.</p></span>
+        </div>
       </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">2</span>
-        <span class="step-text"><p>Connectez-vous avec votre nom d’utilisateur et votre mot de passe, ou utilisez <strong>Face ID</strong> ou votre <strong>empreinte digitale</strong> si vous l’avez configurée.</p></span>
-      </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">3</span>
-        <span class="step-text"><p>Les soldes de vos comptes apparaîtront sur l’écran principal. Vous verrez votre compte-chèques, votre compte d’épargne et vos cartes de crédit.</p></span>
-      </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">4</span>
-        <span class="step-text"><p>Touchez n’importe quel compte pour voir les <strong>transactions récentes</strong>, une liste de l’argent qui entre et qui sort.</p></span>
-      </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">5</span>
-        <span class="step-text"><p>Quand vous avez terminé, <strong>fermez la session</strong> (cherchez un bouton « Fermer la session » ou « Quitter », habituellement dans le menu) et fermez l’application.</p></span>
-      </div>
-    </div>
 
-    <div class="tip-block">
-      <span class="block-label">Bonne habitude : fermez toujours la session</span>
-      <p>Fermez toujours la session à la fin de vos opérations bancaires en ligne, surtout sur un ordinateur partagé ou familial. Fermer simplement la fenêtre ne suffit pas. Fermer la session garantit que personne d’autre ne peut atteindre votre compte en ouvrant le navigateur plus tard.</p>
-    </div>
+      <section class="tip-block" aria-labelledby="bank-help-h">
+        <h2 id="bank-help-h">En cas d’opération suspecte</h2>
+        <p>Appelez tout de suite le numéro imprimé au dos de votre carte bancaire. Pour signaler une fraude au Canada, appelez le Centre antifraude du Canada au <strong>1-888-495-8501</strong>.</p>
+      </section>
 
-    <div class="three-second-rule">
-      <h3>La règle des 3 secondes pour les opérations bancaires</h3>
-      <ol class="tsr-steps">
-        <li class="tsr-step"><span class="tsr-icon" aria-hidden="true">✋</span><span class="tsr-name">Arrêtez</span> Ne précipitez jamais une transaction financière. Il n’y a pas de date limite.</li>
-        <li class="tsr-step"><span class="tsr-icon" aria-hidden="true">🫁</span><span class="tsr-name">Respirez</span> Revérifiez les montants et les destinataires avant de confirmer.</li>
-        <li class="tsr-step"><span class="tsr-icon" aria-hidden="true">🔍</span><span class="tsr-name">Vérifiez</span> Est-ce que tout semble correct? Est-ce le bon montant et la bonne personne?</li>
-      </ol>
-    </div>
-
-    <h2>Payer ses factures en ligne</h2>
-
-    <p>La plupart des banques canadiennes vous permettent de payer vos factures — électricité, Internet, téléphone, taxes foncières — directement dans l’application. La démarche varie selon la banque, mais voici l’approche générale.</p>
-
-    <div class="walkthrough">
-      <h4>Payer une facture</h4>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">1</span>
-        <span class="step-text"><p>Connectez-vous à votre application bancaire.</p></span>
-      </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">2</span>
-        <span class="step-text"><p>Cherchez <strong>Payer des factures</strong> ou <strong>Paiement de factures</strong> dans le menu.</p></span>
-      </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">3</span>
-        <span class="step-text"><p>Choisissez l’entreprise que vous voulez payer. Si c’est la première fois, vous devrez peut-être ajouter l’entreprise et entrer votre numéro de compte inscrit sur votre facture papier.</p></span>
-      </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">4</span>
-        <span class="step-text"><p>Entrez le <strong>montant</strong> que vous voulez payer.</p></span>
-      </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">5</span>
-        <span class="step-text"><p>Choisissez le compte d’où provient le paiement, habituellement votre compte-chèques.</p></span>
-      </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">6</span>
-        <span class="step-text"><p><strong>Vérifiez tout attentivement</strong> avant de toucher Confirmer ou Payer.</p></span>
-      </div>
-    </div>
-
-    <div class="tip-block">
-      <span class="block-label">Petit conseil utile</span>
-      <p>Si payer une facture en ligne pour la première fois vous rend nerveux, commencez par un petit montant, comme 10 $ sur votre facture de téléphone. Surveillez le paiement sur votre prochain relevé. Une fois que vous verrez que ça a fonctionné, vous vous sentirez en confiance pour payer le montant complet.</p>
-    </div>
-
-    <h2>Magasiner en ligne en toute sécurité</h2>
-
-    <p>Acheter en ligne peut être sûr et pratique si vous suivez quelques consignes simples.</p>
-
-    <ul>
-      <li><strong>Tenez-vous-en aux magasins bien connus.</strong> Amazon.ca, Walmart.ca, Canadian Tire et les autres grands détaillants ont une sécurité solide.</li>
-      <li><strong>Cherchez l’icône de cadenas.</strong> Dans la barre d’adresse de votre navigateur, vous devriez voir un petit cadenas devant l’adresse Web. Le cadenas signifie que la connexion est privée. Il ne prouve pas que le magasin est honnête, car les faux sites peuvent aussi en avoir un.</li>
-      <li><strong>Utilisez Apple Pay ou Google Wallet quand c’est possible.</strong> Ces services ne communiquent pas votre vrai numéro de carte de crédit au magasin. Ils utilisent plutôt un code spécial à usage unique, ce qui est plus sûr que de taper votre numéro de carte.</li>
-      <li><strong>Utilisez une carte de crédit, pas votre carte de débit.</strong> Les cartes de crédit offrent une meilleure protection contre la fraude. Si quelque chose tourne mal, votre banque peut annuler la transaction.</li>
-      <li><strong>Méfiez-vous des sites inconnus.</strong> Si vous trouvez une aubaine sur un site dont vous n’avez jamais entendu parler, cherchez d’abord des avis sur ce magasin.</li>
-      <li><strong>Gardez vos reçus.</strong> Vous recevrez un reçu par courriel après chaque achat. Conservez-les pour vos dossiers.</li>
-    </ul>
-
-    <div class="walkthrough">
-      <h4>Configurer Apple Pay ou Google Wallet</h4>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">1</span>
-        <span class="step-text"><p>Sur un iPhone ou un iPad, ouvrez <strong>Réglages</strong> et touchez <strong>Cartes et Apple Pay</strong>. Sur Android, ouvrez l’application <strong>Google Wallet</strong>.</p></span>
-      </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">2</span>
-        <span class="step-text"><p>Touchez <strong>Ajouter une carte</strong> ou <strong>Ajouter au portefeuille</strong>.</p></span>
-      </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">3</span>
-        <span class="step-text"><p>Tenez votre carte de crédit devant la caméra pour qu’elle lise les numéros automatiquement, ou tapez-les à la main.</p></span>
-      </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">4</span>
-        <span class="step-text"><p>Votre banque vérifiera la carte. Cela peut prendre un moment, ou vous devrez peut-être confirmer par texto.</p></span>
-      </div>
-      <div class="wt-step">
-        <span class="step-num" aria-hidden="true">5</span>
-        <span class="step-text"><p>Une fois la carte vérifiée, vous pouvez payer partout où vous voyez le symbole Apple Pay ou Google Pay, en ligne comme en magasin.</p></span>
-      </div>
-    </div>
-
-    <div class="tip-block">
-      <span class="block-label">Vérifiez l’adresse Web avant de payer</span>
-      <p>Avant d’entrer tout renseignement de paiement, regardez l’adresse Web en haut du navigateur. Elle devrait commencer par https, où le « s » signifie sécurisé, et vous devriez voir l’icône de cadenas. Si le cadenas est absent ou qu’un message d’avertissement apparaît, fermez le site immédiatement et n’entrez aucun renseignement.</p>
-    </div>
-
-    <div class="warning-block">
-      <span class="block-label">Signaux d’alarme en magasinant en ligne</span>
-      <p>N’achetez jamais sur un site qui vous demande de payer par virement télégraphique ou par cartes-cadeaux, qui affiche des prix trop beaux pour être vrais (un iPad de 1 200 $ à 99 $), qui n’a aucune coordonnée ni adresse physique, ou dont l’adresse Web semble mal orthographiée ou étrange.</p>
-    </div>
-
-    <h2>Petite vérification : testez vos connaissances</h2>
-    <p>Touchez la réponse qui vous semble la bonne. Aucun pointage n’est conservé et il n’y a rien à quoi se connecter.</p>
+      <h2 id="quick-check">Petite vérification</h2>
+      <p>Touchez la réponse qui vous semble la bonne. Aucun pointage n’est conservé et il n’y a rien à quoi se connecter.</p>
     <div class="lesson-quiz">
       <div class="quiz-q" data-correct="b">
         <h3>1. Quelle est la façon la plus sûre de vérifier votre solde bancaire?</h3>
@@ -367,62 +175,271 @@
       </div>
     </div>
 
-    <h2>Votre progression</h2>
-    <p>Cochez chaque élément quand vous vous sentez à l’aise. C’est enregistré sur cet appareil seulement, aucun compte requis.</p>
-    <ul class="checklist" data-checklist="module-6">
-      <li class="check-item"><input type="checkbox" id="module-6-1"><label for="module-6-1">Je peux télécharger l’application officielle de ma banque et vérifier le nom du développeur</label></li>
+      <h2 id="more-detail">Explications détaillées et guides étape par étape</h2>
+      <p>Ouvrez une section pour lire l’explication complète ou un exemple fictif.</p>
+      <details class="dcc-detail">
+        <summary>Exemple fictif : L’histoire de Jean</summary>
+        <p>Jean, 73 ans, se rendait en voiture à sa succursale bancaire tous les vendredis pour vérifier le solde de son compte. Pluie, neige, travaux : rien ne l’arrêtait. Elle faisait confiance à la caissière et elle faisait confiance au reçu imprimé.</p>
+    <p>Puis la pandémie a tout changé. La succursale a réduit ses heures, les files étaient longues, et la fille de Jean lui a proposé d’essayer les services bancaires mobiles. « J’étais terrifiée, se rappelle Jean. Et si quelqu’un volait mon argent par le téléphone? Et si j’appuyais sur le mauvais bouton et que j’envoyais mes économies quelque part par accident? »</p>
+    <p>La fille de Jean s’est assise avec elle et lui a fait découvrir l’application RBC, étape par étape. Elles ont vérifié son solde ensemble. Elles ont regardé les transactions récentes. Jean a réalisé que tout ce qu’elle pouvait voir au comptoir de la banque, elle pouvait le voir sur son iPad, sans quitter sa cuisine.</p>
+    <p>« Je vais encore à la succursale parfois, dit Jean avec un sourire. Mais maintenant, c’est parce que je le veux, pas parce que je le dois. Et je vérifie mon solde chaque matin avec mon café. »</p>
+
+    <div class="coach-block">
+      <div class="coach-body">
+        <span class="coach-label">Mot de votre coach</span>
+        <p>Les services bancaires en ligne, c’est le sujet où presque tout le monde ressent le plus de peur, et cette peur se comprend : c’est votre argent. Mais pensez-y : les banques ont consacré des décennies et des milliards de dollars à protéger ces systèmes, et si jamais vous voyez une opération que vous n’avez pas faite, vous pouvez appeler votre banque sans tarder. Être prudent, c’est sage. Avoir peur, c’est facultatif.</p>
+      </div>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Pourquoi les services bancaires en ligne sont plus sûrs que vous le pensez</summary>
+        <p>Cela pourrait vous surprendre, mais les services bancaires en ligne par l’application officielle de votre banque sont extrêmement sécuritaires. Voici pourquoi :</p>
+
+    <ul>
+      <li><strong>Les applications bancaires utilisent le chiffrement.</strong> Le chiffrement brouille vos renseignements de sorte que même si quelqu’un les interceptait, il ne verrait que du charabia. C’est comme écrire une lettre dans un code secret que seuls vous et la banque connaissez.</li>
+      <li><strong>Votre banque surveille les activités inhabituelles.</strong> Si quelqu’un tente de se connecter depuis un endroit inconnu ou de faire un achat inhabituel, les systèmes de sécurité de votre banque le signalent immédiatement.</li>
+      <li><strong>Face ID ajoute une couche de plus.</strong> Si vous configurez Face ID ou une empreinte digitale, il est beaucoup plus difficile pour quelqu’un d’autre d’ouvrir votre application bancaire.</li>
+      <li><strong>Les banques canadiennes ont une assurance-dépôts.</strong> La Société d’assurance-dépôts du Canada (SADC) protège vos dépôts admissibles en cas de faillite de votre banque, jusqu’à 100 000 $ par catégorie dans chaque banque membre. Elle ne couvre pas l’argent perdu à cause d’une fraude, d’une arnaque ou d’un vol. Les habitudes de sécurité de cette leçon restent donc importantes.</li>
+    </ul>
+
+    <div class="helper-note">
+      <span class="block-label">Fait rassurant</span>
+      <p>Les banques dépensent des milliards de dollars en sécurité chaque année. Les systèmes qui protègent vos services bancaires en ligne sont les mêmes qui protègent la banque elle-même. Quand vous utilisez l’application officielle, vous êtes derrière les mêmes murs que la voûte de la banque.</p>
+    </div>
+
+    <div class="helper-note">
+      <span class="block-label">Petit rappel de confiance</span>
+      <p>Les services bancaires en ligne ne sont pas un risque : c’est un service bien gardé. Vous méritez le confort de consulter vos comptes depuis la maison.</p>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Attention</span>
+      <p>Votre banque ne vous téléphonera jamais, ne vous écrira jamais par courriel ni par texto pour vous demander votre mot de passe, votre NIP, un code à usage unique ou vos questions de sécurité. Si quelqu’un vous contacte en se disant de votre banque et demande ces renseignements, raccrochez ou supprimez le message immédiatement. Puis appelez votre banque directement au numéro inscrit au dos de votre carte bancaire. Si on vous a téléphoné, utilisez un autre téléphone si vous le pouvez, ou attendez 10 minutes avant d’appeler, car le fraudeur peut garder la ligne ouverte. Si vous pensez qu’une fraude a fait sortir de l’argent de votre compte, dites-le à votre banque pendant cet appel, puis signalez-le au Centre antifraude du Canada au 1-888-495-8501.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Obtenir la vraie application de votre banque</summary>
+        <p>L’étape la plus importante est de télécharger la <strong>vraie</strong> application depuis le <strong>vrai</strong> App Store ou la boutique Google Play.</p>
+
+    <div class="walkthrough">
+      <h3>Télécharger l’application de votre banque</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’<strong>App Store</strong> (icône bleue avec un « A » blanc) ou la <strong>boutique Google Play</strong> (icône en triangle coloré).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez <strong>Rechercher</strong> et tapez le nom de votre banque. Par exemple : « RBC Mobile », « TD Canada Trust » ou « BMO ».</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p><strong>Vérifiez le développeur.</strong> La vraie application RBC est faite par « Royal Bank of Canada ». La vraie application TD est faite par « TD Bank Group ». Cherchez le nom officiel.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Vérifiez les évaluations. Les applications bancaires officielles comptent des millions de téléchargements et de bonnes notes.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Touchez <strong>Obtenir</strong> ou <strong>Installer</strong> et confirmez avec Face ID, votre empreinte digitale ou le verrouillage de votre écran.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Sur un ordinateur Windows</span>
+      <p>Vous n’avez pas besoin d’installer une application. Ouvrez Edge ou Chrome, tapez l’adresse Web de votre banque directement dans la barre d’adresse (par exemple rbc.com ou td.com), puis enregistrez-la comme favori en appuyant sur Ctrl et D. Par la suite, ouvrez toujours le site de votre banque depuis ce favori, jamais depuis un lien reçu par courriel ou par texto.</p>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Règle de sécurité essentielle</span>
+      <p>Ne vous connectez jamais à votre banque par un lien reçu dans un courriel, un texto ou un site Web que quelqu’un vous a envoyé. Ouvrez toujours l’application bancaire directement depuis votre écran d’accueil, ou tapez vous-même l’adresse Web de la banque. C’est l’habitude la plus importante pour vous protéger des fraudes bancaires.</p>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Attention</span>
+      <p>Soyez prudent quand vous cherchez l’application de votre banque. Des fraudeurs créent parfois de fausses applications bancaires aux noms semblables. Vérifiez toujours le nom du développeur. Il doit correspondre au nom officiel de votre banque, par exemple « Royal Bank of Canada » pour RBC.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Vérifier votre solde</summary>
+        <div class="walkthrough">
+      <h3>Consulter le solde de votre compte</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez votre <strong>application bancaire</strong> depuis l’écran d’accueil ou, sur un ordinateur, ouvrez le favori de votre banque et cliquez sur <strong>Ouvrir une session</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Connectez-vous avec votre nom d’utilisateur et votre mot de passe, ou utilisez <strong>Face ID</strong> ou votre <strong>empreinte digitale</strong> si vous l’avez configurée.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Les soldes de vos comptes apparaîtront sur l’écran principal. Vous verrez votre compte-chèques, votre compte d’épargne et vos cartes de crédit.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Touchez n’importe quel compte pour voir les <strong>transactions récentes</strong>, une liste de l’argent qui entre et qui sort.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Quand vous avez terminé, <strong>fermez la session</strong> (cherchez un bouton « Fermer la session » ou « Quitter », habituellement dans le menu) et fermez l’application.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Bonne habitude : fermez toujours la session</span>
+      <p>Fermez toujours la session à la fin de vos opérations bancaires en ligne, surtout sur un ordinateur partagé ou familial. Fermer simplement la fenêtre ne suffit pas. Fermer la session garantit que personne d’autre ne peut atteindre votre compte en ouvrant le navigateur plus tard.</p>
+    </div>
+
+    <div class="three-second-rule">
+      <h3>La règle des 3 secondes pour les opérations bancaires</h3>
+      <ol class="tsr-steps">
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg><span class="tsr-name">Arrêtez</span> Ne précipitez jamais une transaction financière. Il n’y a pas de date limite.</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4.5h-4.5"/><path d="M12 8v4l2.5 2"/></svg><span class="tsr-name">Respirez</span> Revérifiez les montants et les destinataires avant de confirmer.</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="m8 10.5 2 2 3.5-4"/></svg><span class="tsr-name">Vérifiez</span> Est-ce que tout semble correct? Est-ce le bon montant et la bonne personne?</li>
+      </ol>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Payer ses factures en ligne</summary>
+        <p>La plupart des banques canadiennes vous permettent de payer vos factures: électricité, Internet, téléphone, taxes foncières: directement dans l’application. La démarche varie selon la banque, mais voici l’approche générale.</p>
+
+    <div class="walkthrough">
+      <h3>Payer une facture</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Connectez-vous à votre application bancaire.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Cherchez <strong>Payer des factures</strong> ou <strong>Paiement de factures</strong> dans le menu.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Choisissez l’entreprise que vous voulez payer. Si c’est la première fois, vous devrez peut-être ajouter l’entreprise et entrer votre numéro de compte inscrit sur votre facture papier.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Entrez le <strong>montant</strong> que vous voulez payer.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Choisissez le compte d’où provient le paiement, habituellement votre compte-chèques.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p><strong>Vérifiez tout attentivement</strong> avant de toucher Confirmer ou Payer.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Petit conseil utile</span>
+      <p>Si payer une facture en ligne pour la première fois vous rend nerveux, commencez par un petit montant, comme 10 $ sur votre facture de téléphone. Surveillez le paiement sur votre prochain relevé. Une fois que vous verrez que ça a fonctionné, vous vous sentirez en confiance pour payer le montant complet.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Magasiner en ligne en toute sécurité</summary>
+        <p>Acheter en ligne peut être sûr et pratique si vous suivez quelques consignes simples.</p>
+
+    <ul>
+      <li><strong>Tenez-vous-en aux magasins bien connus.</strong> Amazon.ca, Walmart.ca, Canadian Tire et les autres grands détaillants ont une sécurité solide.</li>
+      <li><strong>Cherchez l’icône de cadenas.</strong> Dans la barre d’adresse de votre navigateur, vous devriez voir un petit cadenas devant l’adresse Web. Le cadenas signifie que la connexion est privée. Il ne prouve pas que le magasin est honnête, car les faux sites peuvent aussi en avoir un.</li>
+      <li><strong>Utilisez Apple Pay ou Google Wallet quand c’est possible.</strong> Ces services ne communiquent pas votre vrai numéro de carte de crédit au magasin. Ils utilisent plutôt un code spécial à usage unique, ce qui est plus sûr que de taper votre numéro de carte.</li>
+      <li><strong>Utilisez une carte de crédit, pas votre carte de débit.</strong> Les cartes de crédit offrent une meilleure protection contre la fraude. Si quelque chose tourne mal, votre banque peut annuler la transaction.</li>
+      <li><strong>Méfiez-vous des sites inconnus.</strong> Si vous trouvez une aubaine sur un site dont vous n’avez jamais entendu parler, cherchez d’abord des avis sur ce magasin.</li>
+      <li><strong>Gardez vos reçus.</strong> Vous recevrez un reçu par courriel après chaque achat. Conservez-les pour vos dossiers.</li>
+    </ul>
+
+    <div class="walkthrough">
+      <h3>Configurer Apple Pay ou Google Wallet</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Sur un iPhone ou un iPad, ouvrez <strong>Réglages</strong> et touchez <strong>Cartes et Apple Pay</strong>. Sur Android, ouvrez l’application <strong>Google Wallet</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez <strong>Ajouter une carte</strong> ou <strong>Ajouter au portefeuille</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Tenez votre carte de crédit devant la caméra pour qu’elle lise les numéros automatiquement, ou tapez-les à la main.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Votre banque vérifiera la carte. Cela peut prendre un moment, ou vous devrez peut-être confirmer par texto.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Une fois la carte vérifiée, vous pouvez payer partout où vous voyez le symbole Apple Pay ou Google Pay, en ligne comme en magasin.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Vérifiez l’adresse Web avant de payer</span>
+      <p>Avant d’entrer tout renseignement de paiement, regardez l’adresse Web en haut du navigateur. Elle devrait commencer par https, où le « s » signifie sécurisé, et vous devriez voir l’icône de cadenas. Si le cadenas est absent ou qu’un message d’avertissement apparaît, fermez le site immédiatement et n’entrez aucun renseignement.</p>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Signaux d’alarme en magasinant en ligne</span>
+      <p>N’achetez jamais sur un site qui vous demande de payer par virement télégraphique ou par cartes-cadeaux, qui affiche des prix trop beaux pour être vrais (un iPad de 1 200 $ à 99 $), qui n’a aucune coordonnée ni adresse physique, ou dont l’adresse Web semble mal orthographiée ou étrange.</p>
+    </div>
+      </details>
+
+      <h2 id="lesson-progress">Votre progression</h2>
+      <p>Cochez ce que vous avez pratiqué. Enregistré dans ce navigateur seulement.</p>
+      <section class="small-wins" aria-label="Votre progression">
+        <p class="sw-label"><span>Étapes pratiquées</span> <span data-sw-count="module-6">0 sur 5</span></p>
+        <div class="sw-track"><div class="sw-fill" data-sw-fill="module-6"></div></div>
+      </section>
+      <ul class="checklist" data-checklist="module-6">
+        <li class="check-item"><input type="checkbox" id="module-6-1"><label for="module-6-1">Je peux télécharger l’application officielle de ma banque et vérifier le nom du développeur</label></li>
       <li class="check-item"><input type="checkbox" id="module-6-2"><label for="module-6-2">Je sais qu’il faut joindre ma banque seulement par l’application ou une adresse tapée, jamais par un lien</label></li>
       <li class="check-item"><input type="checkbox" id="module-6-3"><label for="module-6-3">Je peux ouvrir une session, vérifier mon solde et fermer la session</label></li>
       <li class="check-item"><input type="checkbox" id="module-6-4"><label for="module-6-4">Je peux payer une facture en ligne et la vérifier avant de confirmer</label></li>
       <li class="check-item"><input type="checkbox" id="module-6-5"><label for="module-6-5">Je connais les signes de sécurité à chercher quand je magasine en ligne</label></li>
-    </ul>
+      </ul>
 
-    <!-- Denise: forward the lesson in isolation. Copy-link only, no share API. -->
-    <section class="send-lesson" aria-labelledby="send-h">
-      <h2 id="send-h">Envoyer cette leçon à quelqu’un</h2>
-      <p>Vous aidez un parent ou un ami? Cette page fonctionne toute seule, sans compte et sans rien à installer. Copiez le lien et envoyez-le-lui par texto.</p>
-      <div class="send-row">
-        <button class="btn btn-primary" type="button" data-copy-link>Copier le lien de cette leçon</button>
-        <span class="send-done" data-copy-done hidden>Copié. Collez-le dans un texto ou un courriel.</span>
+      <section class="send-lesson" aria-labelledby="send-h">
+        <h2 id="send-h">Partager cette leçon</h2>
+        <p>Envoyez ce lien à un proche. Aucun compte requis.</p>
+        <div class="send-row">
+          <button class="btn btn-secondary" type="button" data-copy-link>Copier le lien de cette leçon</button>
+          <span class="send-done" data-copy-done hidden>Copié. Collez-le dans un texto ou un courriel.</span>
+        </div>
+        <input class="visually-hidden" type="text" data-copy-field hidden readonly aria-label="Lien vers cette leçon">
+      </section>
+
+      <div class="dcc-next-bar">
+        <a class="btn btn-secondary" href="../fr/index.html">← Retour à l’accueil</a>
+        <a class="btn btn-primary" href="module-27-inbox-spam-fr.html">Suivant : Organisez votre boîte de réception →</a>
       </div>
-      <input class="visually-hidden" type="text" data-copy-field hidden readonly aria-label="Lien vers cette leçon">
-    </section>
-
-    <div class="success-state">
-      <p><strong>Bravo.</strong> Vous pouvez maintenant ouvrir votre application bancaire, vérifier votre solde, consulter vos transactions, payer des factures et magasiner en ligne, tout cela sans anxiété. Vous connaissez les règles de sécurité qui protègent votre argent.</p>
     </div>
 
-    <nav class="related-modules" aria-label="Continue learning">
+    <nav class="related-modules" aria-label="Poursuivre votre apprentissage">
       <h2>Et maintenant, où aller?</h2>
       <div class="related-grid">
-        <a class="related-card" href="module-5.html">
-          <span class="related-num">Module 5</span>
-          <span class="related-name">Courriels et messages (en anglais seulement)</span>
-          <span class="related-desc">Bien des fraudes bancaires commencent par un faux courriel ou un faux texto. Apprenez à les repérer avant que l’argent bouge.</span>
+        <a class="related-card" href="module-2-fr.html">
+          <span class="related-num">Protégez votre argent</span>
+          <span class="related-name">Repérez un message suspect</span>
+          <span class="related-desc">Reconnaissez les faux courriels bancaires et les appels frauduleux.</span>
         </a>
         <a class="related-card" href="module-27-inbox-spam-fr.html">
-          <span class="related-num">Module 27</span>
-          <span class="related-name">Maîtrisez votre boîte de réception</span>
-          <span class="related-desc">Séparez le vrai courrier du courrier indésirable, et empêchez les pourriels d’enterrer les messages de votre famille.</span>
+          <span class="related-num">Protégez votre argent</span>
+          <span class="related-name">Organisez votre boîte de réception</span>
+          <span class="related-desc">Séparez les courriels importants des indésirables.</span>
         </a>
       </div>
     </nav>
-
   </div>
 </main>
 
 <!-- SHARED SHELL: footer (identical on every page). -->
 <footer class="site-footer">
   <div class="container">
-    <ul class="trust-row" aria-label="Nos engagements">
-      <li><span aria-hidden="true">✓</span> Aucun compte</li>
-      <li><span aria-hidden="true">✓</span> Aucun pistage</li>
-      <li><span aria-hidden="true">✓</span> Rien à acheter</li>
-      <li><span aria-hidden="true">✓</span> Canadien</li>
-    </ul>
-    <p>Le Centre de confiance numérique est offert gratuitement. C’est une initiative communautaire de Two Birds Innovation, une entreprise ontarienne, pour aider les aînés du Canada à rester en sécurité et en contact en ligne. Aucun compte, aucun pistage, aucun appel de vente.</p>
-    <p class="scope-note">Remarque : ce site offre des conseils de sécurité en langage clair, et non des conseils juridiques. Si vous soupçonnez une fraude, communiquez directement avec votre banque.</p>
+    <p>Le Centre de confiance numérique est une initiative communautaire gratuite de Two Birds Innovation, au Canada. Conseils de sécurité en langage clair, et non des conseils juridiques.</p>
     <ul class="footer-links">
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../final-quiz.html">Évaluation finale (en anglais seulement)</a></li>
       <li><a href="../for-families.html">Pour les familles (en anglais seulement)</a></li>
       <li><a href="../fr/about.html">À propos de nous</a></li>
       <li><a href="../faq.html">FAQ (en anglais seulement)</a></li>
@@ -435,38 +452,6 @@
     </ul>
   </div>
 </footer>
-
-<!-- SHARED SHELL: layered consent bar (identical on every page). -->
-<div class="consent-bar" id="consent-bar" hidden role="region" aria-label="Choix de confidentialité">
-  <div class="container">
-    <p>Nous utilisons une petite mémoire du navigateur pour faire fonctionner le site et retenir votre taille de texte. <a href="../fr/privacy.html">En savoir plus</a>.</p>
-    <div class="consent-actions">
-      <button class="btn btn-primary" type="button" id="consent-accept">Accepter</button>
-      <button class="btn btn-secondary" type="button" id="consent-reject">Refuser</button>
-      <button class="btn-quiet" type="button" id="consent-prefs-toggle" aria-expanded="false" aria-controls="consent-prefs">Préférences</button>
-    </div>
-  </div>
-  <div class="consent-prefs" id="consent-prefs" hidden>
-    <div class="container">
-      <label class="consent-option">
-        <input type="checkbox" checked disabled>
-        <span><span class="opt-name">Fonctionnel (toujours actif)</span>
-        <p>Fait fonctionner le site et retient votre taille de texte.</p></span>
-      </label>
-      <label class="consent-option">
-        <input type="checkbox" id="consent-performance">
-        <span><span class="opt-name">Performance</span>
-        <p>Nous aide à voir quelles leçons aident le plus. Cela ne vous identifie pas.</p></span>
-      </label>
-      <label class="consent-option">
-        <input type="checkbox" id="consent-marketing">
-        <span><span class="opt-name">Marketing (à vous de choisir)</span>
-        <p>Nous aide à joindre plus d’aînés. Nous ne vendons jamais vos renseignements personnels.</p></span>
-      </label>
-      <button class="btn btn-primary" type="button" id="consent-save">Enregistrer mes choix</button>
-    </div>
-  </div>
-</div>
 
 <script src="../js/dcc.js"></script>
 <script src="../js/readaloud-discoverable.js"></script>

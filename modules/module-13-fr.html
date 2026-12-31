@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // Theme + text size before first paint (no flash). Local only, no tracking.
+    (function () {
+      var t = null, s = null;
+      try { t = localStorage.getItem("dccv2-theme"); s = localStorage.getItem("dccv2-text-size"); } catch (e) {}
+      if (!t) t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+      if (s) document.documentElement.classList.add("text-size-" + s);
+    })();
+  </script>
+  <title>Choisissez ce que vous partagez - Centre de confiance numérique</title>
+  <link rel="canonical" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-13-fr.html">
+  <link rel="alternate" hreflang="en-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-13.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-13-fr.html">
+  <link rel="alternate" hreflang="x-default" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-13.html">
+  <meta name="description" content="Explorez les paramètres de confidentialité des médias sociaux, choisissez qui voit vos publications et repérez les faux profils. Guide canadien gratuit.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/print.css" media="print">
+<link rel="stylesheet" href="../css/dcc-shared.css">
+</head>
+<body class="dcc-page">
+
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<!-- SHARED SHELL: header (generated from module-v2.html.tpl; identical on every page). -->
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand " href="../fr/index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Centre de confiance numérique</span></a>
+  <nav class="dcc-nav" aria-label="Navigation principale">
+   <a href="../fr/index.html">Accueil</a><a href="../fr/index.html#lessons">Leçons</a><a href="../support-directory.html">Aide (en anglais)</a>
+   <a class="lang-link" href="module-13.html" lang="en-CA">English</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Écouter</button>
+  <div class="text-size-group" role="group" aria-label="Taille du texte">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Texte standard">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Texte agrandi">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Très grand texte">A++</button>
+  </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Mode sombre</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Affichage</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Police de lecture</button>
+   <div class="rate-group" role="group" aria-label="Vitesse de lecture">
+    <button class="ts-btn" type="button" data-read-rate="slow">Plus lent</button><button class="ts-btn" type="button" data-read-rate="normal">Normale</button><button class="ts-btn" type="button" data-read-rate="fast">Plus rapide</button>
+   </div>
+  </div>
+ </div>
+</header>
+
+
+
+<nav class="breadcrumbs" aria-label="Fil d’Ariane">
+  <div class="container">
+    <ol>
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../fr/index.html#everyday-confidence">Au quotidien</a></li>
+      <li><span aria-current="page">Choisissez ce que vous partagez</span></li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <header class="dcc-lesson-hero">
+      <div class="dcc-lesson-meta">
+        <a class="lesson-back" href="../fr/index.html">← Retour à l’accueil</a>
+        <span class="ttc">Environ 30 min</span>
+      </div>
+      <h1>Choisissez ce que vous partagez</h1>
+      <p class="lead">Choisissez qui voit vos publications sur Facebook et Instagram, et repérez les fausses demandes d’ami. Vous pouvez revoir vos paramètres à tout moment.</p>
+      <div class="dcc-limit-note">
+        <p><strong>À retenir :</strong> Les paramètres de confidentialité limitent qui voit vos publications sur la plateforme, mais toute personne qui peut voir une publication peut quand même faire une capture d’écran.</p>
+      </div>
+    </header>
+
+    <div class="dcc-lesson-paper">
+      <h2 id="start-steps">Vérifiez votre public avant de publier</h2>
+      <div class="walkthrough">
+        <h3>Quatre vérifications de confidentialité utiles dès aujourd’hui</h3>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <span class="step-text"><p><strong>Réglez le public par défaut sur « Amis » :</strong> Évitez l’option « Public », sauf si vous êtes à l’aise que des inconnus voient la publication.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <span class="step-text"><p><strong>Prenez une pause devant une demande d’ami en double :</strong> Si une personne déjà dans votre liste vous envoie une nouvelle demande, vérifiez d’abord avec elle par téléphone.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <span class="step-text"><p><strong>Gardez votre adresse et vos dates de voyage privées :</strong> Partagez vos photos de vacances après votre retour à la maison et recadrez les numéros de maison.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">4</span>
+          <span class="step-text"><p><strong>Bloquez les comptes indésirables :</strong> Vous pouvez retirer quelqu’un de votre liste d’amis, le mettre en sourdine ou le bloquer sans qu’il reçoive de notification.</p></span>
+        </div>
+      </div>
+
+      
+
+      <h2 id="quick-check">Petite vérification</h2>
+      <p>Choisissez la réponse qui vous semble bonne. Aucun pointage n’est conservé et aucune connexion n’est demandée.</p>
+    <div class="lesson-quiz">
+      <div class="quiz-q" data-correct="b">
+        <h3>1. Sur les médias sociaux, le paramètre « Public » signifie :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Seuls vos amis peuvent le voir</button>
+          <button class="quiz-opt" type="button" data-answer="b">Tout le monde sur Internet peut le voir, y compris des inconnus</button>
+          <button class="quiz-opt" type="button" data-answer="c">Seules les personnes de votre ville peuvent le voir</button>
+          <button class="quiz-opt" type="button" data-answer="d">Seules les personnes connectées à un compte peuvent le voir</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. « Public » signifie que tout le monde sur Internet peut le voir, y compris des inconnus qui ne sont même pas sur Facebook. Utilisez « Amis » pour vos publications personnelles."
+          data-wrong="« Public » signifie que tout le monde sur Internet peut le voir, y compris de parfaits inconnus. C’est pourquoi nous recommandons de régler votre public par défaut sur « Amis »."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>2. Vous recevez des demandes d’ami de personnes que vous ne connaissez pas. L’approche la plus sécuritaire est :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Toutes les accepter, plus on a de contacts, mieux c’est</button>
+          <button class="quiz-opt" type="button" data-answer="b">N’accepter que les personnes que vous connaissez ou pouvez vérifier</button>
+          <button class="quiz-opt" type="button" data-answer="c">Ne jamais utiliser les fonctions d’amis</button>
+          <button class="quiz-opt" type="button" data-answer="d">Accepter si la photo a l’air sympathique</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Tout à fait. N’acceptez que les personnes que vous connaissez ou pouvez vérifier. Refuser se fait en silence et vous ne devez aucune explication à personne."
+          data-wrong="L’approche sécuritaire consiste à n’accepter que les personnes que vous connaissez ou pouvez vérifier. Les fraudeurs créent de faux profils convaincants : une photo sympathique ne prouve rien."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>3. Une chaîne de messages dit « Partagez ceci ou vous aurez de la malchance ». Que devriez-vous faire?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">La partager, c’est un jeu sans danger</button>
+          <button class="quiz-opt" type="button" data-answer="b">Ne pas la partager, c’est une chaîne de messages virale</button>
+          <button class="quiz-opt" type="button" data-answer="c">La partager seulement avec la famille</button>
+          <button class="quiz-opt" type="button" data-answer="d">La signaler à la police</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Bien vu. Ne partagez pas les chaînes de messages. Elles existent seulement pour se propager, et rien de mauvais n’arrive lorsque vous les ignorez."
+          data-wrong="La bonne réponse est de ne pas la partager. Les chaînes de messages sont conçues pour se propager d’elles-mêmes, et rien de mauvais n’arrive quand vous les ignorez simplement."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>4. Un petit-enfant publie votre adresse résidentielle en ligne. Vous devriez :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Ne pas vous inquiéter, ce n’est qu’une seule photo</button>
+          <button class="quiz-opt" type="button" data-answer="b">Lui demander de la retirer, partager une adresse résidentielle présente un risque pour la sécurité</button>
+          <button class="quiz-opt" type="button" data-answer="c">Laisser un commentaire positif sous la photo</button>
+          <button class="quiz-opt" type="button" data-answer="d">Lui demander seulement s’il a beaucoup d’abonnés</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Oui. Demandez-lui de la retirer. Une adresse résidentielle publiée en ligne présente un risque pour la sécurité, peu importe le nombre d’abonnés du compte."
+          data-wrong="Demandez-lui de la retirer. Partager une adresse résidentielle en ligne présente un risque pour la sécurité, quelle que soit la taille du public, tout comme un numéro de maison visible à l’arrière-plan d’une photo."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>5. Sur les médias sociaux, les paramètres de confidentialité contrôlent :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">La vitesse de chargement des publications</button>
+          <button class="quiz-opt" type="button" data-answer="b">Qui peut voir vos publications, vos photos et vos renseignements personnels</button>
+          <button class="quiz-opt" type="button" data-answer="c">Le nombre de publicités que vous voyez</button>
+          <button class="quiz-opt" type="button" data-answer="d">Si la pile de votre téléphone se décharge plus vite</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. Les paramètres de confidentialité décident qui peut voir vos publications, vos photos et vos renseignements personnels. Les revoir est l’étape de sécurité la plus importante sur Facebook."
+          data-wrong="Les paramètres de confidentialité contrôlent qui peut voir vos publications, vos photos et vos renseignements personnels. Utilisez la Vérification de la confidentialité de Facebook pour les régler sur « Amis »."></div>
+      </div>
+    </div>
+
+      <h2 id="more-detail">Plus de détails et guides étape par étape</h2>
+      <p>Ouvrez n’importe quelle section ci-dessous pour obtenir l’explication complète, des exemples et d’autres conseils.</p>
+      <details class="dcc-detail">
+        <summary>Exemple fictif : l’histoire de Patricia</summary>
+        <p>Patricia, 71 ans, vit à London, en Ontario. Sa fille lui avait créé un compte Facebook pour qu’elles puissent partager des photos de famille. Au début, Patricia était nerveuse; tout lui semblait très public, très exposé. Mais elle a vite découvert que c’était la seule façon de voir en temps réel les photos de ses petits-enfants à Calgary. Leurs premiers pas. Les gâteaux d’anniversaire. Les spectacles d’école. Des moments qu’elle aurait autrement manqués complètement.</p>
+    <p>Puis un après-midi, une demande d’ami est arrivée. La personne semblait authentique : une photo de profil d’un homme souriant, un nom ordinaire, quelques publications sur la vie en Ontario. Patricia a failli accepter. Quelque chose l’a fait hésiter.</p>
+    <p>Elle a regardé de plus près : le compte n’avait que trois semaines, aucun ami en commun, et toutes les photos semblaient tirées d’un magazine. C’était un compte frauduleux, du genre utilisé pour créer de fausses relations et finir par demander de l’argent.</p>
+    <p>Patricia a appuyé sur « Supprimer la demande » et s’est sentie fière d’elle. Elle avait protégé le lien qui lui tenait à cœur, sans le perdre. Cette leçon vous donnera les mêmes outils qu’elle a utilisés.</p>
+
+    <div class="coach-block">
+      <div class="coach-body">
+        <span class="coach-label">De la part de votre accompagnateur</span>
+        <p>Les médias sociaux peuvent ressembler à une fête où tout le monde connaît les règles sauf vous. Si cela vous laisse parfois dépassé ou mis à l’écart, ce n’est pas un défaut personnel; ces applications sont volontairement très chargées. Vous décidez d’en utiliser exactement autant ou aussi peu que vous le souhaitez. Regarder tranquillement est une façon tout à fait valable de participer.</p>
+      </div>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Que sont les médias sociaux?</summary>
+        <p>Les <strong>médias sociaux</strong> désignent les sites Web et les applications où les gens partagent des nouvelles, des photos, des vidéos et des messages. Au lieu d’envoyer des courriels un par un, vous publiez quelque chose une seule fois et les personnes que vous choisissez peuvent le voir. Voyez-les comme un babillard communautaire, mais un babillard qui n’affiche que les nouvelles des personnes que vous avez choisi de suivre ou d’ajouter.</p>
+
+    <ul>
+      <li><strong>Facebook :</strong> la plateforme la plus populaire au Canada chez les personnes de plus de 50 ans. Idéale pour les groupes familiaux, les événements communautaires, l’achat et la vente près de chez vous et pour rester en contact avec vos amis peu importe la distance. Cette leçon porte surtout sur Facebook.</li>
+      <li><strong>Instagram :</strong> une application de partage de photos et de courtes vidéos. Beaucoup de familles l’utilisent pour publier des moments du quotidien. Les bases sont expliquées vers la fin de cette leçon.</li>
+      <li><strong>LinkedIn :</strong> un site de réseautage professionnel, utile si vous travaillez encore ou faites du bénévolat. Moins pertinent pour la plupart des personnes retraitées.</li>
+    </ul>
+
+    <div class="tip-block">
+      <span class="block-label">Pourquoi s’en donner la peine?</span>
+      <p>Vous vous demandez peut-être si les médias sociaux en valent la peine. Pour beaucoup d’adultes plus âgés, oui : c’est souvent le moyen le plus simple de suivre les grandes étapes de leurs petits-enfants en temps réel, de rejoindre des groupes de passe-temps (jardinage, courtepointe, histoire locale), de rester informé des événements communautaires et de se sentir moins isolé. L’essentiel est d’apprendre à les utiliser à vos conditions, en protégeant votre vie privée.</p>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Idée reçue courante</span>
+      <p><strong>« Quand je publie quelque chose, seuls mes amis peuvent le voir. »</strong> Ce n’est pas vrai automatiquement. Ce sont vos <strong>paramètres de confidentialité</strong> qui déterminent qui voit vos publications, et le réglage par défaut sur Facebook est souvent plus large qu’on ne le pense. Cette leçon vous montre exactement comment le corriger.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Bien démarrer sur Facebook</summary>
+        <p>Si vous avez déjà un compte Facebook, vous pouvez passer directement à la section sur les principaux éléments de l’écran.</p>
+
+    <div class="walkthrough">
+      <h3>S’inscrire sur Facebook</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Sur votre iPad, votre iPhone ou votre ordinateur, allez sur <strong>facebook.com</strong>, ou ouvrez l’application Facebook si elle est déjà installée.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez ou cliquez sur <strong>Créer nouveau compte</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Entrez votre prénom, votre nom de famille, votre adresse courriel, un mot de passe que vous retiendrez, votre date de naissance et votre genre.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Touchez <strong>S’inscrire</strong>. Facebook enverra un code de confirmation à votre adresse courriel; entrez ce code pour confirmer votre compte.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Vous n’avez pas besoin d’ajouter de numéro de téléphone si vous ne le souhaitez pas. Vous pouvez sauter les étapes facultatives en touchant <strong>Ignorer</strong>.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Profil ou Page : quelle est la différence?</span>
+      <p>Un <strong>Profil</strong> est un compte personnel; il est conçu pour vous en tant que particulier. Une <strong>Page</strong> sert aux entreprises, aux organismes ou aux personnalités publiques. Ce qu’il vous faut, c’est un Profil. Si Facebook vous demande si vous voulez créer une Page, touchez <strong>Ignorer</strong> ou revenez en arrière.</p>
+    </div>
+
+    <h3>Comprendre l’écran principal</h3>
+
+    <ul>
+      <li><strong>Fil d’actualité (Accueil) :</strong> la liste défilante des publications de vos amis et des pages que vous suivez. C’est l’écran principal lorsque vous ouvrez Facebook.</li>
+      <li><strong>Cloche des notifications :</strong> vous avertit lorsque quelqu’un aime votre publication, ajoute un commentaire ou vous envoie une demande d’ami.</li>
+      <li><strong>Votre profil :</strong> touchez votre nom ou votre photo pour voir votre propre profil, soit ce que les autres voient lorsqu’ils visitent votre page.</li>
+      <li><strong>Menu (ou votre photo, en haut à droite) :</strong> donne accès aux Paramètres, aux Groupes, à Marketplace et plus encore.</li>
+      <li><strong>Icône Messenger :</strong> les messages privés entre vous et une autre personne.</li>
+    </ul>
+
+    <h3>Demandes d’ami : accepter, refuser et retirer</h3>
+
+    <ul>
+      <li><strong>Pour accepter une demande :</strong> touchez la notification ou allez dans Amis, puis Demandes d’ami (ou Invitations), puis touchez <strong>Confirmer</strong>.</li>
+      <li><strong>Pour refuser une demande :</strong> touchez <strong>Supprimer</strong> (ou <strong>Supprimer la demande</strong>). La personne n’est pas avertie de votre refus.</li>
+      <li><strong>Pour retirer un ami actuel :</strong> allez sur son profil, touchez <strong>Amis</strong>, puis touchez <strong>Retirer de la liste d’amis</strong>. La personne n’est pas avertie.</li>
+    </ul>
+
+    <div class="helper-note">
+      <span class="block-label">Vous gardez le contrôle</span>
+      <p>Vous n’êtes jamais obligé d’accepter une demande d’ami de qui que ce soit. Vous pouvez prendre tout le temps voulu pour décider, ou simplement refuser sans aucune explication.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Les paramètres de confidentialité qui comptent vraiment</summary>
+        <p>Les paramètres de confidentialité sont les réglages qui décident qui peut voir vos renseignements sur Facebook. Bien les configurer est le geste le plus important pour utiliser Facebook en toute sécurité. Chaque fois que vous écrivez une publication, Facebook vous demande qui doit la voir. Vous avez trois choix principaux :</p>
+
+    <ul>
+      <li><strong>Public :</strong> tout le monde sur Internet, y compris des inconnus qui ne sont pas du tout sur Facebook, peut voir cette publication. Évitez cette option pour vos publications personnelles.</li>
+      <li><strong>Amis :</strong> seules les personnes que vous avez approuvées comme amis Facebook peuvent voir cette publication. C’est le réglage que nous recommandons.</li>
+      <li><strong>Moi uniquement :</strong> vous seul pouvez voir cette publication. Utile pour conserver des notes pour vous-même.</li>
+    </ul>
+
+    <div class="tip-block">
+      <span class="block-label">Notre recommandation</span>
+      <p>Réglez votre <strong>public par défaut sur « Amis »</strong> pour toutes vos publications personnelles. Vous pourrez toujours le modifier pour une publication particulière au besoin, mais « Amis » est un bon point de départ qui empêche les inconnus de voir votre vie privée.</p>
+    </div>
+
+    <div class="walkthrough">
+      <h3>Utiliser la Vérification de la confidentialité intégrée à Facebook</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Touchez votre <strong>photo de profil</strong> ou l’<strong>icône du menu</strong> dans le coin supérieur droit de Facebook.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Faites défiler vers le bas et touchez <strong>Paramètres et confidentialité</strong>, puis touchez <strong>Paramètres</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez <strong>Confidentialité</strong> (ou cherchez « Vérification de la confidentialité » dans la barre de recherche en haut).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Touchez <strong>Vérification de la confidentialité</strong>. Facebook vous guidera à travers les paramètres les plus importants, un à la fois.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Pour chaque question, choisissez l’option la plus restrictive qui répond quand même à vos besoins, généralement <strong>Amis</strong>.</p></span>
+      </div>
+    </div>
+
+    <h3>Paramètres clés à modifier dès maintenant</h3>
+
+    <ul>
+      <li><strong>Qui peut voir vos futures publications :</strong> réglez sur <strong>Amis</strong>.</li>
+      <li><strong>Qui peut vous envoyer des demandes d’ami :</strong> réglez sur <strong>Amis de vos amis</strong> (seules les personnes ayant au moins un ami en commun avec vous pourront vous envoyer une demande, ce qui réduit les demandes d’inconnus).</li>
+      <li><strong>Qui peut vous trouver à l’aide de votre adresse courriel ou de votre numéro de téléphone :</strong> réglez sur <strong>Amis</strong> ou <strong>Personne</strong>.</li>
+      <li><strong>Souhaitez-vous que les moteurs de recherche en dehors de Facebook affichent un lien vers votre profil :</strong> mettez cette option sur <strong>Désactivé</strong>. Cela empêche Google d’afficher votre profil Facebook dans les résultats de recherche.</li>
+      <li><strong>Partage de localisation dans l’application Facebook :</strong> Paramètres, puis Localisation, réglez sur <strong>Jamais</strong> ou <strong>Lorsque l’app est active</strong>.</li>
+    </ul>
+
+    <div class="warning-block">
+      <span class="block-label">Vos anciennes publications peuvent encore être publiques</span>
+      <p>Changer votre réglage par défaut pour « Amis » ne s’applique qu’aux nouvelles publications. Si vous voulez aussi rendre vos anciennes publications privées, allez dans Paramètres, puis Confidentialité, puis <strong>Limiter les anciennes publications</strong> et touchez <strong>Limiter</strong>. C’est facultatif, mais c’est une bonne idée si vous publiiez en mode public sans vous en rendre compte.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Reconnaître les faux profils et les arnaques</summary>
+        <p>Sur Facebook, tout le monde n’est pas la personne qu’il prétend être. Des fraudeurs créent de faux profils précisément pour cibler des gens, et ces profils sont souvent très convaincants au premier coup d’œil.</p>
+
+    <h3>Indices d’un faux profil</h3>
+
+    <ul>
+      <li>Le compte a été <strong>créé récemment</strong> (regardez la date « Membre depuis » sur son profil : touchez À propos, puis Vue d’ensemble).</li>
+      <li>La <strong>photo de profil</strong> ressemble à une photo professionnelle de banque d’images ou de magazine, et non à une photo de famille naturelle.</li>
+      <li><strong>Aucun ami en commun</strong> avec vous.</li>
+      <li>Un <strong>nom très générique ou légèrement inhabituel</strong> (comme « James William » ou « Robert Marine »).</li>
+      <li><strong>Très peu de publications</strong> sur sa page, ou des publications qui semblent étrangement générales.</li>
+      <li>La personne vous <strong>envoie un message immédiatement</strong> après que vous avez accepté sa demande, souvent avec des commentaires flatteurs.</li>
+    </ul>
+
+    <div class="tip-block">
+      <span class="block-label">L’astuce de la recherche d’image inversée</span>
+      <p>Si une photo de profil semble trop parfaite, vous pouvez vérifier s’il s’agit d’une image volée. Sur un ordinateur, faites un clic droit sur la photo de profil et choisissez <strong>Rechercher l’image</strong> (ou enregistrez l’image et allez sur images.google.com pour la téléverser). Si la même photo apparaît sur des dizaines de sites différents sous des noms différents, il s’agit presque certainement d’un faux profil.</p>
+    </div>
+
+    <h3>Arnaques par demande d’ami et arnaques amoureuses</h3>
+
+    <p>L’arnaque Facebook la plus courante qui vise les adultes plus âgés suit un scénario prévisible : (1) vous recevez une demande d’ami d’un inconnu séduisant, qui se fait souvent passer pour un ancien combattant veuf, un professionnel travaillant à l’étranger ou un retraité seul; (2) cette personne est chaleureuse, attentive et s’intéresse à votre vie, et les échanges peuvent durer des jours ou des semaines; (3) finit par survenir une « urgence » : elle a besoin d’argent pour un billet d’avion afin de venir vous voir, une facture médicale ou des frais de douane pour débloquer un colis; (4) elle demande un virement Interac, des cartes-cadeaux (iTunes, Google Play, Amazon) ou un transfert bancaire. Vous envoyez l’argent. La personne disparaît.</p>
+
+    <div class="warning-block">
+      <span class="block-label">C’est très fréquent au Canada</span>
+      <p>La Gendarmerie royale du Canada (GRC) signale que les arnaques amoureuses coûtent aux Canadiens plus de <strong data-claim="rcmp-romance-scam-loss" data-src="RCMP (Royal Canadian Mounted Police) reported annual romance-scam loss total" data-v="3" data-c="2" data-verified="2026-09-14">50 millions de dollars chaque année</strong>, et la plupart des victimes ne les signalent jamais par gêne. Il n’y a aucune honte à être ciblé. Ces fraudeurs sont des manipulateurs professionnels. La règle est simple : <strong>n’envoyez jamais d’argent à quelqu’un que vous n’avez pas rencontré en personne</strong>, aussi convaincante que soit l’histoire.</p>
+    </div>
+
+    <div class="walkthrough">
+      <h3>Signaler un faux profil ou une publication suspecte</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Allez sur le profil ou la publication que vous souhaitez signaler.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez les <strong>trois points (...)</strong>. Ils apparaissent dans le coin supérieur droit de toute publication, ou sur un profil.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez <strong>Trouver de l’aide ou signaler le profil</strong> (ou <strong>Signaler la publication</strong>).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Choisissez la raison qui décrit le mieux le problème, par exemple <strong>Se fait passer pour quelqu’un d’autre</strong> ou <strong>Arnaque ou fraude</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Suivez les étapes affichées à l’écran. Facebook examine les signalements et supprime les comptes qui ne respectent pas ses règles.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Si quelqu’un se fait passer pour vous</span>
+      <p>Si un fraudeur a créé un faux compte avec votre nom et vos photos, signalez-le immédiatement à Facebook par le Centre d’aide. Vous pouvez aussi demander à vos amis de le signaler; plusieurs signalements accélèrent l’examen. Rendez-vous sur <strong>facebook.com/help</strong> et cherchez « signaler un compte usurpateur ». Pour faire un signalement aux autorités canadiennes, appelez le Centre antifraude du Canada au <strong>1-888-495-8501</strong>.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Partager des photos en toute sécurité</summary>
+        <p>Les photos sont l’un des grands plaisirs des médias sociaux : la première journée d’école d’un petit-enfant, le nouveau jardin d’une amie, un beau coucher de soleil. Mais avant de publier une photo, il vaut la peine de prendre un instant pour réfléchir.</p>
+
+    <ul>
+      <li><strong>Qui peut voir ceci?</strong> Votre publication est-elle réglée sur Amis, ou accidentellement sur Public?</li>
+      <li><strong>La photo révèle-t-elle des renseignements personnels?</strong> Regardez attentivement à l’arrière-plan s’il y a un numéro de maison, un panneau de rue, un uniforme scolaire portant le nom de l’école ou une plaque d’immatriculation.</li>
+      <li><strong>Y a-t-il des enfants sur la photo?</strong> Il est généralement préférable de ne pas écrire le nom complet des enfants dans les légendes, et d’éviter les photos qui montrent où un enfant se rend régulièrement (école, parc, club sportif).</li>
+      <li><strong>Est-ce que cela indique à quelqu’un que vous n’êtes pas à la maison?</strong> « Je viens de partir pour une croisière de deux semaines! » revient presque à prévenir des cambrioleurs. Gardez les photos de vacances pour votre retour.</li>
+    </ul>
+
+    <div class="walkthrough">
+      <h3>Choisir qui voit un album photo</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Lorsque vous créez un nouvel album photo, Facebook vous demande qui doit le voir.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez le sélecteur de public (il peut indiquer « Amis » ou afficher une petite icône comme une personne ou un globe).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Choisissez <strong>Amis</strong> pour les photos de famille. Choisissez <strong>Moi uniquement</strong> pour les photos que vous gardez en privé.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Pour un album existant : touchez l’album, touchez les trois points (...), touchez <strong>Modifier l’album</strong>, puis changez le public.</p></span>
+      </div>
+    </div>
+
+    <div class="walkthrough">
+      <h3>Retirer une identification sur une photo</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Trouvez la photo sur laquelle vous avez été identifié (elle apparaîtra dans vos notifications, ou sur votre profil sous Photos).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez la photo pour l’ouvrir.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez les <strong>trois points (...)</strong> ou touchez votre nom dans l’identification.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Touchez <strong>Retirer l’identification</strong>. La photo reste sur la page de l’autre personne, mais elle n’est plus liée à votre profil.</p></span>
+      </div>
+    </div>
+
+    <p><strong>Pour enregistrer une photo publiée par un ami :</strong> touchez la photo pour l’ouvrir en plein écran, touchez les trois points (...) dans le coin supérieur droit, puis touchez <strong>Télécharger</strong> ou <strong>Enregistrer la photo</strong>. La photo est enregistrée dans la photothèque de votre appareil.</p>
+
+    <div class="tip-block">
+      <span class="block-label">Demandez toujours avant de publier des photos d’autres personnes</span>
+      <p>C’est une bonne habitude de demander aux membres de votre famille avant de publier des photos d’eux, surtout des petits-enfants. Certains parents préfèrent que leurs enfants n’apparaissent pas du tout en ligne, même dans des publications réservées aux amis.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Gérer les contacts indésirables</summary>
+        <p>Il arrive que quelqu’un sur Facebook vous mette mal à l’aise : la personne publie des propos désagréables, continue de vous envoyer des messages dont vous ne voulez pas ou refuse tout simplement de vous laisser tranquille. Vous avez plusieurs outils pour gérer la situation, et vous n’avez jamais à vous justifier.</p>
+
+    <ul>
+      <li><strong>Retirer de la liste d’amis</strong> met fin au lien d’amitié. La personne peut encore vous chercher et trouver votre profil s’il n’est pas entièrement privé. Elle pourrait remarquer que vous n’êtes plus amis.</li>
+      <li><strong>Bloquer</strong> vous cache complètement l’un de l’autre. La personne ne peut plus trouver votre profil, vous écrire ni voir vos publications. Vous ne pouvez pas voir les siennes non plus. Elle n’est pas avertie qu’elle a été bloquée.</li>
+    </ul>
+
+    <div class="walkthrough">
+      <h3>Bloquer une personne sur Facebook</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Allez sur son profil (touchez son nom n’importe où il apparaît).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez les <strong>trois points (...)</strong> près du haut de sa page de profil.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez <strong>Bloquer</strong>, puis confirmez en touchant <strong>Bloquer [son nom]</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>La personne est maintenant bloquée. L’action est immédiate et silencieuse.</p></span>
+      </div>
+    </div>
+
+    <p><strong>L’option « Mettre en sourdine » :</strong> si quelqu’un publie beaucoup et que vous trouvez ses publications agaçantes ou troublantes, mais que vous ne voulez pas le retirer de votre liste d’amis (par exemple un membre de la famille), vous pouvez le mettre en sourdine. Trouvez l’une de ses publications dans votre fil d’actualité, touchez les trois points (...) dans le coin supérieur droit de la publication, puis touchez <strong>Mettre [son nom] en sourdine pendant 30 jours</strong>. Ses publications disparaissent de votre fil pendant 30 jours, puis tout revient automatiquement à la normale. La personne ne saura jamais que vous l’avez fait.</p>
+
+    <p><strong>Signaler du harcèlement :</strong> sur toute publication ou tout message qui semble menaçant ou harcelant, touchez les trois points (...) et touchez <strong>Signaler</strong>, puis choisissez la raison appropriée. Si vous vous sentez menacé ou en danger, appelez votre service de police local, ou le <strong>911</strong> en cas d’urgence. Pour signaler l’exploitation sexuelle d’un enfant en ligne, rendez-vous sur <strong>Cyberaide.ca (cybertip.ca)</strong> ou appelez le 1-866-658-9022.</p>
+
+    <div class="helper-note">
+      <span class="block-label">À retenir</span>
+      <p>Bloquer ou signaler une personne est toujours la bonne décision si elle vous fait sentir en insécurité. Vous ne devez à personne l’accès à votre vie en ligne.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>La sécurité sur Facebook Marketplace</summary>
+        <p><strong>Facebook Marketplace</strong> est une fonction d’achat et de vente intégrée directement dans Facebook. Voyez-la comme une vente-débarras communautaire numérique : meubles, électroménagers, véhicules et plus encore, offerts par des gens de votre région. De nombreuses collectivités de l’Ontario ont aussi des groupes Facebook locaux d’achat et de vente (par exemple « St. Thomas Buy/Sell/Trade »); ceux-ci offrent souvent plus de confiance parce que les membres du groupe se connaissent.</p>
+
+    <h3>Acheter en toute sécurité sur Marketplace</h3>
+
+    <ul>
+      <li><strong>Rencontrez la personne dans un lieu public.</strong> De nombreux postes de police de l’Ontario aménagent leur stationnement en « zones d’échange sécuritaires »; cherchez les panneaux ou appelez votre détachement local pour vérifier. Les cafés achalandés et les centres commerciaux conviennent aussi très bien.</li>
+      <li><strong>Amenez un ami ou un membre de la famille.</strong> Ne rencontrez jamais un inconnu seul, surtout pour un article de grande valeur.</li>
+      <li><strong>Voyez l’article en personne avant de payer.</strong> Si un vendeur insiste pour recevoir le paiement avant que vous puissiez voir l’article, laissez tomber. C’est une arnaque.</li>
+      <li><strong>Utilisez seulement de l’argent comptant ou Facebook Pay.</strong> N’envoyez jamais de virement Interac à une personne que vous n’avez jamais rencontrée. Un virement Interac est très difficile à récupérer si la transaction tourne mal.</li>
+      <li><strong>Faites confiance à votre instinct.</strong> Si le prix semble trop beau pour être vrai, comme un iPhone à 200 $ ou un tracteur à gazon en parfait état à 400 $, c’est presque certainement une arnaque.</li>
+    </ul>
+
+    <h3>Arnaques courantes sur Marketplace</h3>
+
+    <ul>
+      <li><strong>Fausses annonces :</strong> l’article n’existe pas. Le vendeur encaisse le paiement et disparaît.</li>
+      <li><strong>Arnaque au trop-perçu :</strong> l’acheteur vous envoie « par erreur » trop d’argent et vous demande de lui rembourser la différence. Le paiement initial est refusé plus tard; vous perdez l’article et la somme remboursée.</li>
+      <li><strong>Liens d’hameçonnage :</strong> l’« acheteur » vous envoie un lien pour vérifier votre identité ou la livraison. Ne cliquez jamais sur ces liens. Facebook ne demande pas de vérification externe.</li>
+    </ul>
+
+    <div class="warning-block">
+      <span class="block-label">Les cartes-cadeaux sont un signal d’arnaque</span>
+      <p>Si quelqu’un sur Marketplace, ou n’importe où en ligne, vous demande de payer avec des cartes-cadeaux iTunes, Google Play ou Amazon, arrêtez immédiatement. Aucune entreprise légitime ni aucun vendeur particulier n’accepte les cartes-cadeaux comme mode de paiement. C’est le mode de paiement le plus utilisé par les fraudeurs qui ciblent les aînés canadiens.</p>
+    </div>
+
+    <h3>Vendre en toute sécurité sur Marketplace</h3>
+
+    <ul>
+      <li>N’indiquez pas votre adresse résidentielle dans l’annonce. Convenez d’un rendez-vous dans un endroit neutre.</li>
+      <li>Confirmez que le paiement est bien reçu avant de remettre l’article.</li>
+      <li>Si une rencontre à domicile est inévitable (par exemple pour un gros meuble), demandez à un ami ou à un proche d’être présent et ne laissez pas l’acheteur circuler librement dans votre maison.</li>
+    </ul>
+      </details>
+      <details class="dcc-detail">
+        <summary>Les bases d’Instagram</summary>
+        <p><strong>Instagram</strong> est une application de partage de photos et de courtes vidéos qui appartient à la même entreprise que Facebook (Meta). Même si elle attire plutôt un public plus jeune, beaucoup de familles l’utilisent pour partager des moments du quotidien, et de nombreux adultes plus âgés y trouvent une belle fenêtre sur la vie de leurs petits-enfants.</p>
+
+    <ul>
+      <li>Instagram est <strong>surtout visuel</strong> : des photos et de courtes vidéos, avec moins de place pour les longs textes.</li>
+      <li>Sur Instagram, vous <strong>suivez</strong> des comptes au lieu d’ajouter des amis. L’abonnement se fait dans un seul sens par défaut : vous pouvez suivre une personne sans qu’elle vous suive en retour, et vice versa.</li>
+      <li>Tout le monde peut suivre un compte public. Les <strong>comptes privés</strong> exigent l’approbation de la personne avant que quiconque puisse la suivre et voir ses publications. Nous recommandons fortement de rendre votre compte privé.</li>
+      <li>Les <strong>publications</strong> sont des photos ou des vidéos permanentes sur votre profil. Les <strong>Stories</strong> sont des photos ou de courtes vidéos qui disparaissent après 24 heures; elles apparaissent en haut de l’écran sous forme de petits cercles.</li>
+    </ul>
+
+    <div class="walkthrough">
+      <h3>Rendre votre compte Instagram privé</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’application Instagram et touchez votre <strong>photo de profil</strong> dans le coin inférieur droit.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez les <strong>trois lignes</strong> dans le coin supérieur droit.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez <strong>Paramètres et confidentialité</strong>, puis touchez <strong>Confidentialité du compte</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Activez le bouton <strong>Compte privé</strong>. Il devient bleu lorsqu’il est activé.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Seules les personnes que vous approuvez peuvent maintenant vous suivre et voir vos publications.</p></span>
+      </div>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Méfiez-vous des arnaques par message privé (DM)</span>
+      <p>Instagram possède une messagerie privée appelée Messages privés (ou DM, pour Direct Messages). Si un inconnu vous envoie un message étonnamment amical, vous pose des questions personnelles ou finit par demander de l’argent ou des renseignements personnels, il s’agit d’une arnaque. Le même scénario d’arnaque amoureuse présent sur Facebook est aussi fréquent sur Instagram. Bloquez et signalez les comptes suspects à l’aide du même menu à trois points (...).</p>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Suivre votre famille sur Instagram</span>
+      <p>La façon la plus simple de voir les publications Instagram de vos enfants ou de vos petits-enfants est de leur demander leur nom d’utilisateur. Cherchez-le dans la barre de recherche d’Instagram (l’icône en forme de loupe), touchez leur nom, puis touchez <strong>Suivre</strong>. Si leur compte est privé, ils recevront une demande d’abonnement à approuver.</p>
+    </div>
+
+    <div class="the-move">
+      <span class="move-label">Essayez aujourd’hui</span>
+      <p>Envoyez un message tout simple à quelqu’un que vous aimez. Quelque chose comme « Je pense à toi aujourd’hui. » Il n’en faut pas plus pour illuminer la journée de quelqu’un.</p>
+    </div>
+      </details>
+
+      <h2 id="lesson-progress">Votre progression</h2>
+      <p>Cochez ce que vous avez pratiqué. Enregistré dans ce navigateur seulement.</p>
+      <section class="small-wins" aria-label="Votre progression">
+        <p class="sw-label"><span>Étapes pratiquées</span> <span data-sw-count="module-13">0 sur 8</span></p>
+        <div class="sw-track"><div class="sw-fill" data-sw-fill="module-13"></div></div>
+      </section>
+      <ul class="checklist" data-checklist="module-13">
+        <li class="check-item"><input type="checkbox" id="module-13-1"><label for="module-13-1">Je sais comment régler mes paramètres de confidentialité Facebook sur « Amis seulement »</label></li>
+      <li class="check-item"><input type="checkbox" id="module-13-2"><label for="module-13-2">Je sais reconnaître les indices d’un faux profil ou d’un compte frauduleux</label></li>
+      <li class="check-item"><input type="checkbox" id="module-13-3"><label for="module-13-3">Je sais comment envoyer, accepter et refuser des demandes d’ami en toute sécurité</label></li>
+      <li class="check-item"><input type="checkbox" id="module-13-4"><label for="module-13-4">Je comprends la différence entre les publications Public, Amis et Moi uniquement</label></li>
+      <li class="check-item"><input type="checkbox" id="module-13-5"><label for="module-13-5">Je sais comment bloquer ou signaler une personne qui m’importune</label></li>
+      <li class="check-item"><input type="checkbox" id="module-13-6"><label for="module-13-6">Je connais les règles de sécurité pour acheter et vendre sur Facebook Marketplace</label></li>
+      <li class="check-item"><input type="checkbox" id="module-13-7"><label for="module-13-7">Je sais retirer une identification sur une photo ou télécharger des photos de l’album d’un ami</label></li>
+      <li class="check-item"><input type="checkbox" id="module-13-8"><label for="module-13-8">Je sais comment rendre mon compte Instagram privé</label></li>
+      </ul>
+
+      <section class="send-lesson" aria-labelledby="send-h">
+        <h2 id="send-h">Partager cette leçon</h2>
+        <p>Envoyez ce lien à un proche. Aucun compte requis.</p>
+        <div class="send-row">
+          <button class="btn btn-secondary" type="button" data-copy-link>Copier le lien de cette leçon</button>
+          <span class="send-done" data-copy-done hidden>Copié. Collez-le dans un texto ou un courriel.</span>
+        </div>
+        <input class="visually-hidden" type="text" data-copy-field hidden readonly aria-label="Lien vers cette leçon">
+      </section>
+
+      <div class="dcc-next-bar">
+        <a class="btn btn-secondary" href="../fr/index.html">← Retour à l’accueil</a>
+        <a class="btn btn-primary" href="module-9-fr.html">Suivant : Vérifiez une réponse d’IA →</a>
+      </div>
+    </div>
+
+    <nav class="related-modules" aria-label="Poursuivre votre apprentissage">
+      <h2>Et maintenant, où aller?</h2>
+      <div class="related-grid">
+        <a class="related-card" href="module-2-fr.html">
+          <span class="related-num">Protégez votre argent</span>
+          <span class="related-name">Repérez un message suspect</span>
+          <span class="related-desc">Reconnaissez les fausses demandes et les profils clonés avant d’agir.</span>
+        </a>
+        <a class="related-card" href="module-9-fr.html">
+          <span class="related-num">Au quotidien</span>
+          <span class="related-name">Vérifiez une réponse d’IA</span>
+          <span class="related-desc">Vérifiez les photos, les voix et les textes convaincants générés par l’IA.</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</main>
+
+<!-- SHARED SHELL: footer (identical on every page). -->
+<footer class="site-footer">
+  <div class="container">
+    <p>Le Centre de confiance numérique est une initiative communautaire gratuite de Two Birds Innovation, au Canada. Conseils de sécurité en langage clair, et non des conseils juridiques.</p>
+    <ul class="footer-links">
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../final-quiz.html">Évaluation finale (en anglais seulement)</a></li>
+      <li><a href="../for-families.html">Pour les familles (en anglais seulement)</a></li>
+      <li><a href="../fr/about.html">À propos de nous</a></li>
+      <li><a href="../faq.html">FAQ (en anglais seulement)</a></li>
+      <li><a href="../fr/glossaire.html">Glossaire</a></li>
+      <li><a href="../fr/privacy.html">Confidentialité</a></li>
+      <li><a href="../fr/terms.html">Conditions d’utilisation</a></li>
+      <li><a href="../disclaimer.html">Avis de non-responsabilité (en anglais seulement)</a></li>
+      <li><a href="../support-directory.html">Obtenir de l’aide (en anglais seulement)</a></li>
+      <li><a class="lang-link" href="module-13.html" lang="en-CA" hreflang="en-CA">English</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="../js/dcc.js"></script>
+<script src="../js/readaloud-discoverable.js"></script>
+<script src="../js/module.js"></script>
+<!-- Beta cohort (S-DCC-BETA-CONFIDENCE-001 / S-DCC-BETA-FEEDBACK-SURFACE-001, 2026-07-27).
+     beta.js supplies the DCCBeta identity API; confidence-quiz.js renders for the beta
+     cohort only; feedback-inflow.js must precede feedback-widget.js so the no-floating-
+     button flag is set before the widget boots (PRODUCT.md anti-reference). -->
+<script src="../js/beta.js"></script>
+<script src="../js/beta-collapsible-banner.js"></script>
+<script src="../js/confidence-quiz.js"></script>
+<script src="../js/feedback-inflow.js"></script>
+<script src="../feedback-widget.js"></script>
+</body>
+</html>

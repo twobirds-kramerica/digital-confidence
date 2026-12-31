@@ -1,6 +1,6 @@
 /* ============================================================================
    DCC v2 shared behaviour — Fable pass (2026-07-03)
-   Text-size toggle (A− A A+) · dark-mode toggle · layered consent ·
+   Text-size toggle (A− A A+) · dark-mode toggle ·
    no-login Small Wins progress · read-aloud helper.
    Everything stores locally in the browser only. No accounts, no tracking.
    ========================================================================== */
@@ -11,6 +11,53 @@
 
   /* ---------- Locale — French pages set <html lang="fr-CA"> ---------------- */
   var IS_FR = (doc.getAttribute("lang") || "en").toLowerCase().indexOf("fr") === 0;
+
+  /* Language links select a preference. Route ordinary links to a French
+     counterpart when one is known; English-only destinations remain usable. */
+  (function () {
+    var script = document.querySelector('script[src$="/dcc.js"], script[src="js/dcc.js"]');
+    if (!script) return;
+    var root = new URL("../", script.src);
+    var french = {
+      "index.html": "fr/index.html", "about.html": "fr/about.html",
+      "privacy.html": "fr/privacy.html", "terms.html": "fr/terms.html",
+      "modules/module-1.html": "modules/module-1-fr.html",
+      "modules/module-2.html": "modules/module-2-fr.html",
+      "modules/module-2-5.html": "modules/module-2-5-fr.html",
+      "modules/module-3.html": "modules/module-3-fr.html",
+      "modules/module-4.html": "modules/module-4-fr.html",
+      "modules/module-5.html": "modules/module-5-fr.html",
+      "modules/module-8.html": "modules/module-8-fr.html",
+      "modules/module-9.html": "modules/module-9-fr.html",
+      "modules/module-12.html": "modules/module-12-fr.html",
+      "modules/module-13.html": "modules/module-13-fr.html",
+      "modules/module-15.html": "modules/module-15-fr.html",
+      "modules/module-29-slow-down-before-you-buy.html": "modules/module-29-slow-down-before-you-buy-fr.html",
+      "modules/module-6.html": "modules/module-6-fr.html",
+      "modules/module-27-inbox-spam.html": "modules/module-27-inbox-spam-fr.html"
+    };
+    document.addEventListener("click", function (event) {
+      var link = event.target.closest ? event.target.closest("a[href]") : null;
+      if (!link) return;
+      if (link.classList.contains("lang-link")) {
+        var language = (link.getAttribute("lang") || link.getAttribute("hreflang") || "en").toLowerCase().indexOf("fr") === 0 ? "fr" : "en";
+        try { localStorage.setItem("dc-lang", language); } catch (e) {}
+        return;
+      }
+      var preferred;
+      try { preferred = localStorage.getItem("dc-lang"); } catch (e) {}
+      if (preferred !== "fr") return;
+      var target = new URL(link.href, location.href);
+      if (target.origin !== root.origin || target.pathname.indexOf(root.pathname) !== 0) return;
+      var relative = target.pathname.slice(root.pathname.length) || "index.html";
+      if (french[relative]) {
+        var translated = new URL(french[relative], root);
+        translated.search = target.search;
+        translated.hash = target.hash;
+        link.href = translated.href;
+      }
+    });
+  }());
 
   /* ---------- Anchor-scroll offset — clear the sticky header exactly -------
      Site-wide fix for S-DCC-ANCHOR-SCROLL-UX-001 (2026-07-26): the header's
@@ -29,14 +76,13 @@
       var el = document.getElementById(id);
       if (!el) return false;
       var y = el.getBoundingClientRect().top + window.pageYOffset - headerOffset();
-      window.scrollTo({ top: Math.max(y, 0), behavior: behavior || "smooth" });
+      window.scrollTo({ top: Math.max(y, 0), behavior: behavior || ((window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) ? "auto" : "smooth") });
       return true;
     }
     function isSamePagePath(pathPart) {
       if (pathPart === "") return true; // bare "#id" link
-      var currentFile = location.pathname.split("/").pop() || "index.html";
-      var linkFile = pathPart.split("/").pop() || "index.html";
-      return currentFile === linkFile;
+      var destination = new URL(pathPart, location.href);
+      return destination.origin === location.origin && destination.pathname === location.pathname;
     }
     // Clicking a nav/in-page anchor link: intercept and scroll with the real offset.
     document.addEventListener("click", function (e) {
@@ -49,7 +95,12 @@
       if (!id || !isSamePagePath(href.slice(0, hashIdx))) return;
       if (!document.getElementById(id)) return; // not a target on this page — let it navigate
       e.preventDefault();
-      if (scrollToId(id)) { try { history.pushState(null, "", "#" + id); } catch (err) {} }
+      if (scrollToId(id)) {
+        var target = document.getElementById(id);
+        if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+        target.focus({ preventScroll: true });
+        try { history.pushState(null, "", "#" + id); } catch (err) {}
+      }
     });
     // Landing directly on a page with a #hash (cross-page link, bookmark, refresh).
     // The browser's own native fragment-scroll can fire after our correction
@@ -67,7 +118,7 @@
   })();
 
   /* ---------- Text size (A− A A+) — class already set inline in <head> ---- */
-  var SIZES = ["s", "m", "l"];
+  var SIZES = ["s", "m", "l", "xl"];
   function currentSize() {
     for (var i = 0; i < SIZES.length; i++) {
       if (doc.classList.contains("text-size-" + SIZES[i])) return SIZES[i];
@@ -97,13 +148,14 @@
   })();
 
   /* ---------- Dark mode toggle -------------------------------------------- */
+  try { var savedSize = localStorage.getItem("dccv2-text-size"); if (savedSize) setSize(savedSize); } catch (e) {}
   var themeBtn = document.querySelector("[data-theme-toggle]");
   function labelTheme() {
     if (!themeBtn) return;
     var dark = doc.getAttribute("data-theme") === "dark";
     themeBtn.textContent = dark
-      ? (IS_FR ? "☀ Mode clair" : "☀ Light mode")
-      : (IS_FR ? "🌙 Mode sombre" : "🌙 Dark mode");
+      ? (IS_FR ? "Mode clair" : "Light mode")
+      : (IS_FR ? "Mode sombre" : "Dark mode");
     themeBtn.setAttribute("aria-pressed", dark ? "true" : "false");
   }
   if (themeBtn) {
@@ -126,7 +178,7 @@
   function labelDyslexic() {
     if (!dyslexicBtn) return;
     var on = doc.classList.contains("dyslexic-font");
-    dyslexicBtn.textContent = IS_FR ? "👓 Police pour la dyslexie" : "👓 Dyslexia-friendly font";
+    dyslexicBtn.textContent = IS_FR ? "Police pour la dyslexie" : "Dyslexia-friendly font";
     dyslexicBtn.setAttribute("aria-pressed", on ? "true" : "false");
   }
   if (dyslexicBtn) {
@@ -153,67 +205,13 @@
       displaySettings.hidden = !open;
       settingsToggle.setAttribute("aria-expanded", open ? "true" : "false");
     });
-  }
-
-  /* ---------- Layered consent ---------------------------------------------
-     One plain line + Accept / Reject / Preferences reveal.
-     Stored locally; nothing is sent anywhere. Functional is always on
-     (it is what remembers your text size). ------------------------------- */
-  var consentBar = document.getElementById("consent-bar");
-  if (consentBar) {
-    var saved = null;
-    try { saved = localStorage.getItem("dccv2-consent"); } catch (e) {}
-    if (!saved) {
-      /* First visit: do not cover the first screen. At 390px the bar used to
-         hide the bottom ~30% of the viewport before the visitor had even read
-         what the site is (2026-08-10 field report; launch-readiness audit
-         blocker B3, S-DCC-MOBILE-FIRST-LOAD-JOURNEY-001). The choice is only
-         about optional local storage, so it can wait until the person has
-         started reading: reveal on the first real scroll. If they never
-         scroll, nothing optional is stored, which is the same outcome as
-         Reject. The bar is appended below the page (fixed bottom + body
-         padding), so revealing it never shifts what they are reading. */
-      var revealConsent = function () {
-        window.removeEventListener("scroll", onFirstScroll);
-        consentBar.hidden = false;
-        document.body.classList.add("consent-open");
-      };
-      var onFirstScroll = function () {
-        if ((window.scrollY || window.pageYOffset || 0) > 80) { revealConsent(); }
-      };
-      if ((window.scrollY || window.pageYOffset || 0) > 80) {
-        revealConsent();
-      } else {
-        window.addEventListener("scroll", onFirstScroll, { passive: true });
-      }
-    }
-    function closeConsent(value) {
-      try { localStorage.setItem("dccv2-consent", JSON.stringify(value)); } catch (e) {}
-      consentBar.hidden = true;
-      document.body.classList.remove("consent-open");
-    }
-    var prefs = document.getElementById("consent-prefs");
-    var btnAccept = document.getElementById("consent-accept");
-    var btnReject = document.getElementById("consent-reject");
-    var btnPrefs = document.getElementById("consent-prefs-toggle");
-    var btnSave = document.getElementById("consent-save");
-    if (btnAccept) btnAccept.addEventListener("click", function () {
-      closeConsent({ functional: true, performance: true, marketing: true });
-    });
-    if (btnReject) btnReject.addEventListener("click", function () {
-      closeConsent({ functional: true, performance: false, marketing: false });
-    });
-    if (btnPrefs) btnPrefs.addEventListener("click", function () {
-      var open = !prefs.hidden;
-      prefs.hidden = open;
-      btnPrefs.setAttribute("aria-expanded", open ? "false" : "true");
-    });
-    if (btnSave) btnSave.addEventListener("click", function () {
-      closeConsent({
-        functional: true,
-        performance: !!document.getElementById("consent-performance").checked,
-        marketing: !!document.getElementById("consent-marketing").checked
-      });
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape" || displaySettings.hidden) return;
+      var active = document.activeElement;
+      var returnFocus = active === settingsToggle || displaySettings.contains(active);
+      displaySettings.hidden = true;
+      settingsToggle.setAttribute("aria-expanded", "false");
+      if (returnFocus) settingsToggle.focus();
     });
   }
 
@@ -222,14 +220,20 @@
      DCC.winStep(pageKey, stepName). Bar + count update immediately. ------ */
   var SW_PREFIX = "dccv2-wins-";
   function winsFor(key) {
-    try { return JSON.parse(localStorage.getItem(SW_PREFIX + key)) || []; }
+    try {
+      var saved = JSON.parse(localStorage.getItem(SW_PREFIX + key));
+      return Array.isArray(saved) ? saved.filter(function (step, index) {
+        return typeof step === "string" && saved.indexOf(step) === index;
+      }) : [];
+    }
     catch (e) { return []; }
   }
   function renderWins(key, total) {
     var wins = winsFor(key);
     var fill = document.querySelector('[data-sw-fill="' + key + '"]');
     var count = document.querySelector('[data-sw-count="' + key + '"]');
-    if (fill) fill.style.width = Math.min(100, Math.round(wins.length / total * 100)) + "%";
+    var pct = total > 0 ? Math.min(100, Math.round(wins.length / total * 100)) : 0;
+    if (fill) fill.style.width = pct + "%";
     if (count) count.textContent = wins.length + (IS_FR ? " sur " : " of ") + total;
     return wins.length;
   }
@@ -237,7 +241,7 @@
   window.DCC.smallWins = renderWins;
   window.DCC.winStep = function (key, step, total) {
     var wins = winsFor(key);
-    if (wins.indexOf(step) === -1) {
+    if (typeof step === "string" && step && wins.indexOf(step) === -1) {
       wins.push(step);
       try { localStorage.setItem(SW_PREFIX + key, JSON.stringify(wins)); } catch (e) {}
     }
@@ -257,6 +261,7 @@
      spans while it is being read, then its original HTML is restored. ---- */
   var readBtn = document.querySelector("[data-read-aloud]");
   if (readBtn) {
+    var readLabel = readBtn.textContent;
     var RATES = { slow: 0.6, normal: 0.85, fast: 1.25 };
     var rateKey = "normal";
     try { rateKey = localStorage.getItem("dccv2-read-rate") || "normal"; } catch (e) {}
@@ -457,7 +462,7 @@
       // Label matches the discoverable top-of-page control's static markup
       // (S-DCC-READALOUD-DISCRETE-UX-001, 2026-07-29) so it reads the same
       // whether this is the first render or a reset-after-stop.
-      readBtn.textContent = IS_FR ? "🔊 Écouter cette page" : "🔊 Listen to this page";
+      readBtn.textContent = readLabel;
     }
     function buildQueue() {
       var nodes = document.querySelectorAll("main h1, main h2, main h3, main p, main .choices button, main .mailrow");
@@ -508,7 +513,7 @@
     function startReading(fromIndex) {
       reading = true;
       readBtn.setAttribute("aria-pressed", "true");
-      readBtn.textContent = IS_FR ? "⏹ Arrêter la lecture" : "⏹ Stop reading";
+      readBtn.textContent = IS_FR ? "Arrêter la lecture" : "Stop reading";
       queue = buildQueue();
       window.speechSynthesis.cancel();
       beginSpeaking(fromIndex, 8);
@@ -536,58 +541,7 @@
         : "Read aloud is paused: this device does not have the Canadian voice we use yet. We would rather stay quiet than read to you in a robotic voice.";
       ensureVoiceStatus().textContent = msg;
       readBtn.textContent = IS_FR ? "Lecture à voix haute en pause" : "Read aloud paused";
-      /* Code orange. Loud in the console, and persisted so it survives the
-         page the listener was on — a fallback nobody can see is how this got
-         through twice. */
-      try {
-        console.error("[DCC][READ-ALOUD][CODE-ORANGE] No acceptable " +
-          (IS_FR ? "fr" : "en") + " voice installed — refused to speak rather than use the OS default.");
-        var report = {
-          lang: IS_FR ? "fr" : "en",
-          at: new Date().toISOString(),
-          page: location.pathname,
-          voices: (window.speechSynthesis.getVoices() || []).map(function (v) { return v.name + "|" + v.lang; })
-        };
-        localStorage.setItem("dcc-readaloud-no-voice", JSON.stringify(report));
-        reportCodeOrange(report);
-      } catch (e) {}
-    }
-
-    /* RI-011 (RELIABILITY-ISSUES.md, "still open" clause): the localStorage
-       record above never leaves the one browser it was written in, so it
-       never reached Aaron. This best-effort, fire-and-forget POST reuses the
-       already-shipped, already-reviewed field-feedback Worker
-       (feedback-widget.js's WIDGET_ENDPOINT, same sovereign Cloudflare
-       Worker + KV store, same bundle shape it expects) rather than standing
-       up a second alert channel. Tagged "[SYSTEM][CODE-ORANGE]" in the
-       transcript so it reads distinctly from real tester feedback in
-       read-feedback.py's output. Never blocks or alters the read-aloud UX:
-       any failure (no network, endpoint down, CORS) is swallowed silently —
-       the localStorage record above remains the fallback of record. */
-    function reportCodeOrange(report) {
-      if (!window.fetch) return;
-      try {
-        window.fetch("https://field-feedback.twobirdsinnovation.workers.dev/submit", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          keepalive: true,
-          body: JSON.stringify({
-            schemaVersion: 1,
-            transcript: "[SYSTEM][CODE-ORANGE] No acceptable " + report.lang +
-              " read-aloud voice installed on this device — refused to speak " +
-              "rather than fall back to a robotic OS voice.",
-            pins: [],
-            context: {
-              url: location.href,
-              title: document.title || "",
-              device: "system-diagnostic",
-              language: report.lang,
-              voices: report.voices
-            },
-            clientTimestamp: report.at
-          })
-        }).catch(function () {});
-      } catch (e) {}
+      console.warn("[DCC] read aloud: no acceptable voice on this device");
     }
 
     function beginSpeaking(fromIndex, attemptsLeft) {

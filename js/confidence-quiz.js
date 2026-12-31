@@ -107,7 +107,10 @@
   }
 
   function load(id) {
-    try { return JSON.parse(window.localStorage.getItem(STORE_PREFIX + id) || "{}"); }
+    try {
+      var parsed = JSON.parse(window.localStorage.getItem(STORE_PREFIX + id) || "{}");
+      return (parsed && typeof parsed === "object" && !Array.isArray(parsed)) ? parsed : {};
+    }
     catch (e) { return {}; }
   }
 

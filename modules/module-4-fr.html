@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // Theme + text size before first paint (no flash). Local only, no tracking.
+    (function () {
+      var t = null, s = null;
+      try { t = localStorage.getItem("dccv2-theme"); s = localStorage.getItem("dccv2-text-size"); } catch (e) {}
+      if (!t) t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+      if (s) document.documentElement.classList.add("text-size-" + s);
+    })();
+  </script>
+  <title>Vérifiez avant d’installer une application - Centre de confiance numérique</title>
+  <link rel="canonical" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-4-fr.html">
+  <link rel="alternate" hreflang="en-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-4.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-4-fr.html">
+  <link rel="alternate" hreflang="x-default" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-4.html">
+  <meta name="description" content="Utilisez la boutique d’applications officielle de votre appareil, vérifiez le nom de l’éditeur et repérez les abonnements cachés avant d’installer. Guide canadien gratuit.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/print.css" media="print">
+<link rel="stylesheet" href="../css/dcc-shared.css">
+</head>
+<body class="dcc-page">
+
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<!-- SHARED SHELL: header (generated from module-v2.html.tpl; identical on every page). -->
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand " href="../fr/index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Centre de confiance numérique</span></a>
+  <nav class="dcc-nav" aria-label="Navigation principale">
+   <a href="../fr/index.html">Accueil</a><a href="../fr/index.html#lessons">Leçons</a><a href="../support-directory.html">Aide (en anglais)</a>
+   <a class="lang-link" href="module-4.html" lang="en-CA">English</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Écouter</button>
+  <div class="text-size-group" role="group" aria-label="Taille du texte">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Texte standard">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Texte agrandi">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Très grand texte">A++</button>
+  </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Mode sombre</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Affichage</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Police de lecture</button>
+   <div class="rate-group" role="group" aria-label="Vitesse de lecture">
+    <button class="ts-btn" type="button" data-read-rate="slow">Plus lent</button><button class="ts-btn" type="button" data-read-rate="normal">Normale</button><button class="ts-btn" type="button" data-read-rate="fast">Plus rapide</button>
+   </div>
+  </div>
+ </div>
+</header>
+
+
+
+<nav class="breadcrumbs" aria-label="Fil d’Ariane">
+  <div class="container">
+    <ol>
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../fr/index.html#protect-money">Protégez votre argent</a></li>
+      <li><span aria-current="page">Vérifiez avant d’installer une application</span></li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <header class="dcc-lesson-hero">
+      <div class="dcc-lesson-meta">
+        <a class="lesson-back" href="../fr/index.html">← Retour à l’accueil</a>
+        <span class="ttc">Environ 15 min</span>
+      </div>
+      <h1>Vérifiez avant d’installer une application</h1>
+      <p class="lead">Utilisez la boutique officielle App Store ou Google Play Store et vérifiez le nom de l’éditeur, les prix et les abonnements avant de toucher Obtenir.</p>
+      <div class="dcc-limit-note">
+        <p><strong>Attention aux essais gratuits :</strong> Une application indiquée comme « Gratuite » peut tout de même mentionner « Achats intégrés » et facturer des frais hebdomadaires ou mensuels après un court essai.</p>
+      </div>
+    </header>
+
+    <div class="dcc-lesson-paper">
+      <h2 id="start-steps">Vérifiez trois détails avant de toucher Installer</h2>
+      <div class="walkthrough">
+        <h3>Installez des applications au bon endroit</h3>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <span class="step-text"><p><strong>Ouvrez uniquement la boutique officielle :</strong> Utilisez l’App Store d’Apple sur iPhone ou iPad, ou le Google Play Store sur Android; n’installez jamais d’application à partir d’un lien dans une fenêtre surgissante.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <span class="step-text"><p><strong>Vérifiez le nom du développeur :</strong> Les vraies applications bancaires et gouvernementales indiquent le nom exact de l’organisation officielle sous le titre de l’application.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <span class="step-text"><p><strong>Vérifiez le prix et la mention « Achats intégrés » :</strong> Regardez sous le bouton Installer avant de confirmer avec votre mot de passe ou votre visage.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">4</span>
+          <span class="step-text"><p><strong>Supprimez proprement les applications indésirables :</strong> Maintenez votre doigt sur l’icône d’une application pour la supprimer, et vérifiez la section Abonnements dans Réglages pour annuler les essais payants.</p></span>
+        </div>
+      </div>
+
+      
+
+      <h2 id="quick-check">Petite vérification</h2>
+      <p>Touchez la réponse que vous pensez être la bonne. Aucun pointage n’est conservé et aucun compte n’est requis.</p>
+    <div class="lesson-quiz">
+      <div class="quiz-q" data-correct="b">
+        <h3>1. Quel est le seul endroit sécuritaire pour télécharger des applications sur votre iPad?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">À partir d’un lien que quelqu’un vous a envoyé par texto</button>
+          <button class="quiz-opt" type="button" data-answer="b">L’application App Store sur votre iPad</button>
+          <button class="quiz-opt" type="button" data-answer="c">N’importe quel site Web qui présente des applications</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. L’App Store sur votre iPad est le seul endroit sécuritaire. Ne téléchargez jamais d’applications à partir de liens dans des courriels ou des textos."
+          data-wrong="Le seul endroit sécuritaire est l’application App Store sur votre iPad (l’icône bleue avec un « A » blanc). Ne téléchargez jamais d’applications à partir de liens dans des courriels ou des textos."></div>
+      </div>
+      <div class="quiz-q" data-correct="a">
+        <h3>2. Une application demande l’autorisation de « Suivre votre activité dans les apps et sur les sites web d’autres sociétés ». Que devriez-vous faire?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Toucher « Demander à l’app de ne pas me suivre »</button>
+          <button class="quiz-opt" type="button" data-answer="b">Toucher « Autoriser » pour que l’application fonctionne bien</button>
+          <button class="quiz-opt" type="button" data-answer="c">Supprimer l’application immédiatement</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Bon choix. Le suivi sert à afficher des publicités ciblées, et non au fonctionnement de l’application. Vous pouvez presque toujours dire non."
+          data-wrong="Le meilleur choix est « Demander à l’app de ne pas me suivre ». Cette autorisation sert aux publicités ciblées, et non au fonctionnement de l’application. Celle-ci fonctionnera très bien sans cela."></div>
+      </div>
+      <div class="quiz-q" data-correct="c">
+        <h3>3. Vous avez supprimé une application, mais on continue de vous facturer 9,99 $ par mois. Pourquoi?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Votre iPad est brisé</button>
+          <button class="quiz-opt" type="button" data-answer="b">Quelqu’un a piraté votre compte</button>
+          <button class="quiz-opt" type="button" data-answer="c">Supprimer une application n’annule pas son abonnement; vous devez l’annuler séparément dans Réglages</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="C’est exact. Supprimer une application et annuler un abonnement sont deux étapes distinctes. Allez dans Réglages, touchez votre nom, puis Abonnements pour annuler."
+          data-wrong="Supprimer une application n’annule pas son abonnement. Vous devez aller dans Réglages, toucher votre nom, puis Abonnements pour annuler le paiement."></div>
+      </div>
+    </div>
+
+      <h2 id="more-detail">Plus de détails et guides étape par étape</h2>
+      <p>Ouvrez n’importe quelle section ci-dessous pour obtenir l’explication complète, des exemples et des conseils supplémentaires.</p>
+      <details class="dcc-detail">
+        <summary>Exemple fictif : l’histoire de Frank</summary>
+        <p>Frank, 76 ans, voulait télécharger une application météo sur son iPad. Son ami lui en avait recommandé une, alors Frank a ouvert ce qu’il croyait être l’App Store et a cherché « météo ». Il a trouvé une application qui semblait convenir, a touché « Obtenir » et s’est immédiatement fait demander son numéro de carte de crédit. Frank l’a entré, pensant que c’était normal.</p>
+    <p>Deux semaines plus tard, Frank a remarqué des frais de 49,99 $ sur sa carte de crédit provenant d’une entreprise dont il n’avait jamais entendu parler. Il s’est avéré qu’il avait téléchargé une fausse application météo qui l’avait inscrit à un abonnement hebdomadaire. L’« App Store » qu’il avait utilisé était en fait un site Web qui imitait l’App Store.</p>
+    <p>L’erreur de Frank était compréhensible. La fausse boutique avait l’air très réelle. Mais il existe des moyens clairs de vous assurer que vous utilisez le vrai App Store, que vous téléchargez de vraies applications et que vous ne vous faites jamais piéger par des frais cachés. C’est exactement le sujet de ce module.</p>
+
+    <div class="coach-block">
+      <div class="coach-body">
+        <span class="coach-label">De votre accompagnateur</span>
+        <p>Beaucoup de gens craignent qu’un seul mauvais toucher dans une boutique d’applications ne leur coûte de l’argent ou ne remplisse leur appareil de fichiers inutiles. Cette prudence est saine, et la réalité est rassurante : rien ne s’installe sans votre confirmation claire, et tout ce que vous installez peut être supprimé. Vous avez le droit de parcourir, de regarder et de changer d’avis.</p>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Conseil</span>
+      <p>La façon la plus sécuritaire d’ouvrir l’App Store est de toucher son icône directement sur votre écran d’accueil, et jamais à partir d’un lien dans un courriel, un texto ou un site Web.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>La vraie boutique d’applications : comment la trouver</summary>
+        <p>La boutique officielle est le seul endroit sécuritaire pour télécharger des applications : l’<strong>App Store</strong> sur un iPad ou un iPhone (géré par Apple), le <strong>Google Play Store</strong> sur Android (géré par Google) et le <strong>Microsoft Store</strong> sur Windows. Chaque application dans ces boutiques a fait l’objet d’une vérification de sécurité. Voici comment trouver la vraie boutique :</p>
+
+    <ul data-dcc-device-group>
+      <li data-dcc-device="iphone ipad"><strong>Sur un iPad ou un iPhone :</strong> cherchez sur votre écran d’accueil une <strong>icône bleue avec une lettre « A » blanche formée de lignes</strong> (comme des bâtonnets disposés en forme de A). Touchez-la une fois pour ouvrir l’App Store.</li>
+      <li data-dcc-device="android-phone android-tablet"><strong>Sur Android :</strong> cherchez une <strong>icône en forme de triangle coloré</strong> (qui ressemble à un bouton de lecture couché en bleu, vert, rouge et jaune) sur votre écran d’accueil ou dans votre tiroir d’applications. Elle peut simplement porter le nom « Play Store ».</li>
+      <li data-dcc-device="windows"><strong>Sur Windows :</strong> cliquez sur l’<strong>icône bleue en forme de sac de magasinage</strong> dans votre barre des tâches au bas de l’écran, ou cherchez « Microsoft Store » dans le menu Démarrer.</li>
+    </ul>
+
+    <div class="warning-block">
+      <span class="block-label">Important</span>
+      <p>Ne téléchargez jamais d’applications à partir d’un site Web, d’un lien dans un courriel ou d’un lien dans un texto. Utilisez uniquement la boutique d’applications officielle sur votre appareil. Si quelqu’un vous envoie un lien pour télécharger une application, ignorez-le. Cherchez l’application vous-même dans le vrai App Store ou le Play Store.</p>
+    </div>
+
+    <div class="helper-note">
+      <span class="block-label">Point confiance</span>
+      <p>L’App Store est votre centre commercial sécuritaire pour les applications. Si vous vous en tenez à l’App Store, vous avez déjà une longueur d’avance.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Comment chercher et télécharger une application</summary>
+        <div class="walkthrough">
+      <h3>Télécharger une application étape par étape</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’<strong>App Store</strong> (icône bleue avec un « A » blanc) ou le <strong>Google Play Store</strong> (icône en forme de triangle coloré).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez l’onglet <strong>Rechercher</strong> au bas de l’écran (la loupe) sur un iPad ou un iPhone, ou la barre de recherche dans le haut sur Android.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Tapez le nom de l’application que vous voulez. Par exemple, tapez « MétéoMédia ».</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Une liste de résultats apparaîtra. <strong>Avant de télécharger quoi que ce soit, vérifiez l’application attentivement</strong> (voyez ci-dessous comment repérer une vraie application).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Lorsque vous trouvez la bonne application, touchez le bouton bleu <strong>« Obtenir »</strong> sur Apple, ou le bouton vert <strong>« Installer »</strong> sur Android (ou le bouton indiquant le prix pour les applications payantes).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Confirmez avec <strong>Face ID</strong>, votre <strong>empreinte digitale</strong>, votre code d’accès ou le mot de passe de votre compte.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">7</span>
+        <span class="step-text"><p>L’application se téléchargera et apparaîtra sur votre écran d’accueil. Vous pourrez la toucher pour l’ouvrir.</p></span>
+      </div>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Comment distinguer une vraie application d’une fausse</summary>
+        <p>Lorsque vous faites une recherche dans la boutique, vous pourriez voir plusieurs applications portant des noms semblables. Voici comment choisir la vraie :</p>
+
+    <ul>
+      <li><strong>Vérifiez le nom du développeur.</strong> Le nom du développeur apparaît en petits caractères sous le nom de l’application. Par exemple, la vraie application « RBC Mobile » est créée par la « Banque Royale du Canada » (ou « Royal Bank of Canada »). Si le nom du développeur ne vous est pas familier ou comporte des fautes d’orthographe, soyez prudent.</li>
+      <li><strong>Regardez le nombre d’évaluations.</strong> Les applications populaires et légitimes comptent des milliers ou des millions d’évaluations. Une fausse copie n’en aura souvent que très peu, peut-être quelques dizaines ou même aucune.</li>
+      <li><strong>Consultez la note en étoiles.</strong> La plupart des vraies applications d’entreprises établies ont une note de 3,5 étoiles ou plus (sur 5). Des notes très basses (moins de 2 étoiles) sont un signe d’avertissement.</li>
+      <li><strong>Regardez les captures d’écran.</strong> Faites défiler vers le bas pour voir des images de l’apparence de l’application. Ont-elles l’air professionnelles? Correspondent-elles à ce à quoi vous vous attendiez?</li>
+      <li><strong>Cherchez la mention « Achats intégrés ».</strong> Si une application affiche « Achats intégrés » sous le bouton « Obtenir », elle est gratuite à télécharger, mais peut vous demander de payer pour des fonctions supplémentaires à l’intérieur de l’application. Ce n’est pas toujours mauvais, mais mieux vaut le savoir.</li>
+    </ul>
+
+    <div class="three-second-rule">
+      <h3>La règle des 3 secondes pour les applications</h3>
+      <ol class="tsr-steps">
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg><span class="tsr-name">Arrêtez</span> Avant de toucher « Obtenir », faites une pause et vérifiez les détails.</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4.5h-4.5"/><path d="M12 8v4l2.5 2"/></svg><span class="tsr-name">Respirez</span> Rien ne presse. L’application sera toujours là dans cinq minutes.</li>
+        <li class="tsr-step"><svg class="dcc-tsr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="m8 10.5 2 2 3.5-4"/></svg><span class="tsr-name">Vérifiez</span> Vérifiez le développeur, les notes et les avis. Tout semble-t-il en ordre?</li>
+      </ol>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Attention</span>
+      <p>Si une application a très peu d’évaluations, un nom de développeur que vous ne reconnaissez pas ou des captures d’écran bâclées, ne la téléchargez pas. Une application légitime d’une grande entreprise aura toujours des milliers d’évaluations.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Comprendre les autorisations des applications</summary>
+        <p>Lorsque vous ouvrez une nouvelle application pour la première fois, elle peut vous demander l’autorisation d’accéder à certaines parties de votre appareil. Ces demandes s’affichent dans de petites fenêtres contextuelles. Voici ce que signifient les plus courantes :</p>
+
+    <ul>
+      <li><strong>« Souhaite vous envoyer des notifications » :</strong> l’application veut vous envoyer des alertes et des rappels, même lorsque vous ne l’utilisez pas. Touchez <strong>« Autoriser »</strong> si vous voulez recevoir des rappels (comme une alerte météo) ou <strong>« Ne pas autoriser »</strong> si vous ne voulez pas être dérangé.</li>
+      <li><strong>« Souhaite accéder à votre position » :</strong> l’application veut savoir où vous vous trouvez. Une application de météo ou de cartes en a besoin pour bien fonctionner. Un jeu ou une lampe de poche n’en a pas besoin. Choisissez « Lorsque l’app est active » pour les applications qui ont vraiment besoin de votre position, et « Ne pas autoriser » pour celles qui n’en ont pas besoin.</li>
+      <li><strong>« Souhaite accéder à vos photos » :</strong> l’application veut voir les photos enregistrées sur votre appareil. Une application de retouche photo en a besoin; une calculatrice n’en a pas besoin.</li>
+      <li><strong>« Souhaite accéder à vos contacts » :</strong> l’application veut consulter votre carnet d’adresses. N’autorisez cela que pour les applications de communication comme FaceTime ou Messages.</li>
+      <li><strong>« Souhaite suivre votre activité » :</strong> l’application veut suivre ce que vous faites dans d’autres applications et sur d’autres sites Web pour vous montrer des publicités ciblées. Presque toujours, touchez <strong>« Demander à l’app de ne pas me suivre »</strong>.</li>
+    </ul>
+
+    <div class="tip-block">
+      <span class="block-label">La règle simple</span>
+      <p>En cas de doute, choisissez <strong>« Ne pas autoriser »</strong>. Vous pourrez toujours changer d’avis plus tard dans Réglages. Dire « non » ne brise jamais une application. Au pire, une fonction pourrait ne pas marcher, et l’application vous le dira.</p>
+    </div>
+
+    <div class="helper-note">
+      <span class="block-label">Point confiance</span>
+      <p>Vous êtes maintenant un utilisateur averti. Vous savez comment trouver de vraies applications et protéger votre vie privée lorsque vous les utilisez.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Abonnements et frais cachés</summary>
+        <p>Certaines applications sont gratuites à télécharger, mais facturent des frais mensuels ou annuels pour continuer à les utiliser. C’est ce qu’on appelle un <strong>abonnement</strong>. C’est comme un abonnement à un magazine : vous payez régulièrement pour continuer à le recevoir. Les abonnements ne sont pas nécessairement mauvais, mais vous devriez toujours savoir à quoi vous vous inscrivez. Voici comment vérifier :</p>
+
+    <div class="walkthrough">
+      <h3>Vérifier vos abonnements</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez <strong>Réglages</strong> (l’icône d’engrenages gris).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez votre <strong>nom</strong> dans le haut de l’écran.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez <strong>« Abonnements »</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Vous verrez la liste de tous vos abonnements actifs. Si vous voyez quelque chose que vous ne reconnaissez pas ou dont vous ne voulez plus, touchez-le et choisissez <strong>« Annuler l’abonnement »</strong>.</p></span>
+      </div>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Attention</span>
+      <p>Certaines applications offrent un « essai gratuit » qui se transforme automatiquement en abonnement payant après 3 ou 7 jours. Si vous essayez un essai gratuit, créez un rappel sur votre téléphone pour annuler avant la fin de l’essai, ou annulez tout de suite après votre inscription. Vous profiterez tout de même de toute la période d’essai, mais aucun montant ne vous sera facturé par la suite.</p>
+    </div>
+
+    <div class="helper-note">
+      <span class="block-label">Point confiance</span>
+      <p>Vous devenez un utilisateur d’applications avisé. Vous savez comment vérifier les autorisations et repérer les frais cachés. Ces réflexes vous protègent chaque fois que vous utilisez votre appareil.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Supprimer les applications que vous ne voulez pas</summary>
+        <div class="walkthrough">
+      <h3>Retirer une application de votre appareil</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Trouvez l’icône de l’application sur votre écran d’accueil.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p><strong>Maintenez votre doigt appuyé</strong> sur l’icône pendant environ deux secondes. Les icônes se mettront à trembler, ou un petit menu apparaîtra.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez le petit <strong>« X »</strong> ou le <strong>signe moins</strong> sur l’application que vous voulez retirer, ou touchez <strong>« Supprimer l’app »</strong> dans le menu.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Touchez <strong>« Supprimer l’app »</strong> pour confirmer. Si vous changez d’avis, vous pourrez toujours la télécharger de nouveau dans l’App Store.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Appuyez sur le bouton d’accueil (ou touchez « OK » ou « Terminé ») pour arrêter le tremblement des icônes.</p></span>
+      </div>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Important</span>
+      <p>Supprimer une application n’annule pas un abonnement. Si vous payez chaque mois pour une application, vous devez annuler l’abonnement séparément (dans Réglages, sous Abonnements) avant de supprimer l’application.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Exercice pratique : explorer l’App Store</summary>
+        <div class="walkthrough">
+      <h3>Essayez par vous-même</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’App Store et cherchez <strong>« MétéoMédia »</strong>. Vérifiez le nom du développeur, la note en étoiles et le nombre d’avis. Ne la téléchargez pas : c’est un exercice.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Allez dans Réglages, touchez votre nom, puis Abonnements, et vérifiez si vous avez des abonnements actifs dont vous ignoriez l’existence.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Si vous avez sur votre écran d’accueil des applications que vous ne reconnaissez pas ou n’utilisez plus, exercez-vous à en supprimer une.</p></span>
+      </div>
+    </div>
+
+    <div class="helper-note">
+      <span class="block-label">Voici à quoi ressemble la réussite</span>
+      <p>Vous pouvez chercher une application avec assurance, vérifier qu’elle est légitime en examinant le développeur et les évaluations, et vous savez où trouver et annuler vos abonnements.</p>
+    </div>
+      </details>
+
+      <h2 id="lesson-progress">Votre progression</h2>
+      <p>Cochez ce que vous avez pratiqué. Enregistré dans ce navigateur seulement.</p>
+      <section class="small-wins" aria-label="Votre progression">
+        <p class="sw-label"><span>Étapes pratiquées</span> <span data-sw-count="module-4">0 sur 6</span></p>
+        <div class="sw-track"><div class="sw-fill" data-sw-fill="module-4"></div></div>
+      </section>
+      <ul class="checklist" data-checklist="module-4">
+        <li class="check-item"><input type="checkbox" id="module-4-1"><label for="module-4-1">Je peux trouver et ouvrir le vrai App Store ou le Play Store sur mon appareil</label></li>
+      <li class="check-item"><input type="checkbox" id="module-4-2"><label for="module-4-2">Je sais qu’il ne faut jamais télécharger d’applications à partir de liens dans des courriels ou des textos</label></li>
+      <li class="check-item"><input type="checkbox" id="module-4-3"><label for="module-4-3">Je peux vérifier le nom du développeur, les notes et les avis avant de télécharger</label></li>
+      <li class="check-item"><input type="checkbox" id="module-4-4"><label for="module-4-4">Je comprends le sens des autorisations d’application et je sais quand choisir « Ne pas autoriser »</label></li>
+      <li class="check-item"><input type="checkbox" id="module-4-5"><label for="module-4-5">Je sais où trouver et annuler des abonnements dans Réglages</label></li>
+      <li class="check-item"><input type="checkbox" id="module-4-6"><label for="module-4-6">Je peux supprimer une application que je ne veux plus</label></li>
+      </ul>
+
+      <section class="send-lesson" aria-labelledby="send-h">
+        <h2 id="send-h">Partager cette leçon</h2>
+        <p>Envoyez un lien direct à un ami ou à un membre de votre famille. Aucun compte requis.</p>
+        <div class="send-row">
+          <button class="btn btn-secondary" type="button" data-copy-link>Copier le lien de cette leçon</button>
+          <span class="send-done" data-copy-done hidden>Copié. Collez-le dans un texto ou un courriel.</span>
+        </div>
+        <input class="visually-hidden" type="text" data-copy-field hidden readonly aria-label="Lien vers cette leçon">
+      </section>
+
+      <div class="dcc-next-bar">
+        <a class="btn btn-secondary" href="../fr/index.html">← Retour à l’accueil</a>
+        <a class="btn btn-primary" href="../fr/index.html">Retour à toutes les leçons →</a>
+      </div>
+    </div>
+
+    <nav class="related-modules" aria-label="Poursuivre votre apprentissage">
+      <h2>Et maintenant, où aller?</h2>
+      <div class="related-grid">
+        <a class="related-card" href="module-1-fr.html">
+          <span class="related-num">Au quotidien</span>
+          <span class="related-name">Retrouvez votre écran d’accueil</span>
+          <span class="related-desc">Quittez calmement les écrans ou fenêtres surgissantes qui prêtent à confusion.</span>
+        </a>
+        <a class="related-card" href="module-2-fr.html">
+          <span class="related-num">Protégez votre argent</span>
+          <span class="related-name">Repérez un message suspect</span>
+          <span class="related-desc">N’installez jamais d’applications demandées par un interlocuteur non sollicité.</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</main>
+
+<!-- SHARED SHELL: footer (identical on every page). -->
+<footer class="site-footer">
+  <div class="container">
+    <p>Le Centre de confiance numérique est une initiative communautaire gratuite de Two Birds Innovation, au Canada. Conseils de sécurité en langage clair, et non des conseils juridiques.</p>
+    <ul class="footer-links">
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../final-quiz.html">Évaluation finale (en anglais seulement)</a></li>
+      <li><a href="../for-families.html">Pour les familles (en anglais seulement)</a></li>
+      <li><a href="../fr/about.html">À propos de nous</a></li>
+      <li><a href="../faq.html">FAQ (en anglais seulement)</a></li>
+      <li><a href="../fr/glossaire.html">Glossaire</a></li>
+      <li><a href="../fr/privacy.html">Confidentialité</a></li>
+      <li><a href="../fr/terms.html">Conditions d’utilisation</a></li>
+      <li><a href="../disclaimer.html">Avis de non-responsabilité (en anglais seulement)</a></li>
+      <li><a href="../support-directory.html">Obtenir de l’aide (en anglais seulement)</a></li>
+      <li><a class="lang-link" href="module-4.html" lang="en-CA" hreflang="en-CA">English</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="../js/dcc.js"></script>
+<script src="../js/readaloud-discoverable.js"></script>
+<script src="../js/device-preference.js"></script>
+<script src="../js/module.js"></script>
+<!-- Beta cohort (S-DCC-BETA-CONFIDENCE-001 / S-DCC-BETA-FEEDBACK-SURFACE-001, 2026-07-27).
+     beta.js supplies the DCCBeta identity API; confidence-quiz.js renders for the beta
+     cohort only; feedback-inflow.js must precede feedback-widget.js so the no-floating-
+     button flag is set before the widget boots (PRODUCT.md anti-reference). -->
+<script src="../js/beta.js"></script>
+<script src="../js/beta-collapsible-banner.js"></script>
+<script src="../js/confidence-quiz.js"></script>
+<script src="../js/feedback-inflow.js"></script>
+<script src="../feedback-widget.js"></script>
+</body>
+</html>

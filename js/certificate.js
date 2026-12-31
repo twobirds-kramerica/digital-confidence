@@ -7,14 +7,21 @@
    canonical. Read checks canonical first, then the legacy keys so nobody's
    already-stored name goes missing; new writes go to canonical only. */
 document.addEventListener('DOMContentLoaded', function () {
-  var name  = localStorage.getItem('dc-user-name') || localStorage.getItem('dcc_name') || localStorage.getItem('userName') || '';
-  var score = localStorage.getItem('finalQuizScore') || '';
-  var date  = localStorage.getItem('finalQuizDate') || '';
+  function readStore(key) {
+    try { return localStorage.getItem(key) || ''; } catch (e) { return ''; }
+  }
+  function writeStore(key, val) {
+    try { localStorage.setItem(key, val); } catch (e) {}
+  }
+
+  var name  = readStore('dc-user-name') || readStore('dcc_name') || readStore('userName');
+  var score = readStore('finalQuizScore');
+  var date  = readStore('finalQuizDate');
 
   /* Populate date - use stored or today */
   if (!date) {
     date = new Date().toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric' });
-    localStorage.setItem('finalQuizDate', date);
+    writeStore('finalQuizDate', date);
   }
   document.getElementById('cert-date-display').textContent = date;
 
@@ -38,7 +45,7 @@ document.addEventListener('DOMContentLoaded', function () {
     genBtn.addEventListener('click', function () {
       var n = (document.getElementById('name-input').value || '').trim();
       if (!n) { alert('Please enter your name first.'); return; }
-      localStorage.setItem('dc-user-name', n);
+      writeStore('dc-user-name', n);
       document.getElementById('cert-name-display').textContent = n;
       document.getElementById('name-section').style.display = 'none';
     });

@@ -21,54 +21,42 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="../manifest.json">
   <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="../css/tokens.css">
-  <link rel="stylesheet" href="../css/core.css">
   <link rel="stylesheet" href="../css/pages.css">
   <link rel="stylesheet" href="../css/print.css" media="print">
+<link rel="stylesheet" href="../css/dcc-shared.css">
 </head>
 <body>
 
 <a class="skip-link" href="#main">Aller au contenu principal</a>
 
-<header class="site-header">
-  <div class="container">
-    <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Centre de confiance numérique</a>
-    <span class="secure-badge"><span aria-hidden="true">🔒</span> Connexion sécurisée<span class="ca-badge" aria-label="Canadien"><svg class="ca-leaf" viewBox="490 350 3820 4130" aria-hidden="true" focusable="false"><path fill="currentColor" d="m2490 4430-45-863a95 95 0 0 1 111-98l859 151-116-320a65 65 0 0 1 20-73l941-762-212-99a65 65 0 0 1-34-79l186-572-542 115a65 65 0 0 1-73-38l-105-247-423 454a65 65 0 0 1-111-57l204-1052-327 189a65 65 0 0 1-91-27l-332-652-332 652a65 65 0 0 1-91 27l-327-189 204 1052a65 65 0 0 1-111 57l-423-454-105 247a65 65 0 0 1-73 38l-542-115 186 572a65 65 0 0 1-34 79l-212 99 941 762a65 65 0 0 1 20 73l-116 320 859-151a95 95 0 0 1 111 98l-45 863z"/></svg><span class="ca-badge-label" aria-hidden="true">Canadien</span></span></span>
-    <a class="lang-link" href="../about.html" lang="en-CA" hreflang="en-CA">English</a>
-    <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">
-      <span aria-hidden="true">⚙</span> Affichage
-    </button>
-    <div class="header-tools" id="display-settings" hidden>
-      <div class="text-size-group" role="group" aria-label="Taille du texte">
-        <span class="group-label" aria-hidden="true">Taille du texte</span>
-        <button class="ts-btn" type="button" data-text-size="s" aria-pressed="false" aria-label="Texte plus petit">A−</button>
-        <button class="ts-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Texte standard">A</button>
-        <button class="ts-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Texte plus grand">A+</button>
-      </div>
-      <div class="read-group" role="group" aria-label="Écouter cette page">
-        <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">🔊 Écouter cette page</button>
-        <div class="rate-group" role="group" aria-label="Vitesse de lecture">
-          <button class="ts-btn rate-btn" type="button" data-read-rate="slow" aria-pressed="false">Plus lent</button>
-          <button class="ts-btn rate-btn" type="button" data-read-rate="normal" aria-pressed="true">Normale</button>
-          <button class="ts-btn rate-btn" type="button" data-read-rate="fast" aria-pressed="false">Plus rapide</button>
-        </div>
-      </div>
-      <button class="theme-btn" type="button" data-theme-toggle aria-pressed="false">🌙 Mode sombre</button>
-      <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">👓 Police pour la dyslexie</button>
-    </div>
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand " href="../fr/index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Centre de confiance numérique</span></a>
+  <nav class="dcc-nav" aria-label="Navigation principale">
+   <a href="../fr/index.html">Accueil</a><a href="../fr/index.html#lessons">Leçons</a><a href="../support-directory.html">Aide (en anglais)</a>
+   <a class="lang-link" href="../about.html" lang="en-CA">English</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Écouter</button>
+  <div class="text-size-group" role="group" aria-label="Taille du texte">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Texte standard">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Texte agrandi">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Très grand texte">A++</button>
   </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Mode sombre</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Affichage</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Police de lecture</button>
+   <div class="rate-group" role="group" aria-label="Vitesse de lecture">
+    <button class="ts-btn" type="button" data-read-rate="slow">Plus lent</button><button class="ts-btn" type="button" data-read-rate="normal">Normale</button><button class="ts-btn" type="button" data-read-rate="fast">Plus rapide</button>
+   </div>
+  </div>
+ </div>
 </header>
 
-<nav class="primary-nav" aria-label="Sections des leçons">
-  <div class="container">
-    <a href="index.html">Toutes les leçons</a>
-    <a href="index.html#everyday-confidence">Confiance au quotidien</a>
-    <a href="index.html#protect-money">Protégez votre argent</a>
-    <a href="../for-families.html">Pour les familles (en anglais seulement)</a>
-    <a href="../support-directory.html">Obtenir de l’aide (en anglais seulement)</a>
-    <a href="../final-quiz.html">Évaluation finale</a>
-  </div>
-</nav>
+
 
 <nav class="breadcrumbs" aria-label="Fil d’Ariane">
   <div class="container">
@@ -122,8 +110,8 @@
 
         <div class="principle-card">
           <div class="principle-icon" aria-hidden="true">💸</div>
-          <div class="principle-title">Plus de 500 M$ perdus chaque année aux mains des fraudeurs</div>
-          <p>Selon le Centre antifraude du Canada, les pertes liées à la fraude déclarées par les Canadiens dépassent le demi-milliard de dollars par année, et les aînés sont visés de façon disproportionnée. La plupart des victimes disent ne pas avoir reconnu les signes avant-coureurs à temps.</p>
+          <div class="principle-title">Plus de 704 M$ perdus en 2025 aux mains des fraudeurs</div>
+          <p>Selon le Centre antifraude du Canada, les pertes liées à la fraude déclarées par les Canadiens ont dépassé 704 millions de dollars en 2025, et les aînés sont visés de façon disproportionnée. La plupart des victimes disent ne pas avoir reconnu les signes avant-coureurs à temps.</p>
         </div>
 
         <div class="principle-card">
@@ -141,7 +129,7 @@
     <section>
       <h2>Pourquoi est-ce gratuit?</h2>
       <p>Ce site est gratuit parce que le but de tout cela est d’aider les gens à retrouver leur autonomie, sans aucune limite. L’aisance et l’accès au numérique sont des choses auxquelles chaque Canadien devrait avoir droit. Aucun agenda, aucune condition, aucune vente : seulement du soutien pour vous aider à fonctionner dans un monde qui change rapidement et à suivre ce qui compte pour vous.</p>
-      <p>Le Centre de confiance numérique est financé par le temps et le soin de Two Birds Innovation, un petit studio de produits canadien. Il s’agit de DCC Essential : gratuit, sans frais cachés et sans vente de données personnelles. Two Birds Innovation pourrait, à l’avenir, offrir un forfait payant distinct pour les institutions et les bibliothèques, appelé DCC Advanced. Ce serait nouveau et distinct. Cela ne changerait rien à ce que vous pouvez déjà utiliser ici gratuitement.</p>
+      <p>Le Centre de confiance numérique est financé par le temps et le soin de Two Birds Innovation, un petit studio de produits canadien. Il est gratuit pour les particuliers, les familles et les bibliothèques, sans compte, sans frais cachés et sans vente de données personnelles.</p>
     </section>
 
     <section>
@@ -170,7 +158,7 @@
         <div class="principle-card">
           <div class="principle-icon" aria-hidden="true">🗣️</div>
           <div class="principle-title">De vraies voix</div>
-          <p>Chaque leçon a été façonnée par des conversations avec de vrais apprenants — aînés et autres adultes — pas par des suppositions sur leurs besoins. Nous retournons régulièrement vers notre communauté pour nous assurer de viser juste.</p>
+          <p>Les leçons sont rédigées en langage simple, à partir de situations de tous les jours. Vous pouvez laisser un commentaire unidirectionnel au bas d’une page si quelque chose manque de clarté.</p>
         </div>
 
         <div class="principle-card">
@@ -211,10 +199,10 @@
 
     <section>
       <h2>Ce que vous apprendrez</h2>
-      <p>Les 35 modules du programme couvrent les habiletés numériques qui comptent le plus dans la vie quotidienne au Canada.</p>
+      <p>Les leçons du programme couvrent les habiletés numériques qui comptent le plus dans la vie quotidienne au Canada.</p>
 
       <div class="tip-block">
-        <span class="block-label">📚 35 modules</span>
+        <span class="block-label">📚 De courtes leçons</span>
         <p>Des tout premiers gestes — comment revenir à votre écran d’accueil quand vous êtes perdu — jusqu’aux services bancaires, aux appels vidéo, à l’épicerie en ligne, au covoiturage commercial et à l’art de demander de l’aide avec confiance quand quelque chose ne va pas.</p>
       </div>
 
@@ -252,17 +240,17 @@
 
       <div class="tip-block">
         <span class="block-label">🔡 Taille du texte</span>
-        <p>Utilisez les boutons <strong>A− A A+</strong> sous Affichage pour agrandir le texte autant que nécessaire. Votre choix est enregistré et retenu.</p>
+        <p>Utilisez les boutons <strong>A− A A+ A++</strong> sous Affichage pour agrandir le texte autant que nécessaire. Votre choix est enregistré et retenu sur cet appareil.</p>
       </div>
 
       <div class="tip-block">
         <span class="block-label">🌓 Mode sombre</span>
-        <p>Passez d’un fond clair à un fond sombre sous Affichage. Le mode sombre réduit la fatigue oculaire en faible éclairage. Les deux modes respectent les exigences de contraste des couleurs WCAG.</p>
+        <p>Passez d’un fond clair à un fond sombre sous Affichage. Le mode sombre réduit la fatigue oculaire en faible éclairage. Les deux modes sont conçus selon les lignes directrices WCAG 2.2 AA pour le contraste des couleurs.</p>
       </div>
 
       <div class="tip-block">
         <span class="block-label">🔊 Lecture à voix haute</span>
-        <p>Chaque page peut se lire à voix haute pour vous, à la vitesse de votre choix. Cherchez le bouton Lecture à voix haute sous Affichage.</p>
+        <p>Chaque page peut se lire à voix haute pour vous, à la vitesse de votre choix. Cherchez le bouton Écouter cette page en haut de la leçon.</p>
       </div>
 
       <div class="tip-block">
@@ -281,7 +269,7 @@
 
       <div class="tip-block">
         <span class="block-label">📅 Fondé en mars 2026</span>
-        <p>Le Centre de confiance numérique a été lancé publiquement en mars 2026, après plus d’un an de recherche, d’entrevues et de développement de contenu avec des adultes de partout au Canada, y compris les aînés comme public de choix.</p>
+        <p>Le Centre de confiance numérique a été lancé publiquement en mars 2026.</p>
       </div>
 
       <p>Le Centre de confiance numérique est un projet de Two Birds Innovation, un petit studio de produits canadien. Bâti avec soin pour les communautés où nous vivons.</p>
@@ -293,20 +281,20 @@
       <ul>
         <li>N’exige <strong>pas</strong> de créer un compte ni de donner votre nom</li>
         <li>Enregistre votre progression <strong>uniquement sur votre propre appareil</strong> — nous ne pouvons pas la voir</li>
-        <li>Ne mesure l’utilisation du site que de façon globale, et seulement si vous y consentez — sans données personnelles</li>
+        <li>N’utilise <strong>aucun</strong> traceur publicitaire, profil d’analyse ou témoin de pistage</li>
         <li>Ne vendra, ne partagera et ne monnayera <strong>jamais</strong> vos renseignements</li>
       </ul>
       <p>Tous les détails se trouvent dans notre <a href="privacy.html">politique de confidentialité</a>.</p>
     </section>
 
     <section>
-      <h2>Partenariats et collaboration</h2>
-      <p>Le Centre de confiance numérique cherche activement des organisations partout au Canada qui partagent sa mission et qui veulent offrir un programme d’apprentissage numérique de qualité à leurs communautés. Si vous êtes une bibliothèque, une caisse populaire, un centre communautaire, un bureau de santé publique ou un organisme pour aînés, parlons-en.</p>
+      <h2>Pour les bibliothèques et groupes communautaires</h2>
+      <p>Les bibliothèques, centres communautaires et organismes partout au Canada peuvent utiliser le Centre de confiance numérique en atelier ou au comptoir d’aide sans aucuns frais, sans licence et sans inscription.</p>
 
       <div class="tip-block">
-        <span class="block-label">📩 Écrivez-nous</span>
-        <p>Nous offrons de la formation pour animateurs, des versions personnalisables du programme et des ententes de partenariat qui respectent l’identité de votre organisation et les besoins de votre communauté. Sans frais pour vous : c’est une collaboration guidée par la mission, pas un argumentaire de vente.</p>
-        <p style="margin-top:0.75rem;"><a href="https://twobirds-kramerica.github.io/two-birds-innovation/consulting.html" class="btn btn-primary">Écrivez-nous →</a></p>
+        <span class="block-label">📚 Guide de démarrage libre-service</span>
+        <p>Tout ce qu’il faut pour animer une séance est prêt en ligne dès aujourd’hui, avec un bouton pour effacer les données sur un poste partagé.</p>
+        <p style="margin-top:0.75rem;"><a href="../for-libraries.html" class="btn btn-primary">Voir le guide pour bibliothèques (en anglais seulement) →</a></p>
       </div>
     </section>
 
@@ -340,7 +328,8 @@
     </ul>
     <p>Le Centre de confiance numérique est offert gratuitement. C’est une initiative communautaire de Two Birds Innovation, une entreprise canadienne, pour aider les adultes du Canada à rester en sécurité et en contact en ligne. Aucun compte, aucun pistage, aucun appel de vente.</p>
     <p class="scope-note">Remarque : ce site offre des conseils de sécurité en langage clair, et non des conseils juridiques. Si vous soupçonnez une fraude, communiquez directement avec votre banque.</p>
-    <ul class="footer-links">
+    <ul class="footer-links"><li><a href="../final-quiz.html">Évaluation finale (en anglais seulement)</a></li>
+
       <li><a href="../for-families.html">Pour les familles (en anglais seulement)</a></li>
       <li><a href="../youth/index.html">Pour les ados (en anglais seulement)</a></li>
       <li><a href="about.html">À propos de nous</a></li>
@@ -354,37 +343,6 @@
     </ul>
   </div>
 </footer>
-
-<div class="consent-bar" id="consent-bar" hidden role="region" aria-label="Choix de confidentialité">
-  <div class="container">
-    <p>Nous utilisons une petite mémoire du navigateur pour faire fonctionner le site et retenir votre taille de texte. <a href="privacy.html">En savoir plus</a>.</p>
-    <div class="consent-actions">
-      <button class="btn btn-primary" type="button" id="consent-accept">Accepter</button>
-      <button class="btn btn-secondary" type="button" id="consent-reject">Refuser</button>
-      <button class="btn-quiet" type="button" id="consent-prefs-toggle" aria-expanded="false" aria-controls="consent-prefs">Préférences</button>
-    </div>
-  </div>
-  <div class="consent-prefs" id="consent-prefs" hidden>
-    <div class="container">
-      <label class="consent-option">
-        <input type="checkbox" checked disabled>
-        <span><span class="opt-name">Fonctionnel (toujours actif)</span>
-        <p>Fait fonctionner le site et retient votre taille de texte.</p></span>
-      </label>
-      <label class="consent-option">
-        <input type="checkbox" id="consent-performance">
-        <span><span class="opt-name">Performance</span>
-        <p>Nous aide à voir quelles leçons aident le plus. Cela ne vous identifie pas.</p></span>
-      </label>
-      <label class="consent-option">
-        <input type="checkbox" id="consent-marketing">
-        <span><span class="opt-name">Marketing (à vous de choisir)</span>
-        <p>Nous aide à joindre plus d’aînés. Nous ne vendons jamais vos renseignements personnels.</p></span>
-      </label>
-      <button class="btn btn-primary" type="button" id="consent-save">Enregistrer mes choix</button>
-    </div>
-  </div>
-</div>
 
 <script src="../js/dcc.js"></script>
 <script src="../js/readaloud-discoverable.js"></script>

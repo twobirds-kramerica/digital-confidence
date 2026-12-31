@@ -9,7 +9,7 @@
  * hal-stack/research/dcc-feedback-surface-research-2026-07-28.md:
  *
  *   Option B (phase banner): a slim, always-visible strip carrying a BETA
- *   label and a feedback link, in flow at the top of the page.
+ *   label, in flow at the top of the page.
  *   Option A (beta tag): the same visual tag vocabulary as the end-of-lesson
  *   .dcc-fb-beta-tag pill (see feedback-inflow.js), reused here as the label.
  *
@@ -30,9 +30,8 @@
  * bar is suppressed wherever this banner runs (see beta.js renderBanner).
  *
  * Does nothing for a general anonymous visitor (DCCBeta.isBeta() false).
- * Depends on beta.js loading first (for window.DCCBeta) and
- * feedback-widget.js loading (for window.FieldFeedback) -- same load order
- * already used by feedback-inflow.js.
+ * Depends on beta.js loading first (for window.DCCBeta). It carries
+ * no feedback link of its own (one label, two places: feedback-inflow.js).
  *
  * Canadian English. No em-dashes.
  */
@@ -48,7 +47,6 @@
     tag: "BÊTA",
     lead: "Ceci est une version d'essai.",
     body: "Dites-nous ce qui porte à confusion et nous le corrigerons.",
-    feedback: "Donner mon avis",
     rewatch: "Voir la vidéo de bienvenue",
     tellUs: "Dites-nous qui vous êtes",
     label: "Bandeau bêta",
@@ -57,7 +55,6 @@
     tag: "BETA",
     lead: "This is a test version.",
     body: "Tell us what is confusing and we will fix it.",
-    feedback: "Give feedback",
     rewatch: "Watch welcome video",
     tellUs: "Tell us who you are",
     label: "Beta banner",
@@ -92,10 +89,6 @@
     document.head.appendChild(s);
   }
 
-  function openFeedback() {
-    if (window.FieldFeedback && window.FieldFeedback.open) { window.FieldFeedback.open(); }
-  }
-
   function build() {
     var box = document.createElement("section");
     box.className = "dcc-phase-banner";
@@ -113,13 +106,6 @@
     text.className = "dcc-phase-banner__text";
     text.textContent = T.lead + " " + T.body;
     row.appendChild(text);
-
-    var fb = document.createElement("button");
-    fb.type = "button";
-    fb.className = "dcc-phase-banner__link";
-    fb.textContent = T.feedback;
-    fb.addEventListener("click", openFeedback);
-    row.appendChild(fb);
 
     // Inline, always visible. No disclosure toggle: see the header note.
     var rewatch = document.createElement("button");

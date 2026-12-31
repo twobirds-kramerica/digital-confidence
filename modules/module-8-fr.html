@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // Theme + text size before first paint (no flash). Local only, no tracking.
+    (function () {
+      var t = null, s = null;
+      try { t = localStorage.getItem("dccv2-theme"); s = localStorage.getItem("dccv2-text-size"); } catch (e) {}
+      if (!t) t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+      if (s) document.documentElement.classList.add("text-size-" + s);
+    })();
+  </script>
+  <title>Faites un appel vidéo - Centre de confiance numérique</title>
+  <link rel="canonical" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-8-fr.html">
+  <link rel="alternate" hreflang="en-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-8.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-8-fr.html">
+  <link rel="alternate" hreflang="x-default" href="https://twobirds-kramerica.github.io/digital-confidence/modules/module-8.html">
+  <meta name="description" content="Exercez-vous à rejoindre un appel vidéo et à activer ou désactiver votre microphone et votre caméra. Guide canadien gratuit.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/print.css" media="print">
+<link rel="stylesheet" href="../css/dcc-shared.css">
+</head>
+<body class="dcc-page">
+
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<!-- SHARED SHELL: header (generated from module-v2.html.tpl; identical on every page). -->
+<!-- DCC shared shell: scripts/redesign-shell.py -->
+<header class="site-header dcc-header">
+ <div class="container dcc-header-row">
+  <a class="brand " href="../fr/index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 4 L26 8 V15 C26 22 21.5 26.5 16 28.5 C10.5 26.5 6 22 6 15 V8 Z" fill="var(--color-surface)"/><path d="M11 16 L14.5 19.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Centre de confiance numérique</span></a>
+  <nav class="dcc-nav" aria-label="Navigation principale">
+   <a href="../fr/index.html">Accueil</a><a href="../fr/index.html#lessons">Leçons</a><a href="../support-directory.html">Aide (en anglais)</a>
+   <a class="lang-link" href="module-8.html" lang="en-CA">English</a>
+  </nav>
+ </div>
+ <div class="container dcc-utilities">
+  <button class="theme-btn" type="button" data-read-aloud aria-pressed="false">Écouter</button>
+  <div class="text-size-group" role="group" aria-label="Taille du texte">
+   <button class="ts-btn font-size-btn" type="button" data-text-size="default" aria-pressed="true" aria-label="Texte standard">A</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="l" aria-pressed="false" aria-label="Texte agrandi">A+</button>
+   <button class="ts-btn font-size-btn" type="button" data-text-size="xl" aria-pressed="false" aria-label="Très grand texte">A++</button>
+  </div>
+  <button class="theme-btn theme-toggle-btn" type="button" data-theme-toggle aria-pressed="false">Mode sombre</button>
+  <button class="settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="display-settings">Affichage</button>
+  <div class="header-tools" id="display-settings" hidden>
+   <button class="theme-btn" type="button" data-dyslexic-toggle aria-pressed="false">Police de lecture</button>
+   <div class="rate-group" role="group" aria-label="Vitesse de lecture">
+    <button class="ts-btn" type="button" data-read-rate="slow">Plus lent</button><button class="ts-btn" type="button" data-read-rate="normal">Normale</button><button class="ts-btn" type="button" data-read-rate="fast">Plus rapide</button>
+   </div>
+  </div>
+ </div>
+</header>
+
+
+
+<nav class="breadcrumbs" aria-label="Fil d’Ariane">
+  <div class="container">
+    <ol>
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../fr/index.html#everyday-confidence">Au quotidien</a></li>
+      <li><span aria-current="page">Faites un appel vidéo</span></li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <header class="dcc-lesson-hero">
+      <div class="dcc-lesson-meta">
+        <a class="lesson-back" href="../fr/index.html">← Retour à l’accueil</a>
+        <span class="ttc">Environ 25 min</span>
+      </div>
+      <h1>Faites un appel vidéo</h1>
+      <p class="lead">Rejoignez un appel vidéo, repérez les boutons du microphone et de la caméra, et terminez l’appel proprement. Vous pouvez répéter cet exercice quand vous voulez.</p>
+      <div class="dcc-limit-note">
+        <p><strong>Bon à savoir :</strong> La plupart des applications masquent les boutons de commande après quelques secondes. Touchez une fois au milieu de l’écran pour les faire réapparaître.</p>
+      </div>
+    </header>
+
+    <div class="dcc-lesson-paper">
+      <h2 id="start-steps">Repérez les trois commandes d’un appel vidéo</h2>
+      <div class="walkthrough">
+        <h3>Rejoindre et contrôler un appel vidéo</h3>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <span class="step-text"><p><strong>Vérifiez votre microphone :</strong> Une barre oblique sur l’icône du microphone signifie que votre son est coupé. Touchez-la une fois pour que les autres puissent vous entendre.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <span class="step-text"><p><strong>Vérifiez votre caméra :</strong> Asseyez-vous face à une fenêtre ou à une lampe pour que votre visage soit bien éclairé. Touchez l’icône de la caméra pour activer ou couper la vidéo.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <span class="step-text"><p><strong>Réglez le volume facilement :</strong> Utilisez les boutons de volume sur le côté de votre téléphone ou de votre tablette si les voix semblent trop faibles.</p></span>
+        </div>
+        <div class="wt-step">
+          <span class="step-num" aria-hidden="true">4</span>
+          <span class="step-text"><p><strong>Quittez l’appel :</strong> Touchez le bouton rouge en forme de téléphone une fois pour raccrocher lorsque vous avez terminé.</p></span>
+        </div>
+      </div>
+
+      
+
+      <h2 id="quick-check">Petite vérification</h2>
+      <p>Touchez la réponse que vous croyez bonne. Aucun pointage n’est conservé et aucune connexion n’est demandée.</p>
+    <div class="lesson-quiz">
+      <div class="quiz-q" data-correct="c">
+        <h3>1. Pour faire un appel FaceTime ou un appel vidéo, les deux personnes ont besoin :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">D’un abonnement spécial pour les appels vidéo</button>
+          <button class="quiz-opt" type="button" data-answer="b">Du même type de téléphone</button>
+          <button class="quiz-opt" type="button" data-answer="c">D’une connexion Internet active (Wi-Fi ou données mobiles)</button>
+          <button class="quiz-opt" type="button" data-answer="d">D’une caméra achetée séparément</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. Les appels vidéo passent par Internet; chaque personne a seulement besoin d’une connexion Wi-Fi ou de données mobiles qui fonctionne. La caméra est déjà intégrée."
+          data-wrong="Vous avez seulement besoin tous les deux d’une connexion Internet active, Wi-Fi ou données mobiles. Les applications d’appel vidéo sont gratuites et la caméra est intégrée à votre appareil."></div>
+      </div>
+      <div class="quiz-q" data-correct="c">
+        <h3>2. Un inconnu vous envoie une demande FaceTime. Que devriez-vous faire?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">L’accepter, c’est peut-être important</button>
+          <button class="quiz-opt" type="button" data-answer="b">L’accepter seulement s’il laisse d’abord un message vocal</button>
+          <button class="quiz-opt" type="button" data-answer="c">La refuser; acceptez uniquement les appels des personnes que vous connaissez</button>
+          <button class="quiz-opt" type="button" data-answer="d">Bloquer votre téléphone immédiatement</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="C’est bien cela. Acceptez uniquement les appels vidéo de personnes que vous connaissez. Refuser la demande d’un inconnu est toujours le geste sûr, et rien de mal n’arrive quand vous le faites."
+          data-wrong="Le geste sûr est de la refuser. Acceptez uniquement les appels vidéo de personnes que vous connaissez, la même règle que pour les invitations à des conversations de groupe envoyées par des inconnus."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>3. Les messages WhatsApp sont « chiffrés de bout en bout ». Cela signifie que :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Seuls les employés de WhatsApp peuvent lire vos messages</button>
+          <button class="quiz-opt" type="button" data-answer="b">Seuls vous et la personne à qui vous écrivez pouvez lire les messages</button>
+          <button class="quiz-opt" type="button" data-answer="c">Vos messages sont supprimés après 24 heures</button>
+          <button class="quiz-opt" type="button" data-answer="d">Votre fournisseur téléphonique peut voir vos messages</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. Le chiffrement de bout en bout brouille le message afin que seuls vous et la personne à qui vous écrivez puissiez le lire, pas même WhatsApp."
+          data-wrong="Le chiffrement de bout en bout signifie que seuls vous et la personne à qui vous écrivez pouvez lire les messages. Ils sont brouillés pour tout le monde, y compris WhatsApp."></div>
+      </div>
+      <div class="quiz-q" data-correct="b">
+        <h3>4. Vous voulez faire un appel vidéo avec votre petit-enfant qui utilise un téléphone Android. FaceTime ne fonctionne pas. Une bonne solution de rechange est :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Un appel téléphonique ordinaire seulement, la vidéo exige des téléphones identiques</button>
+          <button class="quiz-opt" type="button" data-answer="b">WhatsApp ou Google Meet, qui fonctionnent tous les deux entre iPhone et Android</button>
+          <button class="quiz-opt" type="button" data-answer="c">Zoom, mais seulement sur un ordinateur, pas sur un téléphone</button>
+          <button class="quiz-opt" type="button" data-answer="d">Vous devez d’abord lui acheter un iPhone</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Exactement. WhatsApp et Google Meet fonctionnent tous les deux entre iPhone et Android, gratuitement grâce à votre connexion Internet. Des téléphones différents ne posent aucun problème."
+          data-wrong="WhatsApp et Google Meet fonctionnent tous les deux entre iPhone et Android; vous pouvez donc faire un appel vidéo avec votre petit-enfant peu importe le téléphone qu’il utilise."></div>
+      </div>
+      <div class="quiz-q" data-correct="c">
+        <h3>5. Pendant un appel vidéo, votre écran affiche une petite image de vous dans le coin. Cela s’appelle :</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-answer="a">Un aperçu d’égoportrait</button>
+          <button class="quiz-opt" type="button" data-answer="b">Votre photo de profil</button>
+          <button class="quiz-opt" type="button" data-answer="c">Une image dans l’image ou vue de soi</button>
+          <button class="quiz-opt" type="button" data-answer="d">Un mauvais fonctionnement de la caméra</button>
+        </div>
+        <div class="quiz-fb" role="status" aria-live="polite"
+          data-right="Oui. Le petit rectangle est votre vue de soi : il montre ce que votre caméra envoie. La grande image montre l’autre personne."
+          data-wrong="Cette petite image est votre vue de soi (image dans l’image). Elle montre ce que votre caméra voit afin que vous puissiez vérifier votre éclairage. La grande image montre l’autre personne."></div>
+      </div>
+    </div>
+
+      <h2 id="more-detail">Plus de détails et guides étape par étape</h2>
+      <p>Ouvrez n’importe quelle section ci-dessous pour lire l’explication complète, des exemples et des conseils supplémentaires.</p>
+      <details class="dcc-detail">
+        <summary>Exemple fictif : l’histoire de Gloria</summary>
+        <p>Gloria, 75 ans, a trois enfants et sept petits-enfants. Deux de ses enfants habitent tout près, mais sa fille cadette a déménagé à Calgary pour le travail. Avant d’apprendre à utiliser FaceTime, Gloria ne voyait ses petits-enfants de Calgary que deux fois par année, à Noël et pendant les vacances d’été.</p>
+    <p>« Maintenant, je les vois chaque dimanche matin, raconte Gloria, les yeux brillants. Nous avons le “Club déjeuner du dimanche de grand-maman Gloria”. Je fais mon café, ils préparent leurs crêpes, et nous prenons le déjeuner ensemble sur FaceTime. Ma plus jeune petite-fille, qui a quatre ans, me montre ses dessins. Mon petit-fils me raconte ses matchs de hockey. C’est le moment fort de ma semaine. »</p>
+    <p>Gloria partage aussi des photos avec toute sa famille grâce à un album partagé, envoie des vœux d’anniversaire dans les messages de groupe et tient un carnet numérique pour les dates importantes et les souvenirs. « La technologie n’a pas remplacé le fait d’être là en personne, dit-elle. Mais elle m’a donné tellement plus de temps avec ma famille que je n’en aurais eu autrement. »</p>
+
+    <div class="coach-block">
+      <div class="coach-body">
+        <span class="coach-label">Mot de votre coach</span>
+        <p>Si vous avez déjà figé quand un appel vidéo a sonné, ou si vous avez eu peur de ne pas bien paraître à la caméra, vous êtes loin d’être seul. Presque tout le monde se sent mal à l’aise en vidéo au début, même les gens qui ont grandi avec ces outils. La personne qui vous appelle veut vous voir, pas vous juger. C’est tout le but.</p>
+      </div>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Les appels vidéo : voir sa famille face à face</summary>
+        <p>Sur un iPad ou un iPhone, <strong>FaceTime</strong> est l’application d’appel vidéo d’Apple et elle est déjà installée. Sur Android, <strong>Google Meet</strong> est l’option la plus simple : elle est gratuite et préinstallée sur la plupart des appareils. Dans les deux cas, voyez-la comme un appel téléphonique où vous pouvez vous voir, comme si vous regardiez par une fenêtre dans la maison de l’autre.</p>
+
+    <div class="walkthrough">
+      <h3>Faire un appel vidéo FaceTime (iPad ou iPhone)</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Repérez l’application <strong>FaceTime</strong> sur votre écran d’accueil. Elle ressemble à une icône verte avec une caméra vidéo blanche à l’intérieur.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez-la pour ouvrir FaceTime, puis touchez le bouton <strong>Nouveau FaceTime</strong> (vous verrez peut-être un symbole « + » ou les mots « Nouveau FaceTime » en haut).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Tapez le <strong>nom, le numéro de téléphone ou l’adresse courriel</strong> de la personne que vous voulez appeler. Si elle figure dans vos Contacts, son nom apparaîtra pendant que vous tapez.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Touchez le <strong>bouton vidéo vert</strong> (icône de caméra) pour lancer un appel vidéo, ou le <strong>bouton téléphone vert</strong> pour un appel vocal seulement.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Votre caméra avant s’allumera et vous vous verrez dans une petite fenêtre. Quand l’autre personne répondra, son visage remplira presque tout l’écran.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Pour terminer l’appel, touchez le <strong>bouton rouge</strong> au bas de l’écran.</p></span>
+      </div>
+    </div>
+
+    <div class="walkthrough">
+      <h3>Faire un appel vidéo avec Google Meet (Android)</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Repérez l’application <strong>Google Meet</strong> sur votre écran d’accueil. Elle ressemble à une icône de caméra colorée. Si vous ne la voyez pas, téléchargez-la gratuitement depuis la boutique Google Play.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez-la pour ouvrir Google Meet.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Touchez <strong>Nouvel appel</strong> puis <strong>Créer une réunion</strong>, ou sélectionnez un contact dans vos appels récents.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Pour inviter quelqu’un, touchez <strong>Partager l’invitation</strong> afin de lui envoyer un lien par texto ou par courriel. Il lui suffira de toucher le lien pour rejoindre votre appel.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Votre caméra avant s’allumera et vous vous verrez à l’écran. Quand l’autre personne rejoindra l’appel, son visage remplira presque tout l’écran.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Pour terminer l’appel, touchez le <strong>bouton rouge en forme de téléphone</strong> au bas de l’écran.</p></span>
+      </div>
+    </div>
+
+    <ul>
+      <li><strong>Appuyez votre appareil.</strong> Adossez-le contre un objet solide afin de ne pas avoir à le tenir tout le long. Un porte-livre de cuisine ou une pile de livres fonctionne très bien.</li>
+      <li><strong>Bon éclairage.</strong> Asseyez-vous face à une fenêtre pour que la lumière éclaire votre visage et non votre dos. Si la lumière est derrière vous, l’autre personne verra une silhouette sombre.</li>
+      <li><strong>Parlez naturellement.</strong> Vous n’avez pas besoin de crier. Le microphone capte très bien une voix normale.</li>
+      <li><strong>La petite image, c’est vous.</strong> Le petit rectangle dans le coin montre ce que votre caméra voit. La grande image montre l’autre personne.</li>
+    </ul>
+
+    <div class="helper-note">
+      <span class="block-label">Petit rappel de confiance</span>
+      <p>Les appels vidéo, c’est comme inviter vos proches à la table de votre cuisine quand vous le voulez. Gloria a transformé ses dimanches matin en moments de famille grâce à cette seule habileté.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Appels vidéo de groupe : toute la famille en même temps</summary>
+        <p>Vous pouvez faire un appel vidéo avec plusieurs membres de votre famille en même temps. C’est idéal pour les rencontres familiales, les anniversaires ou les fêtes lorsque tout le monde ne peut pas être dans la même pièce. Dans FaceTime, touchez <strong>Nouveau FaceTime</strong> et ajoutez plusieurs personnes en tapant chaque nom un à la fois, puis touchez le bouton vidéo vert. Dans Google Meet, créez une nouvelle réunion et envoyez le lien d’invitation à chaque membre de la famille; Google Meet prend en charge jusqu’à 100 personnes par appel. La personne qui parle s’affiche automatiquement en plus grand.</p>
+      </details>
+      <details class="dcc-detail">
+        <summary>Albums photo partagés : un album de famille</summary>
+        <p>Un album photo partagé est comme un album souvenir familial auquel tout le monde peut contribuer. Vous le créez une fois, vous invitez les membres de votre famille, puis chacun peut y ajouter des photos. Quand votre petite-fille prend en photo son bricolage, l’image apparaît automatiquement dans votre album partagé.</p>
+
+    <div class="walkthrough">
+      <h3>Créer un album partagé (Photos d’Apple)</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’application <strong>Photos</strong> et touchez <strong>Collections</strong>. Faites défiler vers le bas et touchez <strong>Albums partagés</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez le bouton <strong>Ajouter</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Donnez-lui un nom comme <strong>« La famille [Votre nom de famille] »</strong> et touchez Suivant.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Ajoutez des membres de votre famille en tapant leur nom ou leur adresse courriel. Ils recevront une invitation à se joindre à l’album.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Touchez <strong>Créer</strong>. Vous et les membres de votre famille pouvez maintenant tous ajouter des photos à cet album.</p></span>
+      </div>
+    </div>
+
+    <div class="walkthrough">
+      <h3>Créer un album partagé (Google Photos)</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’application <strong>Google Photos</strong> (icône de moulinet coloré). Si vous ne l’avez pas, téléchargez-la gratuitement depuis la boutique Google Play.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez l’onglet <strong>Bibliothèque</strong> au bas de l’écran, puis touchez <strong>Nouvel album</strong> ou le bouton <strong>« + »</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Donnez-lui un nom comme <strong>« La famille [Votre nom de famille] »</strong> et ajoutez quelques photos pour commencer.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Touchez le bouton <strong>Partager</strong> (icône d’une personne avec un « + ») et tapez les adresses courriel des membres de votre famille. Ils recevront une invitation.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Une fois leur invitation acceptée, toute personne du groupe peut ajouter des photos. Les nouvelles photos de votre famille apparaîtront automatiquement.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Faites-en un album vivant</span>
+      <p>Quand vous invitez votre famille à un album photo partagé, demandez-lui d’ajouter des photos aussi. L’album devient un carnet de souvenirs familial vivant auquel chacun contribue.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Messages de groupe : la conversation familiale</summary>
+        <p>Un message de groupe ressemble à une conversation familiale : tout le monde voit chaque message et chacun peut répondre. C’est pratique pour planifier un souper, partager des nouvelles ou envoyer un petit « je pense à vous ».</p>
+
+    <div class="walkthrough">
+      <h3>Créer un message de groupe familial</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’application <strong>Messages</strong> (bulle verte sur Apple, bulle bleue sur Android).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Touchez le bouton <strong>nouveau message</strong> (une icône de crayon, ou « Démarrer une discussion » sur Android).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Ajoutez <strong>plusieurs membres de votre famille</strong> en tapant leurs noms un à la fois ou, sur Android, touchez <strong>Créer un groupe</strong> et sélectionnez-les dans vos contacts.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Donnez un nom au groupe, comme <strong>« La famille »</strong>. Sur Apple, touchez les icônes des personnes en haut de la conversation et choisissez « Modifier le nom et la photo ».</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Tapez votre message et envoyez-le. Tous les membres du groupe le verront, et toutes les réponses apparaîtront pour l’ensemble du groupe.</p></span>
+      </div>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Attention</span>
+      <p>Ajoutez uniquement des personnes que vous connaissez et en qui vous avez confiance à vos messages de groupe et à vos albums partagés. Si vous recevez une invitation à un message de groupe de quelqu’un que vous ne reconnaissez pas, ne rejoignez pas le groupe. Il pourrait s’agir de pourriel.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Pourquoi les textos sont devenus la nouvelle norme</summary>
+        <h3>L’histoire de Harold</h3>
+
+    <p>Harold, 78 ans, a travaillé comme plombier pendant 45 ans et aime la communication directe. Pendant des années, il avait l’habitude d’appeler ses enfants adultes dès qu’une idée lui passait par la tête : une question sur le souper du dimanche, un rappel pour un rendez-vous médical, un mot sur la météo. Ses enfants et petits-enfants l’aimaient profondément, mais Harold a remarqué qu’ils ne répondaient pas toujours. Il s’en sentait blessé. Est-ce qu’ils l’ignoraient?</p>
+
+    <p>Sa fille Patricia lui a expliqué doucement un soir : « Papa, quand mon téléphone sonne sans prévenir, je panique. Je pense qu’il est arrivé quelque chose de grave. Si tu m’envoies d’abord un petit texto, je sais que c’est juste pour jaser et je peux te rappeler quand les enfants sont calmes. » Harold a essayé. En une semaine, ses rappels sont passés de 50 % à près de 100 %. « J’appelais les bonnes personnes, a-t-il dit. Je sonnais seulement à la mauvaise porte. »</p>
+
+    <p>Pendant la majeure partie de notre vie, téléphoner à quelqu’un était le choix évident. Cela a beaucoup changé au cours de la dernière décennie, et non parce que les gens nous aiment moins. Ce changement s’explique par des raisons pratiques :</p>
+
+    <ul>
+      <li><strong>Les gens sont plus occupés et ont des horaires moins prévisibles.</strong> Vos petits-enfants sont peut-être en classe, au travail ou occupés avec un tout-petit quand le téléphone sonne. Un texto attend patiemment qu’ils aient un moment.</li>
+      <li><strong>On peut répondre aux textos sans faire de bruit.</strong> En réunion, au cinéma ou en couchant un bébé, une sonnerie dérange. Un texto est silencieux.</li>
+      <li><strong>Les textos évitent le stress de la boîte vocale.</strong> Beaucoup de jeunes trouvent les messages vocaux stressants et n’écoutent souvent pas leur boîte vocale pendant des jours. Un texto apparaît instantanément et est lu tout de suite.</li>
+      <li><strong>Les textos laissent une trace écrite.</strong> Vous pouvez relire ce qui a été convenu : l’heure du souper, l’adresse, la date.</li>
+    </ul>
+
+    <div class="tip-block">
+      <span class="block-label">Ce n’est pas contre vous</span>
+      <p>Si vos enfants ou petits-enfants ne répondent pas toujours, ne le prenez pas personnellement. Ce n’est presque jamais contre vous. Le monde a changé sa façon de communiquer. Apprendre à envoyer des textos vous aide à les rejoindre sur leur terrain, et vous aurez probablement de leurs nouvelles plus souvent, pas moins.</p>
+    </div>
+
+    <h3>La nouvelle politesse : envoyez un texto avant d’appeler</h3>
+
+    <p>Aujourd’hui, appeler quelqu’un sans prévenir ressemble un peu à passer chez lui à l’improviste. Cela peut bien tomber, ou arriver au pire moment. Un bref texto avant d’appeler est maintenant vu comme une marque de courtoisie, tout comme frapper à la porte avant d’entrer a toujours été une bonne manière. Avant d’appeler, écrivez : « As-tu quelques minutes pour jaser? » ou « Libre pour parler? » Votre famille le voit, répond dès qu’elle est prête, et l’appel se déroule dans le calme et sans précipitation.</p>
+
+    <p><strong>Quand vous pouvez sauter le texto préalable :</strong> en cas d’urgence (appelez tout de suite, aucun texto nécessaire), avec des proches très intimes qui vous ont dit que vous pouvez toujours appeler, pour les appels prévus à l’avance comme votre appel habituel du dimanche, et lorsque vous appelez une ligne fixe (le texto préalable concerne surtout les téléphones mobiles).</p>
+
+    <div class="helper-note">
+      <span class="block-label">Petit rappel de confiance</span>
+      <p>Envoyer un court texto avant d’appeler est une petite habitude qui fait une grande différence. Votre famille aimera voir que vous comprenez sa façon de communiquer.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Choisir la bonne application de messagerie</summary>
+        <div class="tip-block">
+      <span class="block-label">La réponse courte</span>
+      <p>Commencez par les textos ordinaires (SMS). Ils fonctionnent sur tous les téléphones sans aucune configuration. Si votre famille utilise WhatsApp et vous invite à l’essayer, c’est une excellente deuxième étape. Vous n’avez pas besoin de toutes les utiliser.</p>
+    </div>
+
+    <ul>
+      <li><strong>Textos ordinaires (SMS) :</strong> l’application Messages intégrée à votre téléphone. Elle fonctionne sur tous les téléphones mobiles partout dans le monde, sans configuration et sans connexion Internet. Les textos sont habituellement inclus dans votre forfait; les textos internationaux peuvent coûter plus cher. La confidentialité est de base : votre fournisseur peut voir les messages.</li>
+      <li><strong>WhatsApp :</strong> l’application de messagerie la plus populaire au monde, utilisée par plus de 2 milliards de personnes et très courante dans les familles canadiennes. Elle est gratuite par Wi-Fi ou données mobiles, utilise votre numéro de téléphone comme identifiant et convient très bien aux familles ayant des proches à l’étranger. Les messages sont chiffrés de bout en bout, ce qui signifie que seuls l’expéditeur et le destinataire peuvent les lire.</li>
+      <li><strong>Signal :</strong> une application de messagerie gratuite et à but non lucratif largement reconnue comme la référence en matière de confidentialité. Elle est entièrement chiffrée, sans publicité et sans collecte de données. Elle est moins répandue que WhatsApp, mais c’est le meilleur choix si la confidentialité est votre priorité absolue.</li>
+      <li><strong>Facebook Messenger :</strong> une application de messagerie reliée à votre compte Facebook. Elle est gratuite et pratique si vous et votre famille utilisez déjà Facebook, mais la confidentialité y est plus faible : Facebook recueille et utilise des données sur vos conversations à des fins publicitaires.</li>
+    </ul>
+
+    <div class="walkthrough">
+      <h3>Configurer WhatsApp</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’<strong>App Store</strong> (Apple) ou la <strong>boutique Google Play</strong> (Android), recherchez <strong>« WhatsApp »</strong> et repérez <strong>WhatsApp Messenger</strong> (icône verte avec un téléphone blanc). Touchez <strong>Obtenir</strong> ou <strong>Installer</strong>. C’est gratuit.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Une fois l’installation terminée, touchez <strong>Ouvrir</strong>, puis touchez <strong>Accepter et continuer</strong> sur le premier écran.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Entrez votre <strong>numéro de téléphone canadien</strong> et touchez <strong>Suivant</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>WhatsApp vous enverra un <strong>code de vérification à 6 chiffres</strong> par texto. Il se remplit souvent automatiquement, vous n’aurez donc peut-être rien à faire.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Tapez votre <strong>prénom</strong> et touchez <strong>Suivant</strong>. WhatsApp repère automatiquement dans vos Contacts existants les membres de votre famille et vos amis qui utilisent aussi l’application.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Vous êtes prêt. Touchez n’importe quel nom de contact pour commencer une conversation. Cela ressemble exactement aux textos ordinaires : tapez votre message et touchez la flèche verte d’envoi.</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Sur un ordinateur Windows</span>
+      <p>WhatsApp est d’abord une application pour téléphone. Pour l’utiliser sur votre ordinateur Windows, allez sur web.whatsapp.com dans votre navigateur et balayez un code QR avec votre téléphone pour les relier. L’application sur téléphone est beaucoup plus simple pour la plupart des gens.</p>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Rappel de sécurité pour WhatsApp</span>
+      <p>WhatsApp est sécuritaire à télécharger. Elle est créée par Meta (la même entreprise que Facebook) et utilisée par plus de 2 milliards de personnes dans le monde. Toutefois, des fraudeurs s’en servent parfois. Les règles sont les mêmes que pour tout message : n’envoyez jamais d’argent, ne partagez jamais de renseignements bancaires et ne cliquez jamais sur des liens suspects, même s’ils semblent venir d’un membre de la famille (des comptes peuvent être piratés). En cas de doute, appelez directement la personne pour confirmer.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Public ou privé : qui peut voir ce que vous partagez?</summary>
+        <h3>L’histoire de Jean</h3>
+
+    <p>Jean, 72 ans, adore les oiseaux. Chaque matin, elle s’assoit près de la fenêtre de sa cuisine avec son café et observe les cardinaux à sa mangeoire. Un matin de mars, un couple de magnifiques cardinaux rouges est venu ensemble pour la première fois de la saison. Jean était ravie. Elle voulait le raconter à sa fille Susan.</p>
+
+    <p>Jean a ouvert Facebook, a tapé « Susan! Les deux cardinaux sont là ce matin! Le mâle est si éclatant aujourd’hui. J’aimerais tellement que tu voies ça! » et a appuyé sur le gros bouton bleu Publier.</p>
+
+    <p>Ce soir-là, son téléphone a sonné. C’était sa voisine Doris, ses amies du club de lecture Patricia et Margo, et trois personnes qu’elle connaissait à peine de son église, toutes désireuses de discuter de cardinaux. Jean était mortifiée. Elle n’avait pas envoyé un message privé à Susan. Elle l’avait publié publiquement sur son fil Facebook, où ses 47 amis Facebook (et toute personne avec qui ils le partageaient) pouvaient le voir. « Je pensais envoyer un mot à Susan, a dit Jean. Je ne m’étais pas rendu compte que je l’affichais sur un babillard. »</p>
+
+    <p>Il existe deux gestes complètement différents que vous pouvez faire avec un message, et ils se ressemblent étonnamment à l’écran. Un <strong>message privé</strong>, c’est comme glisser une lettre dans une enveloppe cachetée adressée à une seule personne : seul le destinataire la lit. Exemples : un texto SMS, un message WhatsApp, une discussion sur Facebook Messenger. Une <strong>publication publique</strong>, c’est comme épingler une note sur un babillard dans un centre commercial achalandé : même si vous l’avez écrite pour une seule personne, tout le monde peut la voir aussi. Exemples : une publication sur votre fil Facebook (« Quoi de neuf? »), une photo Instagram, une publication dans un groupe Facebook.</p>
+
+    <ul>
+      <li><strong>Indices d’un message privé :</strong> vous avez ouvert la conversation en touchant le nom ou la photo d’une personne, son nom s’affiche en haut de l’écran, et le bouton indique <strong>« Envoyer »</strong>, pas « Publier ».</li>
+      <li><strong>Signes d’une publication publique :</strong> vous êtes sur l’écran principal de Facebook, vous voyez une boîte qui indique « Quoi de neuf, [Votre prénom]? », il y a une petite icône de globe ou le mot « Public » ou « Amis » près du bouton, et le bouton indique <strong>« Publier »</strong>, pas « Envoyer ».</li>
+    </ul>
+
+    <div class="tip-block">
+      <span class="block-label">La règle du globe</span>
+      <p>Avant de toucher Publier ou Envoyer, cherchez une <strong>icône de globe</strong>. Si vous en voyez une, vous êtes sur le point de publier publiquement. <strong>Arrêtez.</strong> Si vous vouliez envoyer un message privé, fermez cette fenêtre et allez plutôt dans Messenger (l’icône de bulle de discussion) ou dans vos textos ordinaires. Pas d’icône de globe? Vous êtes dans une conversation privée et vous pouvez envoyer en toute sécurité. Avec le temps, distinguer le privé du public devient naturel. Pour l’instant, la règle du globe est votre filet de sécurité.</p>
+    </div>
+
+    <div class="warning-block">
+      <span class="block-label">Ce qu’il ne faut pas publier publiquement</span>
+      <p>Ces renseignements devraient toujours passer par un <strong>message privé</strong>, jamais par une publication publique : votre adresse domiciliaire, votre numéro de téléphone ou votre adresse courriel; les dates où votre maison sera vide (« Nous partons en Floride pour deux semaines! »); des photos accompagnées du nom complet, de l’école ou de la routine quotidienne de vos petits-enfants; des détails financiers ou des renseignements de santé; et tout ce que vous ne voudriez pas qu’un inconnu à l’arrêt d’autobus lise.</p>
+    </div>
+
+    <div class="helper-note">
+      <span class="block-label">Petit rappel de confiance</span>
+      <p>Vous comprenez maintenant la différence entre un message privé et une publication publique. Jean envoie désormais un texto à Susan quand les cardinaux arrivent, et ses observations d’oiseaux restent entre elles. Avant de toucher « Publier », cherchez le globe. Cette seule habitude évite la plupart des mauvaises surprises sur les médias sociaux.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Votre carnet de relations personnelles</summary>
+        <p>Voici une idée de projet spéciale qui rassemble tout ce que vous avez appris. Un carnet de relations personnelles est votre cahier privé pour garder des repères sur les gens qui comptent pour vous, créé dans l’application gratuite <strong>Notes</strong> de votre appareil. Pour chaque personne importante, notez : son anniversaire (et ceux de ses enfants), les dates importantes comme les anniversaires de mariage, vos conversations récentes (que vous a-t-elle raconté la dernière fois? qu’est-ce qui l’enthousiasmait?), ses goûts et préférences, les idées de cadeaux mentionnées au fil de l’année et les notes de santé, comme les rendez-vous à venir, si elle vous les a confiées.</p>
+
+    <div class="walkthrough">
+      <h3>Créer votre carnet de relations personnelles dans Notes</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’application <strong>Notes</strong> (icône jaune avec un bloc-notes).</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Créez un nouveau <strong>dossier</strong> intitulé « Mes proches » en touchant l’icône de dossier.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>À l’intérieur du dossier, créez une <strong>note distincte pour chaque personne</strong>, en utilisant son nom comme titre.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Inscrivez les renseignements indiqués ci-dessus. Ajoutez-en après chaque appel téléphonique ou chaque visite.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Avant d’appeler quelqu’un, ouvrez sa note et jetez un œil à vos notes récentes. Cela vous aide à poser des questions attentionnées, comme « Comment s’est passé ton rendez-vous chez le dentiste mardi dernier? »</p></span>
+      </div>
+    </div>
+
+    <div class="tip-block">
+      <span class="block-label">Pourquoi c’est important</span>
+      <p>Se souvenir des petits détails à propos des personnes que vous aimez leur montre qu’elles comptent pour vous. Votre carnet de relations personnelles vous aide à être le genre d’ami, de parent et de grand-parent qui n’oublie jamais ce qui importe.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Utiliser le Calendrier pour les dates importantes</summary>
+        <div class="walkthrough">
+      <h3>Ajouter un anniversaire à votre Calendrier</h3>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <span class="step-text"><p>Ouvrez l’application <strong>Calendrier</strong> et touchez le bouton <strong>« + »</strong> pour ajouter un nouvel événement.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <span class="step-text"><p>Tapez un titre comme <strong>« Anniversaire de Sarah ».</strong></p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <span class="step-text"><p>Choisissez la date et activez <strong>Toute la journée</strong>.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">4</span>
+        <span class="step-text"><p>Sous <strong>Récurrence</strong>, choisissez <strong>Chaque année</strong>. Vous n’oublierez plus jamais.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">5</span>
+        <span class="step-text"><p>Sous <strong>Alerte</strong>, choisissez <strong>1 semaine avant</strong> afin d’avoir le temps de préparer une carte ou un cadeau.</p></span>
+      </div>
+      <div class="wt-step">
+        <span class="step-num" aria-hidden="true">6</span>
+        <span class="step-text"><p>Touchez <strong>Ajouter</strong> pour enregistrer.</p></span>
+      </div>
+    </div>
+
+    <div class="the-move">
+      <span class="move-label">Essayez dès aujourd’hui</span>
+      <p>Appelez une personne à qui vous vouliez donner des nouvelles. Même un court appel — « je voulais juste voir ton visage » — compte plus que vous ne le pensez.</p>
+    </div>
+      </details>
+      <details class="dcc-detail">
+        <summary>Un dernier mot</summary>
+        <p>La technologie change, mais les habiletés que vous avez apprises ici — la patience, l’observation attentive, la règle des 3 secondes et la confiance d’essayer de nouvelles choses — vous serviront quoi qu’il arrive par la suite. Vous n’êtes pas « nul avec la technologie ». Vous êtes une personne capable et intelligente qui possède maintenant les connaissances nécessaires pour utiliser ces outils avec confiance et plaisir.</p>
+
+    <p>Continuez d’explorer. Continuez d’apprendre. Continuez de rester en contact avec les personnes que vous aimez. Et n’oubliez pas : vous pouvez toujours revenir à ces leçons chaque fois que vous avez besoin d’un rappel. C’est votre ressource, et elle sera ici chaque fois que vous en aurez besoin.</p>
+      </details>
+
+      <h2 id="lesson-progress">Votre progression</h2>
+      <p>Cochez ce que vous avez pratiqué. Enregistré dans ce navigateur seulement.</p>
+      <section class="small-wins" aria-label="Votre progression">
+        <p class="sw-label"><span>Étapes pratiquées</span> <span data-sw-count="module-8">0 sur 6</span></p>
+        <div class="sw-track"><div class="sw-fill" data-sw-fill="module-8"></div></div>
+      </section>
+      <ul class="checklist" data-checklist="module-8">
+        <li class="check-item"><input type="checkbox" id="module-8-1"><label for="module-8-1">Je peux faire un appel vidéo avec un membre de ma famille ou un ami</label></li>
+      <li class="check-item"><input type="checkbox" id="module-8-2"><label for="module-8-2">Je sais envoyer un court texto « Libre pour parler? » avant d’appeler</label></li>
+      <li class="check-item"><input type="checkbox" id="module-8-3"><label for="module-8-3">Je peux configurer WhatsApp et envoyer mon premier message</label></li>
+      <li class="check-item"><input type="checkbox" id="module-8-4"><label for="module-8-4">Je peux créer un album photo partagé et inviter ma famille</label></li>
+      <li class="check-item"><input type="checkbox" id="module-8-5"><label for="module-8-5">Je connais la règle du globe : vérifier s’il y a une icône de globe avant de toucher Publier</label></li>
+      <li class="check-item"><input type="checkbox" id="module-8-6"><label for="module-8-6">J’ai commencé mon carnet de relations personnelles et ajouté un anniversaire à mon Calendrier</label></li>
+      </ul>
+
+      <section class="send-lesson" aria-labelledby="send-h">
+        <h2 id="send-h">Partager cette leçon</h2>
+        <p>Envoyez ce lien à un proche. Aucun compte requis.</p>
+        <div class="send-row">
+          <button class="btn btn-secondary" type="button" data-copy-link>Copier le lien de cette leçon</button>
+          <span class="send-done" data-copy-done hidden>Copié. Collez-le dans un texto ou un courriel.</span>
+        </div>
+        <input class="visually-hidden" type="text" data-copy-field hidden readonly aria-label="Lien vers cette leçon">
+      </section>
+
+      <div class="dcc-next-bar">
+        <a class="btn btn-secondary" href="../fr/index.html">← Retour à l’accueil</a>
+        <a class="btn btn-primary" href="module-13-fr.html">Suivant : Choisissez ce que vous partagez →</a>
+      </div>
+    </div>
+
+    <nav class="related-modules" aria-label="Poursuivre votre apprentissage">
+      <h2>Et maintenant, où aller?</h2>
+      <div class="related-grid">
+        <a class="related-card" href="module-15-fr.html">
+          <span class="related-num">Au quotidien</span>
+          <span class="related-name">Préparez une consultation en ligne</span>
+          <span class="related-desc">Préparez votre rendez-vous médical en ligne et testez vos commandes.</span>
+        </a>
+        <a class="related-card" href="module-9-fr.html">
+          <span class="related-num">Au quotidien</span>
+          <span class="related-name">Vérifiez une réponse d’IA</span>
+          <span class="related-desc">Découvrez pourquoi une réponse d’IA peut sembler convaincante tout en méritant une vérification.</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</main>
+
+<!-- SHARED SHELL: footer (identical on every page). -->
+<footer class="site-footer">
+  <div class="container">
+    <p>Le Centre de confiance numérique est une initiative communautaire gratuite de Two Birds Innovation, au Canada. Conseils de sécurité en langage clair, et non des conseils juridiques.</p>
+    <ul class="footer-links">
+      <li><a href="../fr/index.html">Accueil</a></li>
+      <li><a href="../final-quiz.html">Évaluation finale (en anglais seulement)</a></li>
+      <li><a href="../for-families.html">Pour les familles (en anglais seulement)</a></li>
+      <li><a href="../fr/about.html">À propos de nous</a></li>
+      <li><a href="../faq.html">FAQ (en anglais seulement)</a></li>
+      <li><a href="../fr/glossaire.html">Glossaire</a></li>
+      <li><a href="../fr/privacy.html">Confidentialité</a></li>
+      <li><a href="../fr/terms.html">Conditions d’utilisation</a></li>
+      <li><a href="../disclaimer.html">Avis de non-responsabilité (en anglais seulement)</a></li>
+      <li><a href="../support-directory.html">Obtenir de l’aide (en anglais seulement)</a></li>
+      <li><a class="lang-link" href="module-8.html" lang="en-CA" hreflang="en-CA">English</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="../js/dcc.js"></script>
+<script src="../js/readaloud-discoverable.js"></script>
+<script src="../js/module.js"></script>
+<!-- Beta cohort (S-DCC-BETA-CONFIDENCE-001 / S-DCC-BETA-FEEDBACK-SURFACE-001, 2026-07-27).
+     beta.js supplies the DCCBeta identity API; confidence-quiz.js renders for the beta
+     cohort only; feedback-inflow.js must precede feedback-widget.js so the no-floating-
+     button flag is set before the widget boots (PRODUCT.md anti-reference). -->
+<script src="../js/beta.js"></script>
+<script src="../js/beta-collapsible-banner.js"></script>
+<script src="../js/confidence-quiz.js"></script>
+<script src="../js/feedback-inflow.js"></script>
+<script src="../feedback-widget.js"></script>
+</body>
+</html>

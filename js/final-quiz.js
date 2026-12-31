@@ -864,7 +864,7 @@ var DC_QUIZ = (function () {
     var actionHTML = '';
 
     if (doneCount === total) {
-      localStorage.setItem('finalQuizUnlocked', 'true');
+      try { localStorage.setItem('finalQuizUnlocked', 'true'); } catch (e) {}
       bannerHTML =
         '<div class="confidence-check-box">' +
           '&#x2705; <strong>You are ready!</strong><br>' +
@@ -899,7 +899,7 @@ var DC_QUIZ = (function () {
 
     container.innerHTML =
       '<div class="quiz-container">' +
-        '<div class="quiz-header"><h1>&#127891; Final Assessment &#8212; Readiness Check</h1></div>' +
+        '<div class="quiz-header"><h2>&#127891; Final Assessment &#8212; Readiness Check</h2></div>' +
         '<div class="quiz-question">' +
           bannerHTML +
           (doneCount > 0
@@ -927,7 +927,7 @@ var DC_QUIZ = (function () {
     container.innerHTML =
       '<div class="quiz-locked-screen">' +
         '<div class="quiz-locked-icon">&#128274;</div>' +
-        '<h1>Final Assessment &#8212; Locked</h1>' +
+        '<h2>Final Assessment &#8212; Locked</h2>' +
         '<p>Complete the learning modules to unlock the Final Assessment and earn your Certificate of Completion.</p>' +
         '<ul class="module-checklist">' + statuses + '</ul>' +
         '<p><a href="index.html">&#8592; Return to Home</a> to continue your modules.</p>' +
@@ -939,7 +939,7 @@ var DC_QUIZ = (function () {
     container.innerHTML =
       '<div class="quiz-container">' +
         '<div class="quiz-header">' +
-          '<h1>&#127891; Final Digital Confidence Assessment</h1>' +
+          '<h2>&#127891; Final Digital Confidence Assessment</h2>' +
           '<p style="color:#455A64;font-size:17px;margin:8px 0 0;">60 real-life scenarios &nbsp;&middot;&nbsp; Pass with 74% &nbsp;&middot;&nbsp; No time limit</p>' +
         '</div>' +
         '<div class="quiz-question" style="text-align:center;">' +
@@ -1037,7 +1037,7 @@ var DC_QUIZ = (function () {
       '<div class="quiz-container">' +
         '<div class="quiz-header">' +
           '<div class="quiz-header-row">' +
-            '<h1>' + headerLabel + '</h1>' +
+            '<h2>' + headerLabel + '</h2>' +
             '<span class="quiz-score-tracker" aria-live="polite">' + scoreLabel + '</span>' +
           '</div>' +
           '<div class="quiz-progress-bar-wrap">' +
@@ -1118,8 +1118,10 @@ var DC_QUIZ = (function () {
 
     /* Save to LocalStorage */
     var dateStr = new Date().toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric' });
-    localStorage.setItem('finalQuizScore', percent);
-    localStorage.setItem('finalQuizDate', dateStr);
+    try {
+      localStorage.setItem('finalQuizScore', percent);
+      localStorage.setItem('finalQuizDate', dateStr);
+    } catch (e) {}
 
     var extraHTML = '';
     if (perfect) {
@@ -1228,7 +1230,7 @@ var DC_QUIZ = (function () {
     if (passed) {
       document.getElementById('get-cert-btn').addEventListener('click', function () {
         var name = (document.getElementById('cert-name').value || '').trim();
-        if (name) localStorage.setItem('dc-user-name', name);
+        if (name) { try { localStorage.setItem('dc-user-name', name); } catch (e) {} }
         window.location.href = 'certificate.html';
       });
     }
@@ -1252,9 +1254,15 @@ var DC_QUIZ = (function () {
   };
   function isModuleDone(moduleNum) {
     var v2Key = 'dccv2-wins-module-' + moduleNum;
-    var v2Wins;
-    try { v2Wins = JSON.parse(localStorage.getItem(v2Key)) || []; }
-    catch (e) { v2Wins = []; }
+    var v2Wins = [];
+    try {
+      var parsed = JSON.parse(localStorage.getItem(v2Key));
+      if (Array.isArray(parsed)) {
+        v2Wins = parsed.filter(function (step, idx) {
+          return typeof step === 'string' && step && parsed.indexOf(step) === idx;
+        });
+      }
+    } catch (e) { v2Wins = []; }
     if (v2Wins.length > 0) {
       var total = V2_MODULE_CHECKLIST_TOTAL[moduleNum];
       return total ? v2Wins.length >= total : true;
@@ -1263,7 +1271,8 @@ var DC_QUIZ = (function () {
     var prefix = 'dc-progress-m' + moduleNum;
     var hasItems = false, allDone = true;
     for (var i = 1; i <= 10; i++) {
-      var val = localStorage.getItem(prefix + '-' + i);
+      var val = null;
+      try { val = localStorage.getItem(prefix + '-' + i); } catch (e) {}
       if (val !== null) { hasItems = true; if (val !== 'true') allDone = false; }
     }
     return hasItems && allDone;
@@ -1276,7 +1285,7 @@ var DC_QUIZ = (function () {
       if (!isModuleDone(i)) { allDone = false; break; }
     }
     if (allDone) {
-      localStorage.setItem('finalQuizUnlocked', 'true');
+      try { localStorage.setItem('finalQuizUnlocked', 'true'); } catch (e) {}
       showUnlockNotification();
       showHomeBanner();
     }

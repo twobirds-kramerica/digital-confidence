@@ -17,7 +17,8 @@
     opts.forEach(function (btn) {
       btn.addEventListener("click", function () {
         var right = btn.getAttribute("data-answer") === correct;
-        opts.forEach(function (b) { b.disabled = true; });
+        if (btn.getAttribute("aria-disabled") === "true") return;
+        opts.forEach(function (b) { b.setAttribute("aria-disabled", "true"); });
         btn.classList.add(right ? "chosen-right" : "chosen-wrong");
         if (fb) {
           fb.textContent = right
@@ -35,14 +36,27 @@
     var key = list.getAttribute("data-checklist");
     var boxes = list.querySelectorAll('input[type="checkbox"]');
     var total = boxes.length;
+    var saved = [];
+    try { saved = JSON.parse(localStorage.getItem("dccv2-wins-" + key) || "[]"); } catch (e) { saved = []; }
+    if (!Array.isArray(saved)) saved = [];
     boxes.forEach(function (box) {
-      // Restore prior ticks for this browser.
-      if (window.DCC.winCount) {
-        // winCount only gives a total; we re-tick by stored step names.
+      if (box.id && saved.indexOf(box.id) !== -1) {
+        box.checked = true;
       }
       box.addEventListener("change", function () {
+        if (!box.id) return;
         if (box.checked && window.DCC.winStep) {
           window.DCC.winStep(key, box.id, total);
+        } else if (!box.checked) {
+          try {
+            var cur = JSON.parse(localStorage.getItem("dccv2-wins-" + key) || "[]");
+            if (!Array.isArray(cur)) cur = [];
+            cur = cur.filter(function (item, idx) {
+              return typeof item === "string" && cur.indexOf(item) === idx && item !== box.id;
+            });
+            localStorage.setItem("dccv2-wins-" + key, JSON.stringify(cur));
+            if (window.DCC.smallWins) { window.DCC.smallWins(key, total); }
+          } catch (e) {}
         }
       });
     });
@@ -53,10 +67,18 @@
   var copyBtn = document.querySelector("[data-copy-link]");
   if (copyBtn) {
     var doneMsg = document.querySelector("[data-copy-done]");
+    if (doneMsg) doneMsg.setAttribute("role", "status");
     copyBtn.addEventListener("click", function () {
       var url = window.location.href;
       function shown() {
-        if (doneMsg) { doneMsg.hidden = false; }
+        var f = document.querySelector("[data-copy-field]");
+        if (f) f.hidden = true;
+        if (doneMsg) {
+          doneMsg.textContent = IS_FR
+            ? "Lien copié. Collez-le dans un texto ou un courriel."
+            : "Copied. Paste it into a text or email.";
+          doneMsg.hidden = false;
+        }
         copyBtn.textContent = IS_FR ? "Lien copié" : "Link copied";
       }
       if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -65,10 +87,23 @@
         fallback();
       }
       function fallback() {
-        // Old-browser path: select a hidden field so the reader can copy manually.
+        // Clipboard access was unavailable: offer a visible field for manual copying.
         var f = document.querySelector("[data-copy-field]");
-        if (f) { f.hidden = false; f.value = url; f.focus(); f.select(); }
-        shown();
+        if (f) {
+          f.classList.remove("visually-hidden");
+          f.classList.add("btn", "btn-secondary");
+          f.hidden = false;
+          f.value = url;
+          f.focus();
+          f.select();
+        }
+        if (doneMsg) {
+          doneMsg.textContent = IS_FR
+            ? "Copiez le lien sélectionné, puis collez-le dans un texto ou un courriel."
+            : "Copy the selected link, then paste it into a text or email.";
+          doneMsg.hidden = false;
+        }
+        copyBtn.textContent = IS_FR ? "Réessayer de copier le lien" : "Try copying the link again";
       }
     });
   }

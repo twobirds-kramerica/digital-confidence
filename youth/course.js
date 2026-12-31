@@ -1,27 +1,9 @@
-/* DCC Youth course engine — theme toggle, 25-question check, certificate.
+/* DCC Youth course engine: 25-question check and optional completion certificate.
    Expects window.YT_COURSE = { title, audience, questions: [{q, a: [4], c, why}], passPct }
    Renders into #quiz-root. No accounts, no tracking, nothing leaves the browser. */
 (function () {
   "use strict";
 
-  // ---- theme toggle (same behaviour as module pages) ----
-  var btn = document.getElementById("theme-btn");
-  if (btn) {
-    var syncTheme = function () {
-      var dark = document.documentElement.getAttribute("data-theme") === "dark";
-      btn.textContent = dark ? "Light mode" : "Dark mode";
-      btn.setAttribute("aria-pressed", dark ? "true" : "false");
-    };
-    btn.addEventListener("click", function () {
-      var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      document.documentElement.setAttribute("data-theme", next);
-      try { localStorage.setItem("dccv2-theme", next); } catch (e) {}
-      syncTheme();
-    });
-    syncTheme();
-  }
-
-  // ---- quiz + certificate ----
   var course = window.YT_COURSE;
   var root = document.getElementById("quiz-root");
   if (!course || !root) return;
@@ -59,8 +41,8 @@
   function renderIntro() {
     root.innerHTML = "";
     var box = el("div", "yt-quiz");
-    var h = el("p", "yt-quiz-q", "The check: " + course.questions.length + " questions, " + PASS + "% to earn the certificate.");
-    var p = el("p", "", "Question order changes every attempt, every question shows you the why, and you can retake it as many times as you want. Nothing is saved or sent anywhere.");
+    var h = el("p", "yt-quiz-q", "The check: " + course.questions.length + " questions, " + PASS + "% to print a completion record.");
+    var p = el("p", "", "Question order changes every attempt, every question explains why, and you can retake it as often as you want. Certificates record your practice; they are not official qualifications. Nothing is saved or sent anywhere.");
     var b = el("button", "yt-btn", "Start the check");
     b.type = "button";
     b.addEventListener("click", startQuiz);
@@ -130,9 +112,8 @@
     box.appendChild(debrief);
     box.appendChild(next);
     root.appendChild(box);
-    var live = qEl;
-    live.setAttribute("tabindex", "-1");
-    live.focus({ preventScroll: false });
+    qEl.setAttribute("tabindex", "-1");
+    qEl.focus({ preventScroll: false });
   }
 
   function renderResult() {
@@ -143,15 +124,15 @@
 
     var res = el("div", "yt-results visible");
     res.setAttribute("role", "status");
-    var score = el("p", "yt-score", correct + " of " + total + " — " + pct + "%");
+    var score = el("p", "yt-score", correct + " of " + total + " (" + pct + "%)");
     var sub = el("p", "yt-score-sub", passed
-      ? "That clears the " + PASS + "% bar. Your certificate is below."
-      : "The bar is " + PASS + "%. Nothing bad happens — reread the sections above and take it again. Different question order every time.");
+      ? "That clears the " + PASS + "% bar. Your completion record is below."
+      : "The bar is " + PASS + "%. You can review the sections above and try again. Questions reshuffle every time.");
     res.appendChild(score); res.appendChild(sub);
     root.appendChild(res);
 
     if (!passed) {
-      var retry = el("button", "yt-btn", "Take it again");
+      var retry = el("button", "yt-btn", "Try again");
       retry.type = "button";
       retry.addEventListener("click", startQuiz);
       root.appendChild(retry);
@@ -159,38 +140,37 @@
     }
 
     var form = el("div", "yt-cert-form");
-    var label = el("label", "", "Name to put on the certificate");
+    var label = el("label", "", "Name to put on your completion record");
     label.setAttribute("for", "cert-name");
     var input = el("input");
     input.id = "cert-name";
     input.type = "text";
     input.autocomplete = "name";
     input.maxLength = 80;
-    var make = el("button", "yt-btn", "Show my certificate");
+    var make = el("button", "yt-btn", "Show completion record");
     make.type = "button";
     form.appendChild(label); form.appendChild(input); form.appendChild(make);
     root.appendChild(form);
 
     var cert = el("div", "yt-cert");
     cert.setAttribute("role", "region");
-    cert.setAttribute("aria-label", "Certificate of completion");
+    cert.setAttribute("aria-label", "Record of practice completion");
     root.appendChild(cert);
 
     make.addEventListener("click", function () {
       var name = (input.value || "").trim() || "Name withheld";
       cert.innerHTML = "";
       cert.appendChild(el("p", "yt-cert-brand", "Digital Confidence Centre · Youth"));
-      cert.appendChild(el("h2", "", "Certificate of completion, earned by"));
+      cert.appendChild(el("h2", "", "Record of practice completion"));
       cert.appendChild(el("p", "yt-cert-name", name));
       cert.appendChild(el("p", "yt-cert-course", course.title));
       cert.appendChild(el("p", "yt-cert-meta", course.audience + " · Score: " + pct + "% (" + correct + " of " + total + ", pass mark " + PASS + "%)"));
       var d = new Date();
       var months = ["January","February","March","April","May","June","July","August","September","October","November","December"];
       cert.appendChild(el("p", "yt-cert-meta", "Completed " + d.getDate() + " " + months[d.getMonth()] + " " + d.getFullYear()));
-      cert.appendChild(el("p", "yt-cert-meta", "Free, Canadian, no account — digital confidence for everyone."));
-      var print = el("button", "yt-btn yt-btn-quiet", "Print or save as PDF");
+      cert.appendChild(el("p", "yt-cert-meta", "Practice completion record only (not an official qualification). Free, Canadian, no account."));
+      var print = el("button", "yt-btn yt-btn-quiet yt-cert-print-btn", "Print or save as PDF");
       print.type = "button";
-      print.style.marginTop = "1rem";
       print.addEventListener("click", function () {
         document.body.classList.add("yt-printing");
         window.print();
